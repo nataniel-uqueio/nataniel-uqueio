@@ -13,59 +13,58 @@ export const Header = () => {
     <header
       className={clsx(
         'sticky top-0 z-40',
-        'bg-white/80 dark:bg-slate-900/80 backdrop-blur-md',
-        'border-b border-slate-200 dark:border-slate-800',
+        'bg-white/95 dark:bg-[#09090b]/95 backdrop-blur-xl',
+        'border-b border-slate-200 dark:border-white/10',
         'transition-colors duration-200'
       )}
     >
-      <div className="max-w-7xl mx-auto px-4 md:px-8">
-        <div className="flex items-center justify-between h-16 md:h-20">
-          {/* Logo */}
+      {/* Container Centralizado */}
+      <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-6">
+        <div className="flex items-center justify-between h-16 md:h-20 gap-4">
+          {/* Logo - Esquerda */}
           <motion.a
             href="#home"
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.1 }}
-            className="flex items-center gap-3 group"
+            className="flex items-center gap-3 group shrink-0"
             onClick={() => setIsMenuOpen(false)}
           >
             <div
               className={clsx(
                 'w-10 h-10 md:w-12 md:h-12 rounded-lg',
-                'bg-gradient-to-br from-blue-600 to-blue-500 dark:from-blue-500 dark:to-blue-400',
+                'bg-linear-to-br from-[#6366f1] to-[#22d3ee]',
                 'flex items-center justify-center',
                 'text-white font-bold text-lg md:text-xl',
-                'group-hover:shadow-lg group-hover:scale-110 transition-all duration-200'
+                'group-hover:shadow-lg group-hover:shadow-[#6366f1]/50 group-hover:scale-110 transition-all duration-200'
               )}
             >
               UQ
             </div>
             <div className="hidden sm:block">
-              <p className="font-bold text-slate-900 dark:text-slate-50 text-sm md:text-base">
+              <p className="font-bold text-slate-900 dark:text-[#f4f4f5] text-sm md:text-base">
                 UQ2 Dev
               </p>
-              <p className="text-xs text-slate-600 dark:text-slate-400">
+              <p className="text-xs text-slate-600 dark:text-[#a1a1aa]">
                 Full-Stack Developer
               </p>
             </div>
           </motion.a>
 
-          {/* Desktop Navigation */}
-          <div className="hidden md:block">
-            <Navigation />
+          {/* Navigation - Centro (Desktop Only) */}
+          <div className="flex-1 flex justify-center">
+            <Navigation isOpen={isMenuOpen} onClose={() => setIsMenuOpen(false)} />
           </div>
 
-          {/* Right Section - Controls */}
-          <div className="flex items-center gap-3 md:gap-4">
-            <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: 0.2 }}
-              className="flex items-center gap-2"
-            >
-              <ThemeToggle />
-              <LanguageToggle />
-            </motion.div>
+          {/* Controls - Direita */}
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ delay: 0.2 }}
+            className="flex items-center gap-2 md:gap-4 shrink-0"
+          >
+            <ThemeToggle />
+            <LanguageToggle />
 
             {/* Mobile Menu Toggle */}
             <motion.button
@@ -75,7 +74,7 @@ export const Header = () => {
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               className={clsx(
                 'md:hidden p-2 rounded-lg',
-                'hover:bg-slate-100 dark:hover:bg-slate-800',
+                'hover:bg-slate-100 dark:hover:bg-white/10',
                 'transition-colors duration-200'
               )}
               aria-label="Toggle menu"
@@ -84,17 +83,12 @@ export const Header = () => {
                 animate={{ rotate: isMenuOpen ? 90 : 0 }}
                 transition={{ duration: 0.2 }}
               >
-                <HiOutlineBars3 className="w-6 h-6 text-slate-900 dark:text-slate-50" />
+                <HiOutlineBars3 className="w-6 h-6 text-slate-900 dark:text-[#f4f4f5]" />
               </motion.div>
             </motion.button>
-          </div>
+          </motion.div>
         </div>
       </div>
-
-      {/* Mobile Navigation */}
-      <motion.div className="md:hidden">
-        <Navigation isOpen={isMenuOpen} onClose={() => setIsMenuOpen(false)} />
-      </motion.div>
     </header>
   );
 };

@@ -1,14 +1,19 @@
 @import "tailwindcss";
-@import "tailwindcss/preflight";
-@tailwind utilities;
 
 @theme {
   --font-sans: Inter, system-ui, sans-serif;
   
-  --color-light-bg: #ffffff;
-  --color-light-text: #000000;
-  --color-dark-bg: #0f172a;
-  --color-dark-text: #f1f5f9;
+  /* Dark Mode Colors */
+  --color-bg-dark: #09090b;
+  --color-card-dark: #18181b;
+  --color-text-primary: #f4f4f5;
+  --color-text-secondary: #a1a1aa;
+  --color-primary: #6366f1;
+  --color-accent: #22d3ee;
+  
+  /* Light Mode Colors */
+  --color-bg-light: #ffffff;
+  --color-text-light-primary: #000000;
 }
 
 @layer base {
@@ -16,22 +21,32 @@
     scroll-behavior: smooth;
   }
 
+  /* Light Mode */
   body {
-    @apply bg-white text-slate-900 transition-colors duration-300;
+    @apply bg-white text-slate-950 transition-colors duration-300;
   }
 
+  /* Dark Mode */
   html.dark body {
-    @apply bg-slate-950 text-slate-50;
+    @apply bg-[#09090b] text-[#f4f4f5];
   }
 }
 
 @layer components {
   .glass {
-    @apply backdrop-blur-md bg-white/10 dark:bg-slate-900/40 border border-white/10 dark:border-slate-700/50;
+    @apply backdrop-blur-xl bg-white/5 dark:bg-white/5 border border-white/10 dark:border-white/10;
   }
 
   .card {
-    @apply bg-white dark:bg-slate-900 rounded-lg shadow-lg dark:shadow-slate-900/50;
+    @apply bg-white dark:bg-[#18181b] rounded-xl shadow-lg dark:shadow-2xl border border-slate-200 dark:border-white/5;
+  }
+
+  .btn-primary {
+    @apply bg-[#6366f1] hover:bg-[#4f46e5] text-white font-semibold transition-all duration-200;
+  }
+
+  .btn-accent {
+    @apply bg-[#22d3ee] hover:bg-[#06b6d4] text-slate-900 font-semibold transition-all duration-200;
   }
 }
 
@@ -45,10 +60,19 @@
   100% { transform: translateY(0); opacity: 1; }
 }
 
+@keyframes slideDown {
+  0% { transform: translateY(-30px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
 .animate-fadeIn {
   animation: fadeIn 0.6s ease-in-out;
 }
 
 .animate-slideUp {
   animation: slideUp 0.6s ease-out;
+}
+
+.animate-slideDown {
+  animation: slideDown 0.6s ease-out;
 }

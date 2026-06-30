@@ -5,9 +5,9 @@ export default function Home() {
   return (
     <>
       <Header />
-      <main className="pt-20">
+      <main className="pt-20 ">
         {/* Sections virão aqui */}
-        <div className="h-screen flex items-center justify-center">
+        <div className="h-full flex items-center justify-center">
           <p>Sections coming soon...</p>
         </div>
       </main>

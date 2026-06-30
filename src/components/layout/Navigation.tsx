@@ -1,6 +1,5 @@
-// import { useState } from 'react';
 import { motion } from 'framer-motion';
-import  { useLanguage } from '../../hooks/useLanguage';
+import { useLanguage } from '../../hooks/useLanguage';
 import { HiOutlineXMark } from 'react-icons/hi2';
 import clsx from 'clsx';
 
@@ -43,7 +42,7 @@ export const Navigation = ({ isOpen = false, onClose }: NavigationProps) => {
         />
       )}
 
-      {/* Navigation Menu */}
+      {/* MOBILE NAVIGATION - Overlay Menu */}
       <motion.nav
         initial={false}
         animate={{
@@ -51,37 +50,49 @@ export const Navigation = ({ isOpen = false, onClose }: NavigationProps) => {
         }}
         transition={{ type: 'spring', stiffness: 300, damping: 30 }}
         className={clsx(
-          'fixed md:static',
-          'top-0 left-0 h-screen md:h-auto',
-          'w-64 md:w-auto',
-          'bg-white dark:bg-slate-900 md:bg-transparent md:dark:bg-transparent',
-          'z-50 md:z-auto',
-          'shadow-lg md:shadow-none',
-          'flex flex-col md:flex-row md:items-center',
-          'p-6 md:p-0'
+          'fixed top-0 left-0 md:hidden',
+          'h-screen w-64',
+          'bg-white dark:bg-[#09090b]',
+          'z-50 shadow-lg',
+          'flex flex-col',
+          'p-6'
         )}
       >
-        {/* Close Button (Mobile Only) */}
+        {/* Close Button */}
         <button
           onClick={handleNavClick}
-          className="md:hidden absolute top-6 right-6 p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors"
+          className="absolute top-6 right-6 p-2 hover:bg-slate-100 dark:hover:bg-white/10 rounded-lg transition-colors"
           aria-label="Close menu"
         >
-          <HiOutlineXMark className="w-6 h-6" />
+          <HiOutlineXMark className="w-6 h-6 text-slate-900 dark:text-[#f4f4f5]" />
         </button>
 
-        {/* Navigation Links */}
-        <div className="flex flex-col md:flex-row md:gap-2 lg:gap-1 mt-12 md:mt-0">
+        {/* Mobile Navigation Links */}
+        <div className="flex flex-col gap-2 mt-12">
           {navLinks.map((link) => (
             <NavLink
               key={link.href}
               href={link.href}
               label={t(link.key)}
               onClick={handleNavClick}
+              isMobile
             />
           ))}
         </div>
       </motion.nav>
+
+      {/* DESKTOP NAVIGATION - Inline Menu */}
+      <nav className="hidden md:flex md:items-center md:gap-1">
+        {navLinks.map((link) => (
+          <NavLink
+            key={link.href}
+            href={link.href}
+            label={t(link.key)}
+            onClick={handleNavClick}
+            isMobile={false}
+          />
+        ))}
+      </nav>
     </>
   );
 };
@@ -90,25 +101,32 @@ interface NavLinkProps {
   href: string;
   label: string;
   onClick?: () => void;
+  isMobile?: boolean;
 }
 
-const NavLink = ({ href, label, onClick }: NavLinkProps) => {
+const NavLink = ({ href, label, onClick, isMobile = false }: NavLinkProps) => {
   return (
     <a
       href={href}
       onClick={onClick}
-      className="group relative px-4 py-3 md:py-2 text-slate-900 dark:text-slate-50 font-medium transition-colors duration-200 hover:text-blue-600 dark:hover:text-blue-400"
+      className={clsx(
+        'relative font-medium transition-colors duration-200',
+        isMobile
+          ? 'block px-4 py-3 text-slate-900 dark:text-[#f4f4f5] hover:text-[#6366f1] dark:hover:text-[#22d3ee]'
+          : 'inline-flex px-4 py-2 text-slate-900 dark:text-[#f4f4f5] hover:text-[#6366f1] dark:hover:text-[#22d3ee]'
+      )}
     >
-      {/* Animated Underline */}
-      <span className="relative inline-block">
-        {label}
-        <motion.span
-          className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-600 to-blue-500 dark:from-blue-400 dark:to-blue-300 rounded-full"
+      {label}
+
+      {/* Animated Underline - Desktop Only */}
+      {!isMobile && (
+        <motion.div
+          className="absolute bottom-1 left-4 right-4 h-1 bg-linear-to-r from-[#6366f1] to-[#22d3ee] rounded-full"
           initial={{ scaleX: 0, originX: '0%' }}
           whileHover={{ scaleX: 1 }}
-          transition={{ type: 'spring', stiffness: 300, damping: 30 }}
+          transition={{ type: 'spring', stiffness: 400, damping: 40 }}
         />
-      </span>
+      )}
     </a>
   );
 };

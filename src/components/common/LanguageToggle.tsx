@@ -11,11 +11,10 @@ export const LanguageToggle = () => {
       whileTap={{ scale: 0.95 }}
       onClick={toggleLanguage}
       className={clsx(
-        'px-3 py-2 rounded-lg font-semibold text-sm',
-        'bg-slate-100 dark:bg-slate-800',
-        'hover:bg-slate-200 dark:hover:bg-slate-700',
-        'transition-colors duration-200',
-        'text-slate-900 dark:text-slate-50'
+        'px-3 py-2 rounded-lg font-semibold text-sm transition-all duration-200',
+        'bg-slate-100 dark:bg-white/10 hover:bg-slate-200 dark:hover:bg-white/20',
+        'text-slate-900 dark:text-[#f4f4f5]',
+        'border border-transparent dark:border-white/10'
       )}
       aria-label="Toggle language"
     >
