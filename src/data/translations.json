@@ -1,0 +1,56 @@
+{
+  "pt": {
+    "nav": {
+      "home": "Início",
+      "about": "Sobre",
+      "projects": "Projetos",
+      "skills": "Habilidades",
+      "experience": "Experiência",
+      "contact": "Contato"
+    },
+    "hero": {
+      "greeting": "Olá, eu sou",
+      "title": "Desenvolvedor Full-Stack",
+      "subtitle": "Construo experiências web modernas com React, Next.js e PHP",
+      "cta": "Ver meus projetos"
+    },
+    "about": {
+      "title": "Sobre mim",
+      "description": "Desenvolvedor baseado em Moçambique..."
+    },
+    "projects": {
+      "title": "Projetos em Destaque"
+    },
+    "contact": {
+      "title": "Vamos conversar",
+      "email": "Enviar email"
+    }
+  },
+  "en": {
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "projects": "Projects",
+      "skills": "Skills",
+      "experience": "Experience",
+      "contact": "Contact"
+    },
+    "hero": {
+      "greeting": "Hey, I'm",
+      "title": "Full-Stack Developer",
+      "subtitle": "I build modern web experiences with React, Next.js and PHP",
+      "cta": "View my projects"
+    },
+    "about": {
+      "title": "About me",
+      "description": "Developer based in Mozambique..."
+    },
+    "projects": {
+      "title": "Featured Projects"
+    },
+    "contact": {
+      "title": "Let's talk",
+      "email": "Send email"
+    }
+  }
+}

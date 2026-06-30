@@ -1,15 +1,18 @@
 import {Toaster} from 'sonner';
 
+import { ThemeProvider } from './context/ThemeProvider';
+import { LanguageProvider } from './context/LanguageProvider';
 import Home from './pages/Home';
-import './styles/globals.css';
 
 function App() {
   return (
-    <>
-      <Home />    
-      <Toaster position="bottom-right" theme="system" />   
-    </>
-  )
+    <ThemeProvider>
+      <LanguageProvider>
+        <Home />
+        <Toaster position="bottom-right" theme="system" />   
+      </LanguageProvider>
+    </ThemeProvider>
+  );
 }
 
 export default App;
