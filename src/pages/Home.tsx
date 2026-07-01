@@ -1,14 +1,15 @@
 import { Header } from '../components/layout';
+import { Hero, TrustedBy } from '../components/sections';
 import { Toaster } from 'sonner';
-import { Hero } from '../components/sections/Hero';
 
 export default function Home() {
   return (
     <>
       <Header />
       <main>
-        {/* Sections virão aqui */}
         <Hero />
+        <TrustedBy />
+        {/* Próximas seções */}
       </main>
       <Toaster position="bottom-right" theme="system" />
     </>
