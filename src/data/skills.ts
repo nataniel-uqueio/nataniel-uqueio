@@ -1,5 +1,6 @@
 import React, { type ReactElement } from 'react';
-import { FaArrowAltCircleDown } from 'react-icons/fa';
+import { BiBrain, BiDesktop } from 'react-icons/bi';
+import { FaPencilAlt } from 'react-icons/fa';
 import {
   FiCode,
   FiLayers,
@@ -8,6 +9,7 @@ import {
   FiTool,
   FiBarChart2,
   FiDatabase,
+  FiSettings,
 } from 'react-icons/fi';
 
 const iconClassName = 'h-5 w-5 text-blue-600 dark:text-teal-300';
@@ -95,9 +97,7 @@ export const skillCategories: Record<string, SkillCategory> = {
       label: 'Build Tools',
       description: 'Bundling, transpiling and package management',
     },
-    icon: React.createElement(FiCloud, {
-      className: 'h-5 w-5 text-blue-600 dark:text-teal-300',
-    }) as ReactElement,
+    icon: createIcon(FiSettings) as ReactElement,
     skills: [
       { name: 'Vite', level: 5 },
       { name: 'Webpack', level: 3 },
@@ -111,9 +111,7 @@ export const skillCategories: Record<string, SkillCategory> = {
       label: 'DevOps & Cloud',
       description: 'Infrastructure and deployments',
     },
-    icon: React.createElement(FiCloud, {
-      className: 'h-5 w-5 text-blue-600 dark:text-teal-300',
-    }) as ReactElement,
+    icon: createIcon(FiCloud) as ReactElement,
     skills: [
       { name: 'Git', level: 5 },
       { name: 'GitHub', level: 5 },
@@ -132,9 +130,7 @@ export const skillCategories: Record<string, SkillCategory> = {
       label: 'Infra & Systems',
       description: 'Servers, operating systems and cloud',
     },
-    icon: React.createElement(FiCloud, {
-      className: 'h-5 w-5 text-blue-600 dark:text-teal-300',
-    }) as ReactElement,
+    icon: createIcon(BiDesktop) as ReactElement,
     skills: [
       { name: 'Linux', level: 4 },
       { name: 'MacOS', level: 4 },
@@ -156,7 +152,7 @@ export const skillCategories: Record<string, SkillCategory> = {
       label: 'Architecture & Practices',
       description: 'Software engineering principles and patterns',
     },
-    icon: createIcon(FaArrowAltCircleDown) as ReactElement,
+    icon: createIcon(BiBrain) as ReactElement,
     skills: [
       { name: 'Clean Code', level: 4 },
       { name: 'Design Patterns', level: 3 },
@@ -174,9 +170,7 @@ export const skillCategories: Record<string, SkillCategory> = {
       label: 'Design & Modeling',
       description: 'Diagramming, prototyping and documentation',
     },
-    icon: React.createElement(FiCloud, {
-      className: 'h-5 w-5 text-blue-600 dark:text-teal-300',
-    }) as ReactElement,
+    icon: createIcon(FaPencilAlt) as ReactElement,
     skills: [
       { name: 'StarUML', level: 4 },
       { name: 'Swagger', level: 3 },
