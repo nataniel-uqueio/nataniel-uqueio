@@ -11,12 +11,12 @@ export const Header = () => {
 
   return (
     <header
-      className={clsx(
-        'sticky top-0 z-40',
-        'bg-white/95 dark:bg-[#09090b]/95 backdrop-blur-xl',
-        'border-b border-slate-200 dark:border-white/10',
-        'transition-colors duration-200'
-      )}
+        className={clsx(
+            'sticky top-0 z-40',
+            'bg-white/20 dark:bg-white/5 backdrop-blur-2xl',
+            'border-b border-slate-200 dark:border-white/10',
+            'transition-colors duration-200'
+        )}
     >
       {/* Container Centralizado */}
       <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-6">
@@ -31,15 +31,18 @@ export const Header = () => {
             onClick={() => setIsMenuOpen(false)}
           >
             <div
-              className={clsx(
-                'w-10 h-10 md:w-12 md:h-12 rounded-lg',
-                'bg-linear-to-br from-[#6366f1] to-[#22d3ee]',
-                'flex items-center justify-center',
-                'text-white font-bold text-lg md:text-xl',
-                'group-hover:shadow-lg group-hover:shadow-[#6366f1]/50 group-hover:scale-110 transition-all duration-200'
-              )}
+            className="
+                w-11 h-11
+                rounded-2xl
+                gradient-primary
+                flex items-center justify-center
+                text-white font-bold
+                shadow-[0_0_30px_rgba(124,130,255,.25)]
+                group-hover:scale-105
+                transition-all duration-300
+                "
             >
-              UQ
+                UQ
             </div>
             <div className="hidden sm:block">
               <p className="font-bold text-slate-900 dark:text-[#f4f4f5] text-sm md:text-base">

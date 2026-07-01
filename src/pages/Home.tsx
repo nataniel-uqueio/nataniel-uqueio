@@ -5,11 +5,11 @@ export default function Home() {
   return (
     <>
       <Header />
-      <main className="pt-20 ">
+      <main className="flex flex-col items-center justify-center min-h-screen py-8 px-4 md:px-8 lg:px-6">
         {/* Sections virão aqui */}
-        <div className="h-full flex items-center justify-center">
+        
           <p>Sections coming soon...</p>
-        </div>
+        
       </main>
       <Toaster position="bottom-right" theme="system" />
     </>

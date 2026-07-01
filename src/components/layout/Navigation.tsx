@@ -112,8 +112,8 @@ const NavLink = ({ href, label, onClick, isMobile = false }: NavLinkProps) => {
       className={clsx(
         'relative font-medium transition-colors duration-200',
         isMobile
-          ? 'block px-4 py-3 text-slate-900 dark:text-[#f4f4f5] hover:text-[#6366f1] dark:hover:text-[#22d3ee]'
-          : 'inline-flex px-4 py-2 text-slate-900 dark:text-[#f4f4f5] hover:text-[#6366f1] dark:hover:text-[#22d3ee]'
+          ? 'block px-4 py-3 text-slate-900 dark:text-[#f4f4f5] hover:text-[#7c82ff] dark:hover:text-[#7c82ff]'
+          : 'inline-flex px-4 py-2 text-slate-900 dark:text-[#f4f4f5] hover:text-[#7c82ff] dark:hover:text-[#7c82ff]'
       )}
     >
       {label}
@@ -121,7 +121,7 @@ const NavLink = ({ href, label, onClick, isMobile = false }: NavLinkProps) => {
       {/* Animated Underline - Desktop Only */}
       {!isMobile && (
         <motion.div
-          className="absolute bottom-1 left-4 right-4 h-1 bg-linear-to-r from-[#6366f1] to-[#22d3ee] rounded-full"
+          className="absolute bottom-1 left-4 right-4 h-[2px] bg-linear-to-r from-[#7c82ff] via-[#8b5cf6] to-[#a855f7] rounded-full"
           initial={{ scaleX: 0, originX: '0%' }}
           whileHover={{ scaleX: 1 }}
           transition={{ type: 'spring', stiffness: 400, damping: 40 }}

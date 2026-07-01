@@ -13,8 +13,8 @@ export const ThemeToggle = () => {
       onClick={toggleTheme}
       className={clsx(
         'p-2 rounded-lg font-semibold transition-all duration-200',
-        'bg-slate-100 dark:bg-white/10 hover:bg-slate-200 dark:hover:bg-white/20',
-        'border border-transparent dark:border-white/10'
+        'bg-slate-100 dark:bg-[#171720] hover:bg-slate-200 dark:hover:bg-[#21212d]',
+        'border border-slate-200 dark:border-[#242432]'
       )}
       aria-label="Toggle theme"
     >
