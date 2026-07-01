@@ -12,9 +12,9 @@ export const Header = () => {
   return (
     <header
         className={clsx(
-            'sticky top-0 z-40',
-            'backdrop-blur-3xl shadow-md dark:shadow-lg',
-            'transition-colors duration-200'
+            'sticky top-0 z-40 ',
+            'backdrop-blur-2xl shadow-[0_8px_35px_rgba(15,23,42,0.08)] dark:border-white/10  dark:shadow-[0_10px_35px_rgba(2,8,23,0.3)]',
+            'transition-all duration-300'
         )}
     >
       {/* Container Centralizado */}
@@ -44,10 +44,10 @@ export const Header = () => {
                 UQ
             </div>
             <div className="hidden sm:block">
-                <p className="font-bold text-slate-900 dark:text-[#e6f1ff] text-sm md:text-base">
+                <p className="font-bold  dark:text-slate-600 text-sm md:text-base">
                     UQ2 Dev
                 </p>
-                <p className="text-xs text-slate-600 dark:text-[#8892b0]">
+                <p className="text-xs text-slate-500 dark:text-slate-400">
                     Full-Stack Developer
                 </p>
             </div>
@@ -75,9 +75,8 @@ export const Header = () => {
               transition={{ delay: 0.15 }}
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               className={clsx(
-                'lg:hidden p-2 rounded-lg',
-                'hover:bg-slate-100 dark:hover:bg-white/10',
-                'transition-colors duration-200'
+                'lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-200/80 bg-white/85 text-slate-700 shadow-sm backdrop-blur-xl transition-all duration-300 hover:-translate-y-0.5 hover:border-slate-300 hover:bg-white hover:shadow-md',
+                'dark:border-white/10 dark:bg-slate-900/80 dark:text-slate-100 dark:hover:border-[#5b8cff]/40 dark:hover:bg-slate-800/90'
               )}
               aria-label="Toggle menu"
             >
@@ -85,7 +84,7 @@ export const Header = () => {
                 animate={{ rotate: isMenuOpen ? 90 : 0 }}
                 transition={{ duration: 0.2 }}
               >
-                 <HiOutlineBars3 className="w-6 h-6 text-slate-900 dark:text-[#e6f1ff]" /> 
+                 <HiOutlineBars3 className="w-6 h-6 text-slate-700 dark:text-slate-100" /> 
                </motion.div>
             </motion.button>
           </motion.div>

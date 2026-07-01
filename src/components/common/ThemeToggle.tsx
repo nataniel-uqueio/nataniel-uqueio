@@ -12,10 +12,9 @@ export const ThemeToggle = () => {
       whileTap={{ scale: 0.95 }}
       onClick={toggleTheme}
       className={clsx(
-        'p-2 rounded-lg font-semibold transition-all duration-200',
-        'bg-slate-200 dark:bg-[#171720]',
-        'hover:bg-slate-300 dark:hover:bg-white/20',
-        'border border-slate-300 dark:border-white/10'
+        'inline-flex h-10 w-10 items-center justify-center rounded-full border shadow-sm backdrop-blur-xl transition-all duration-300',
+        'border-slate-200/80 bg-white/80 text-slate-700 hover:-translate-y-0.5 hover:border-slate-300 hover:bg-white hover:shadow-md',
+        'dark:border-white/10 dark:bg-[#171720]/80 dark:text-[#e6f1ff] dark:hover:border-cyan-400/40 dark:hover:bg-[#1f2234]'
       )}
       aria-label="Toggle theme"
     >
@@ -27,9 +26,9 @@ export const ThemeToggle = () => {
         transition={{ duration: 0.2 }}
       >
         {theme === 'light' ? (
-          <HiOutlineMoon className="w-5 h-5 text-slate-800" />
+          <HiOutlineMoon className="h-5 w-5" />
         ) : (
-          <HiOutlineSun className="w-5 h-5 text-[#64ffda]" />
+          <HiOutlineSun className="h-5 w-5 text-[#64ffda]" />
         )}
       </motion.div>
     </motion.button>

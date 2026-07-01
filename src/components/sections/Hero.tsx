@@ -36,7 +36,7 @@ export const Hero = () => {
     <section
       id="home"
       className={clsx(
-        'relative min-h-screen flex items-center justify-center',
+        'relative min-h-screen  mt-0 flex items-center justify-center',
         'pt-20 pb-20 md:pt-0 md:pb-0 px-4 md:px-8'
       )}
     >
@@ -45,11 +45,11 @@ export const Hero = () => {
         className={clsx(
           'absolute inset-0 -z-10 overflow-hidden',
           'before:absolute before:top-0 before:left-1/4 before:w-96 before:h-96',
-          "before:bg-gradient-to-r before:from-[#0066ff]/20 before:to-[#64ffda]/20 before:rounded-full before:blur-3xl",
+          "before:bg-gradient-to-r before:from-[#2563eb]/18 before:to-[#14b8a6]/18 before:rounded-full before:blur-3xl",
           'after:absolute after:bottom-0 after:right-1/4 after:w-96 after:h-96',
-          "after:bg-gradient-to-r after:from-[#64ffda]/20 after:to-[#0066ff]/20 after:rounded-full after:blur-3xl",
-          'dark:before:from-[#0066ff]/10 dark:before:to-[#64ffda]/10',
-          'dark:after:from-[#64ffda]/10 dark:after:to-[#0066ff]/10'
+          "after:bg-gradient-to-r after:from-[#14b8a6]/18 after:to-[#2563eb]/18 after:rounded-full after:blur-3xl",
+          'dark:before:from-[#2563eb]/12 dark:before:to-[#14b8a6]/12',
+          'dark:after:from-[#14b8a6]/12 dark:after:to-[#2563eb]/12'
         )}
       />
 
@@ -65,23 +65,22 @@ export const Hero = () => {
           >
             {/* Greeting */}
             <motion.div variants={itemVariants}>
-              <p className="text-lg md:text-xl font-medium text-[#64ffda] dark:text-[#64ffda]">
+              <p className="text-lg md:text-xl font-medium italic text-slate-600 dark:text-slate-400">
                 👋 Olá! Bem-vindo ao meu portfolio
               </p>
             </motion.div>
 
-            {/* Main Heading */}
+           {/* Main Heading */}
             <motion.div variants={itemVariants}>
               <h1
                 className={clsx(
                   'text-5xl md:text-7xl font-bold leading-tight',
-                  'text-slate-900 dark:text-[#e6f1ff]',
-                  'bg-gradient-to-r from-[#0066ff] to-[#64ffda]',
-                  'dark:from-[#0066ff] dark:to-[#64ffda]',
-                  'bg-clip-text text-transparent'
+                  'text-slate-950 dark:text-slate-100'
                 )}
               >
-                UQ2 Dev
+                <span className="bg-gradient-to-r from-[#2563eb] to-[#14b8a6] bg-clip-text text-transparent">
+                  Nataniel Uqueio
+                </span>
               </h1>
             </motion.div>
 
@@ -90,7 +89,7 @@ export const Hero = () => {
               <h2
                 className={clsx(
                   'text-2xl md:text-4xl font-bold',
-                  'text-slate-800 dark:text-[#e6f1ff]'
+                  'text-slate-700 dark:text-slate-300'
                 )}
               >
                 Full-Stack Developer
@@ -102,7 +101,7 @@ export const Hero = () => {
               <p
                 className={clsx(
                   'text-lg leading-relaxed max-w-xl',
-                  'text-slate-600 dark:text-[#8892b0]'
+                  'text-slate-600 dark:text-slate-400'
                 )}
               >
                 Construo experiências web modernas e acessíveis com{' '}
@@ -161,15 +160,15 @@ export const Hero = () => {
           >
             <div
               className={clsx(
-                'relative w-80 h-96 rounded-2xl overflow-hidden',
-                'shadow-2xl dark:shadow-2xl'
+                'relative w-80 h-96 rounded-[1.75rem] overflow-hidden border border-white/50',
+                'shadow-[0_24px_70px_rgba(37,99,235,0.16)] dark:border-white/10 dark:shadow-[0_24px_70px_rgba(2,8,23,0.35)]'
               )}
             >
               {/* Gradient Border */}
               <div
                 className={clsx(
                   'absolute inset-0 rounded-2xl',
-                  'bg-gradient-to-br from-[#0066ff] to-[#64ffda]',
+                  'bg-gradient-to-br from-[#2563eb] to-[#14b8a6]',
                   'p-1 -z-10'
                 )}
               />
@@ -185,12 +184,11 @@ export const Hero = () => {
                 <motion.img
                   src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop"
                   alt="Profile"
-                  whileHover={{ filter: 'grayscale(0%)' }}
+                  initial={{ filter: 'grayscale(100%)' }}
+                  whileHover={{ scale: 1.1, rotate: 2 }}
+                  transition={{ duration: 0.5 }}
                   className={clsx(
-                    'w-full h-full object-cover',
-                    'grayscale hover:grayscale-0',
-                    'transition-all duration-500 ease-out',
-                    'hover:scale-110'
+                    'w-full h-full object-cover  transition-all duration-500',
                   )}
                 />
 
@@ -198,8 +196,8 @@ export const Hero = () => {
                 <div
                   className={clsx(
                     'absolute inset-0',
-                    'bg-gradient-to-t from-[#0f172a]/40 via-transparent to-transparent',
-                    'dark:from-[#0f172a]/60'
+                    'bg-gradient-to-t from-[#07111f]/45 via-transparent to-transparent',
+                    'dark:from-[#07111f]/65'
                   )}
                 />
               </div>
@@ -214,15 +212,15 @@ export const Hero = () => {
           transition={{ delay: 1 }}
           className="absolute bottom-8 left-1/2 transform -translate-x-1/2 hidden md:flex flex-col items-center gap-2"
         >
-          <p className="text-sm text-slate-600 dark:text-[#8892b0]">
+          <p className="text-sm text-slate-500 dark:text-slate-400">
             Scroll para explorar
           </p>
           <motion.div
             animate={{ y: [0, 8, 0] }}
             transition={{ duration: 2, repeat: Infinity }}
-            className="w-6 h-10 border-2 border-[#64ffda] rounded-full flex items-start justify-center p-2"
+            className="w-6 h-10 border-2 border-[#5b8cff] rounded-full flex items-start justify-center p-2"
           >
-            <motion.div className="w-1 h-2 bg-[#64ffda] rounded-full" />
+            <motion.div className="w-1 h-2 bg-[#14b8a6] rounded-full" />
           </motion.div>
         </motion.div>
       </div>
@@ -244,8 +242,8 @@ const SocialLink = ({ href, icon }: SocialLinkProps) => {
       whileHover={{ scale: 1.1 }}
       whileTap={{ scale: 0.95 }}
       className={clsx(
-        'text-slate-600 dark:text-[#8892b0]',
-        'hover:text-[#0066ff] dark:hover:text-[#64ffda]',
+        'text-slate-600 dark:text-slate-400',
+        'hover:text-[#2563eb] dark:hover:text-[#5b8cff]',
         'transition-colors duration-200',
         'font-medium text-sm'
       )}

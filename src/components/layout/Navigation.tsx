@@ -52,8 +52,8 @@ export const Navigation = ({ isOpen = false, onClose }: NavigationProps) => {
         className={clsx(
           'fixed top-0 left-0 lg:hidden',
           'h-screen w-64',
-          'bg-white dark:bg-[#0f0f1a]',
-          'z-50 shadow-lg',
+          'border-r border-slate-200/70 bg-white/95 backdrop-blur-2xl dark:border-white/10 dark:bg-slate-950/95',
+          'z-50 shadow-[0_20px_60px_rgba(15,23,42,0.12)]',
           'flex flex-col',
           'p-6'
         )}
@@ -61,14 +61,14 @@ export const Navigation = ({ isOpen = false, onClose }: NavigationProps) => {
         {/* Close Button */}
         <button
           onClick={handleNavClick}
-          className="absolute top-6 right-6 p-2 hover:bg-slate-100 dark:hover:bg-white/10 rounded-lg transition-colors"
+          className="absolute top-6 right-6 rounded-lg p-2 transition-colors hover:bg-slate-100 dark:hover:bg-white/10"
           aria-label="Close menu"
         >
-          <HiOutlineXMark className="w-6 h-6 text-slate-900 dark:text-[#f4f4f5]" />
+          <HiOutlineXMark className="h-6 w-6 text-slate-700 dark:text-slate-100" />
         </button>
 
         {/* Mobile Navigation Links */}
-        <div className="flex flex-col gap-2 mt-12">
+        <div className="flex flex-col  gap-2 mt-12">
           {navLinks.map((link) => (
             <NavLink
               key={link.href}
@@ -82,7 +82,7 @@ export const Navigation = ({ isOpen = false, onClose }: NavigationProps) => {
       </motion.nav>
 
       {/* DESKTOP NAVIGATION - Inline Menu */}
-      <nav className="hidden lg:flex lg:items-center lg:gap-1">
+      <nav className="hidden  lg:flex lg:items-center lg:gap-1">
         {navLinks.map((link) => (
           <NavLink
             key={link.href}
@@ -112,8 +112,8 @@ const NavLink = ({ href, label, onClick, isMobile = false }: NavLinkProps) => {
       className={clsx(
         'relative font-medium transition-colors duration-200',
         isMobile
-          ? 'block px-4 py-3 text-slate-900 dark:text-[#f4f4f5] hover:text-[#7c82ff] dark:hover:text-[#7c82ff]'
-          : 'inline-flex px-4 py-2 text-slate-900 dark:text-[#f4f4f5] hover:text-[#7c82ff] dark:hover:text-[#7c82ff]'
+          ? 'block px-4 py-3 text-slate-700 hover:text-[#2563eb] dark:text-slate-200 dark:hover:text-[#5b8cff]'
+          : 'inline-flex px-4 py-2 text-slate-700 hover:text-[#2563eb] dark:text-slate-500 dark:hover:text-accent-dark'
       )}
     >
       {label}
@@ -121,7 +121,7 @@ const NavLink = ({ href, label, onClick, isMobile = false }: NavLinkProps) => {
       {/* Animated Underline - Desktop Only */}
       {!isMobile && (
         <motion.div
-          className="absolute bottom-1 left-4 right-4 h-0.5 bg-linear-to-r from-[#7c82ff] via-[#8b5cf6] to-[#a855f7] rounded-full"
+          className="absolute bottom-1 left-4 right-4 h-0.5 rounded-full bg-gradient-to-r from-[#2563eb] via-[#5b8cff] to-[#14b8a6]"
           initial={{ scaleX: 0, originX: '0%' }}
           whileHover={{ scaleX: 1 }}
           transition={{ type: 'spring', stiffness: 400, damping: 40 }}
