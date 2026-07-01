@@ -50,9 +50,9 @@ export const Navigation = ({ isOpen = false, onClose }: NavigationProps) => {
         }}
         transition={{ type: 'spring', stiffness: 300, damping: 30 }}
         className={clsx(
-          'fixed top-0 left-0 md:hidden',
+          'fixed top-0 left-0 lg:hidden',
           'h-screen w-64',
-          'bg-white dark:bg-[#09090b]',
+          'bg-white dark:bg-[#0f0f1a]',
           'z-50 shadow-lg',
           'flex flex-col',
           'p-6'
@@ -82,7 +82,7 @@ export const Navigation = ({ isOpen = false, onClose }: NavigationProps) => {
       </motion.nav>
 
       {/* DESKTOP NAVIGATION - Inline Menu */}
-      <nav className="hidden md:flex md:items-center md:gap-1">
+      <nav className="hidden lg:flex lg:items-center lg:gap-1">
         {navLinks.map((link) => (
           <NavLink
             key={link.href}
@@ -121,7 +121,7 @@ const NavLink = ({ href, label, onClick, isMobile = false }: NavLinkProps) => {
       {/* Animated Underline - Desktop Only */}
       {!isMobile && (
         <motion.div
-          className="absolute bottom-1 left-4 right-4 h-[2px] bg-linear-to-r from-[#7c82ff] via-[#8b5cf6] to-[#a855f7] rounded-full"
+          className="absolute bottom-1 left-4 right-4 h-0.5 bg-linear-to-r from-[#7c82ff] via-[#8b5cf6] to-[#a855f7] rounded-full"
           initial={{ scaleX: 0, originX: '0%' }}
           whileHover={{ scaleX: 1 }}
           transition={{ type: 'spring', stiffness: 400, damping: 40 }}

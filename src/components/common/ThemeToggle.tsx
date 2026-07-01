@@ -13,8 +13,9 @@ export const ThemeToggle = () => {
       onClick={toggleTheme}
       className={clsx(
         'p-2 rounded-lg font-semibold transition-all duration-200',
-        'bg-slate-100 dark:bg-[#171720] hover:bg-slate-200 dark:hover:bg-[#21212d]',
-        'border border-slate-200 dark:border-[#242432]'
+        'bg-slate-200 dark:bg-[#171720]',
+        'hover:bg-slate-300 dark:hover:bg-white/20',
+        'border border-slate-300 dark:border-white/10'
       )}
       aria-label="Toggle theme"
     >
@@ -26,9 +27,9 @@ export const ThemeToggle = () => {
         transition={{ duration: 0.2 }}
       >
         {theme === 'light' ? (
-          <HiOutlineMoon className="w-5 h-5 text-slate-900" />
+          <HiOutlineMoon className="w-5 h-5 text-slate-800" />
         ) : (
-          <HiOutlineSun className="w-5 h-5 text-[#22d3ee]" />
+          <HiOutlineSun className="w-5 h-5 text-[#64ffda]" />
         )}
       </motion.div>
     </motion.button>

@@ -13,8 +13,7 @@ export const Header = () => {
     <header
         className={clsx(
             'sticky top-0 z-40',
-            'bg-white/20 dark:bg-white/5 backdrop-blur-2xl',
-            'border-b border-slate-200 dark:border-white/10',
+            'backdrop-blur-3xl shadow-md dark:shadow-lg',
             'transition-colors duration-200'
         )}
     >
@@ -45,12 +44,12 @@ export const Header = () => {
                 UQ
             </div>
             <div className="hidden sm:block">
-              <p className="font-bold text-slate-900 dark:text-[#f4f4f5] text-sm md:text-base">
-                UQ2 Dev
-              </p>
-              <p className="text-xs text-slate-600 dark:text-[#a1a1aa]">
-                Full-Stack Developer
-              </p>
+                <p className="font-bold text-slate-900 dark:text-[#e6f1ff] text-sm md:text-base">
+                    UQ2 Dev
+                </p>
+                <p className="text-xs text-slate-600 dark:text-[#8892b0]">
+                    Full-Stack Developer
+                </p>
             </div>
           </motion.a>
 
@@ -64,7 +63,7 @@ export const Header = () => {
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.2 }}
-            className="flex items-center gap-2 md:gap-4 shrink-0"
+            className="flex items-center gap-2 lg:gap-4 shrink-0"
           >
             <ThemeToggle />
             <LanguageToggle />
@@ -76,7 +75,7 @@ export const Header = () => {
               transition={{ delay: 0.15 }}
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               className={clsx(
-                'md:hidden p-2 rounded-lg',
+                'lg:hidden p-2 rounded-lg',
                 'hover:bg-slate-100 dark:hover:bg-white/10',
                 'transition-colors duration-200'
               )}
@@ -86,8 +85,8 @@ export const Header = () => {
                 animate={{ rotate: isMenuOpen ? 90 : 0 }}
                 transition={{ duration: 0.2 }}
               >
-                <HiOutlineBars3 className="w-6 h-6 text-slate-900 dark:text-[#f4f4f5]" />
-              </motion.div>
+                 <HiOutlineBars3 className="w-6 h-6 text-slate-900 dark:text-[#e6f1ff]" /> 
+               </motion.div>
             </motion.button>
           </motion.div>
         </div>
