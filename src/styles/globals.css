@@ -2,7 +2,20 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 @theme {
-  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  --font-sans:
+    "Manrope",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  --font-heading:
+    "Manrope",
+    system-ui,
+    sans-serif;
+
   
   /* DARK MODE */
   --color-bg: #07111f;
@@ -29,8 +42,17 @@
 
   body {
     font-family: var(--font-sans);
-    background: var(--color-bg-light);
+    font-weight: 400;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: var(--color-bg-light);  
     color: var(--color-text-light);
+    font-feature-settings:
+    "liga" 1,
+    "calt" 1;
+
+  font-kerning: normal;
     transition:
       background-color 0.25s ease,
       color 0.25s ease;
@@ -51,10 +73,14 @@
 
   h1,
   h2,
-  h3,
-  h4 {
+  h3,h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+
     letter-spacing: -0.02em;
-    font-weight: 600;
+
+    line-height: 1.05;
   }
 
   a {
