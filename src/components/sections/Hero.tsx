@@ -202,14 +202,14 @@ export const Hero = () => {
                   from-[#7C82FF]
                   via-transparent
                   to-[#A855F7]
-
+                
                   opacity-40
                 "
               />
 
               {/* Photo */}
               <motion.img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop"
+                src="/public/me/pff.jpg"
                 alt="Profile"
                 whileHover={{
                   scale: 1.04,
@@ -221,6 +221,7 @@ export const Hero = () => {
                   w-full
                   h-full
                   object-cover
+                  
                 "
               />
 

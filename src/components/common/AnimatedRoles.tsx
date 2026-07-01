@@ -18,12 +18,10 @@ export const AnimatedRoles = ({ roles, className }: AnimatedRolesProps) => {
   }, [roles.length]);
 
   return (
-    <div className="flex items-center gap-3">
-      <span className={className}>
-        {/* Texto estático antes */}
-      </span>
+    <div className="flex items-center gap-1">
+      
 
-      <div className="relative h-12 flex items-center overflow-hidden">
+      <div className="relative  flex items-center overflow-hidden">
         <AnimatePresence mode="wait">
           <motion.span
             key={currentIndex}
