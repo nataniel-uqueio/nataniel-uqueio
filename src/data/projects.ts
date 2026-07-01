@@ -15,8 +15,8 @@ export const projects = [
     link: '#',
     github: 'https://github.com',
     images: [
-      'https://loremflickr.com/800/600/devotional,app',
-      'https://loremflickr.com/800/600/devotional,reading',
+      '/me/pff.jpg',
+      'https://loremflickr.com/',
       'https://loremflickr.com/800/600/devotional,ui',
     ],
     tools: [
@@ -50,7 +50,7 @@ export const projects = [
     link: '#',
     github: 'https://github.com',
     images: [
-      'https://loremflickr.com/800/600/uniblog,blog',
+      'https://loremflickr.com/',
       'https://loremflickr.com/800/600/uniblog,editor',
       'https://loremflickr.com/800/600/uniblog,admin',
     ],

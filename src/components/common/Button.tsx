@@ -31,11 +31,11 @@ export const Button = ({
         size === 'lg' && 'px-6 py-3 text-lg',
         // Color variants
         variant === 'primary' &&
-          'bg-gradient-to-r from-[#2563eb] to-[#A855F7] text-white shadow-[0_10px_30px_rgba(37,99,235,0.18)]  hover:shadow-[0_14px_36px_rgba(37,99,235,0.24)] active:translate-y-0 active:shadow-[0_8px_24px_rgba(37,99,235,0.2)]',
+          'bg-linear-to-r from-[#2563eb] to-[#A855F7] text-white shadow-[0_10px_30px_rgba(37,99,235,0.18)]  hover:shadow-[0_14px_36px_rgba(37,99,235,0.24)] active:translate-y-0 active:shadow-[0_8px_24px_rgba(37,99,235,0.2)]',
         variant === 'secondary' &&
           'border border-slate-200 bg-slate-100 text-slate-900 hover:bg-slate-200 active:bg-slate-300 dark:border-slate-700 dark:bg-slate-800/90 dark:text-slate-100 dark:hover:bg-slate-700 dark:active:bg-slate-600',
         variant === 'ghost' &&
-          'text-slate-900 hover:bg-slate-100 hover:border-accent active:bg-slate-200 dark:text-slate-50 dark:hover:bg-slate-700 dark:active:bg-slate-700',
+          'text-slate-900  hover:border-accent dark:hover:text-accent-alt active:bg-slate-200 dark:text-slate-50  dark:active:bg-slate-700',
         className
       )}
       disabled={disabled || isLoading}

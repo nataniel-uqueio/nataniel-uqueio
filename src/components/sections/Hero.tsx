@@ -38,7 +38,7 @@ export const Hero = () => {
       id="home"
       className={clsx(
         'relative min-h-screen  mt-0 flex items-center justify-center',
-        'pt-20 pb-20 md:pt-0 md:pb-0 px-4 md:px-8',
+        'pt-20 pb-20 md:pt-0 md:pb-0 px-5 md:px-8',
       )}
     >
       {/* Background Gradient Blob (decorativo) */}
@@ -46,9 +46,9 @@ export const Hero = () => {
         className={clsx(
           'absolute inset-0 -z-10 overflow-hidden',
           'before:absolute before:top-0 before:left-1/4 before:w-96 before:h-96',
-          'before:bg-gradient-to-r before:from-[#2563eb]/18 before:to-[#14b8a6]/18 before:rounded-full before:blur-3xl',
+          'before:bg-linear-to-r before:from-[#2563eb]/18 before:to-[#14b8a6]/18 before:rounded-full before:blur-3xl',
           'after:absolute after:bottom-0 after:right-1/4 after:w-96 after:h-96',
-          'after:bg-gradient-to-r after:from-[#14b8a6]/18 after:to-[#2563eb]/18 after:rounded-full after:blur-3xl',
+          'after:bg-linear-to-r after:from-[#14b8a6]/18 after:to-[#2563eb]/18 after:rounded-full after:blur-3xl',
           'dark:before:from-[#2563eb]/12 dark:before:to-[#14b8a6]/12',
           'dark:after:from-[#14b8a6]/12 dark:after:to-[#A855F7]/12',
         )}
@@ -129,13 +129,13 @@ export const Hero = () => {
               className="flex flex-col sm:flex-row gap-4 pt-4"
             >
               <a href="#projects">
-                <Button className="w-full sm:w-auto flex items-center justify-center gap-2 group">
+                <Button size="lg" className="w-80  sm:w-auto flex items-center justify-center gap-2 group">
                   Baixar CV
                   <BiDownload className="w-5 h-5 group-hover:translate-y-1 transition-transform" />
                 </Button>
               </a>
               <a href="#contact">
-                <Button variant="ghost" className="w-full sm:w-auto">
+                <Button size="lg" variant="ghost" className="w-80 sm:w-auto">
                   Entre em Contato
                 </Button>
               </a>

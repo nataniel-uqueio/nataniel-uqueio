@@ -128,7 +128,7 @@ export const ModalCarousel = ({
                   <ul className="mt-3 space-y-3">
                     {tools.map((t) => (
                       <li key={t.name} className="flex items-start gap-3">
-                        <div className="mt-1 h-2.5 w-2.5 rounded-full bg-gradient-to-r from-blue-400 to-teal-400" />
+                        <div className="mt-1 h-2.5 w-2.5 rounded-full bg-linear-to-r from-blue-400 to-teal-400" />
                         <div>
                           <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">
                             {t.name}

@@ -41,7 +41,7 @@ export const TrustedBy = () => {
       className="relative py-16 md:py-20 px-4 md:px-8 overflow-hidden"
     >
       {/* Background Base */}
-      <div className="absolute inset-0 bg-slate-100/80 dark:bg-white/[0.02]" />
+      <div className="absolute inset-0 bg-slate-100/80 dark:bg-white/2" />
 
       {/* Radial Glow - esquerda */}
       <div
@@ -64,15 +64,15 @@ export const TrustedBy = () => {
       />
 
       {/* Borda superior suave */}
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-slate-300 dark:via-slate-700 to-transparent" />
+      <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-slate-300 dark:via-slate-700 to-transparent" />
 
       {/* Borda inferior suave */}
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-slate-300 dark:via-slate-700 to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-slate-300 dark:via-slate-700 to-transparent" />
 
       {/* Conteúdo */}
       <div className="relative max-w-7xl mx-auto">
         {/* Divider + Label */}
-        <SectionTitle title="Trusted By" className="font-medium" />
+        <SectionTitle  title="Trusted By" />
         <div className="flex items-center gap-4 mb-12">
           <div className="flex-1 h-px bg-slate-200 dark:bg-slate-800" />
           <p className="text-sm font-medium tracking-widest uppercase text-slate-500 dark:text-slate-500 text-center whitespace-wrap">

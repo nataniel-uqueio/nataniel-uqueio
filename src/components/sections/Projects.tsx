@@ -41,7 +41,7 @@ export const Projects = () => {
   const content =
     language === 'pt'
       ? {
-          title: 'Projetos',
+          title: 'Projectos',
           subtitle:
             'Algumas experiências onde a estratégia, o produto e o código se alinham.',
         }
@@ -79,7 +79,7 @@ export const Projects = () => {
                 whileHover={{ y: -6, scale: 1.01 }}
                 className="group relative overflow-hidden rounded-[28px] border border-slate-200/80 bg-white/80 shadow-[0_20px_70px_rgba(15,23,42,0.06)] backdrop-blur-xl transition-all duration-300 dark:border-slate-800/70 dark:bg-slate-900/70"
               >
-                <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-blue-500 to-teal-400" />
+                <div className="absolute inset-x-0 bottom-0 h-1 bg-linear-to-r from-blue-500 to-teal-400" />
 
                 {thumbnail && (
                   <div className="h-44 w-full overflow-hidden">

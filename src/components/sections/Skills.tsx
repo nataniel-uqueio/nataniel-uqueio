@@ -5,6 +5,7 @@ import { useInView } from 'react-intersection-observer';
 import { useLanguage } from '../../hooks/useLanguage';
 import { skillCategories } from '../../data/skills';
 import clsx from 'clsx';
+import { SectionTitle } from '../common/SectionTitle';
 
 export const Skills = () => {
   const { language } = useLanguage();
@@ -63,19 +64,20 @@ export const Skills = () => {
           variants={titleVariants}
           initial="hidden"
           animate={inView ? 'visible' : 'hidden'}
-          className="text-center mb-16"
+          className="mb-16"
         >
-          <p className="text-sm font-semibold tracking-widest uppercase text-blue-600 dark:text-blue-400 mb-4">
+          <p className="text-center text-sm font-semibold tracking-widest uppercase text-blue-600 dark:text-blue-400 mb-4">
             {language === 'pt' ? 'O que sei fazer' : 'What I know'}
           </p>
-          <h2 className="text-4xl md:text-5xl font-bold text-slate-900 dark:text-slate-100 mb-4">
-            {language === 'pt' ? 'Habilidades' : 'Skills'}
-          </h2>
-          <p className="text-lg text-slate-600 dark:text-slate-400 max-w-xl mx-auto">
-            {language === 'pt'
-              ? 'Tecnologias e ferramentas que uso para construir produtos modernos'
-              : 'Technologies and tools I use to build modern products'}
-          </p>
+          <SectionTitle
+            title={language === 'pt' ? 'Habilidades' : 'Skills'}
+            subtitle={
+              language === 'pt'
+                ? 'Tecnologias e ferramentas que uso para construir produtos modernos'
+                : 'Technologies and tools I use to build modern products'
+            }
+            centered
+          />
         </motion.div>
 
         {/* Category Tabs */}
@@ -83,9 +85,7 @@ export const Skills = () => {
           variants={titleVariants}
           initial="hidden"
           animate={inView ? 'visible' : 'hidden'}
-          className={clsx(
-            'flex flex-wrap justify-center gap-2 md:gap-3 mb-12',
-          )}
+          className={clsx('flex flex-wrap justify-center gap-2 md:gap-3 mb-12')}
         >
           {Object.entries(skillCategories).map(([key, category]) => (
             <button
@@ -95,16 +95,16 @@ export const Skills = () => {
                 'flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-medium',
                 'transition-all duration-200',
                 activeCategory === key
-                  ? 'bg-blue-600 dark:bg-blue-600 text-white shadow-lg shadow-blue-600/30'
+                  ? 'bg-blue-600 dark:bg-blue-600 text-white  shadow-lg shadow-blue-600/30'
                   : clsx(
                       'bg-slate-100 dark:bg-white/5',
                       'text-slate-700 dark:text-slate-400',
                       'hover:bg-slate-200 dark:hover:bg-white/10',
-                      'border border-slate-200 dark:border-white/10'
-                    )
+                      'border border-slate-200 dark:border-white/10',
+                    ),
               )}
             >
-              <span>{category.icon}</span>
+              <span className="">{category.icon}</span>
               <span>{category[language].label}</span>
             </button>
           ))}
@@ -147,7 +147,7 @@ export const Skills = () => {
                     'shadow-sm dark:shadow-none',
                     'hover:border-blue-400 dark:hover:border-blue-500/50',
                     'hover:shadow-md hover:shadow-blue-500/10',
-                    'transition-all duration-200 cursor-default'
+                    'transition-all duration-200 cursor-default',
                   )}
                 >
                   {/* Skill Name */}
@@ -165,7 +165,7 @@ export const Skills = () => {
                             'w-1.5 h-1.5 rounded-full transition-colors duration-200',
                             i < skill.level!
                               ? 'bg-blue-500 dark:bg-blue-400 group-hover:bg-blue-600 dark:group-hover:bg-blue-300'
-                              : 'bg-slate-200 dark:bg-white/15'
+                              : 'bg-slate-200 dark:bg-white/15',
                           )}
                         />
                       ))}

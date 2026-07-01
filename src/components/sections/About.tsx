@@ -94,13 +94,13 @@ export const About = () => {
           className="grid items-start gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12"
         >
           <motion.div variants={itemVariants} className="space-y-6">
-            <div className="relative overflow-hidden rounded-[32px] border border-slate-200/80 bg-white/80 p-8 shadow-[0_24px_90px_rgba(15,23,42,0.08)] backdrop-blur-xl dark:border-slate-800/70 dark:bg-slate-900/75">
+            <div className="relative overflow-hidden rounded-4xl border border-slate-200/80 bg-white/80 p-8 shadow-[0_24px_90px_rgba(15,23,42,0.08)] backdrop-blur-xl dark:border-slate-800/70 dark:bg-slate-900/75">
               <div className="absolute right-6 top-6 rounded-full border border-blue-400/20 bg-blue-500/10 p-2 text-blue-600 dark:text-blue-300">
                 <FiStar className="h-4 w-4" />
               </div>
 
               <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.25em] text-slate-500 dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-400">
-                <span className="h-2 w-2 rounded-full bg-gradient-to-r from-blue-500 to-teal-400" />
+                <span className="h-2 w-2 rounded-full bg-linear-to-r from-blue-500 to-teal-400" />
                 {language === 'pt' ? 'Perfil estratégico' : 'Strategic profile'}
               </div>
 
@@ -133,7 +133,7 @@ export const About = () => {
           </motion.div>
 
           <motion.div variants={itemVariants}>
-            <div className="relative overflow-hidden rounded-[32px] border border-slate-200/70 bg-linear-to-br from-slate-900 via-slate-800 to-slate-900 p-8 text-white shadow-[0_24px_90px_rgba(15,23,42,0.24)] dark:border-slate-800/70">
+            <div className="relative overflow-hidden rounded-4xl border border-slate-200/70 bg-linear-to-br from-slate-900 via-slate-800 to-slate-900 p-8 text-white shadow-[0_24px_90px_rgba(15,23,42,0.24)] dark:border-slate-800/70">
               <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(255,255,255,0.16),transparent_35%)]" />
               <div className="relative">
                 <div className="flex items-center gap-3">

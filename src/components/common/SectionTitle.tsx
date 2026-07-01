@@ -1,53 +1,82 @@
-import type { ReactNode } from 'react';
+import type { ElementType, ReactNode } from 'react';
+import { motion } from 'framer-motion';
 import clsx from 'clsx';
 
 interface SectionTitleProps {
-  title: string;
+  title: ReactNode;
   subtitle?: ReactNode;
   centered?: boolean;
   className?: string;
+  as?: ElementType;
+  divider?: boolean;
 }
 
-export const SectionTitle = ({
+export function SectionTitle({
   title,
   subtitle,
   centered = true,
   className,
-}: SectionTitleProps) => {
+  as: Heading = 'h2',
+  divider = true,
+}: SectionTitleProps) {
   return (
-    <div
+    <motion.header
+      initial={{ opacity: 0, y: 24 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.25 }}
+      transition={{ duration: 0.5, ease: 'easeOut' }}
       className={clsx(
-        'mb-12',
+        'mb-14 md:mb-16',
         centered && 'text-center',
         className
       )}
     >
-      <h2
+      <Heading
         className={clsx(
-          'text-4xl md:text-5xl font-bold mb-4',
-          'text-slate-900 dark:text-slate-50',
-          'animate-slideUp'
+          'text-3xl md:text-4xl',
+          'font-semibold',
+          'tracking-tight',
+          'leading-tight',
+          'text-slate-800 dark:text-slate-100'
         )}
       >
         {title}
-      </h2>
+      </Heading>
 
       {subtitle && (
-        <p
+        <motion.p
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.15, duration: 0.4 }}
           className={clsx(
-            'text-lg md:text-xl',
-            'text-slate-600 dark:text-slate-400',
+            'mt-5',
             'max-w-2xl',
+            'text-base md:text-lg',
+            'leading-8',
+            'text-slate-600 dark:text-slate-400',
             centered && 'mx-auto'
           )}
         >
           {subtitle}
-        </p>
+        </motion.p>
       )}
 
-      {centered && (
-        <div className="h-1 w-16 bg-blue-600 dark:bg-blue-500 rounded-full mx-auto mt-6" />
+      {divider && (
+        <motion.div
+          initial={{ width: 0, opacity: 0 }}
+          whileInView={{ width: 48, opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.25, duration: 0.4 }}
+          className={clsx(
+            'mt-7',
+            'h-1',
+            'rounded-full',
+            'bg-blue-500 dark:bg-blue-400',
+            centered && 'mx-auto'
+          )}
+        />
       )}
-    </div>
+    </motion.header>
   );
-};
+}
