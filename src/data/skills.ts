@@ -89,4 +89,15 @@ export const skillCategories: Record<string, SkillCategory> = {
       { name: 'Fórmulas Complexas', level: 5 },
     ],
   },
+  databases: {
+    pt: { label: 'Bases de Dados', description: 'Armazenamento e gestão de dados' },
+    en: { label: 'Databases', description: 'Data storage and management' },
+    icon: '🗄️',
+    skills: [
+      { name: 'MySQL', level: 5 },
+      { name: 'PostgreSQL', level: 4 },
+      { name: 'MongoDB', level: 3 },
+      { name: 'Supabase DB', level: 4 },
+    ],
+  },
 };
