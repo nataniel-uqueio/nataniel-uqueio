@@ -3,10 +3,11 @@ import type { Variants } from 'framer-motion';
 // import { useLanguage } from '../../hooks/useLanguage';
 import { Button } from '../common/Button';
 import clsx from 'clsx';
-import { HiArrowRight } from 'react-icons/hi2';
+import { BiDownload, BiLocationPlus } from 'react-icons/bi';
+import { AnimatedRoles } from '../common';
 
 export const Hero = () => {
-//   const { t } = useLanguage();
+  //   const { t } = useLanguage();
 
   const containerVariants: Variants = {
     hidden: { opacity: 0 },
@@ -37,7 +38,7 @@ export const Hero = () => {
       id="home"
       className={clsx(
         'relative min-h-screen  mt-0 flex items-center justify-center',
-        'pt-20 pb-20 md:pt-0 md:pb-0 px-4 md:px-8'
+        'pt-20 pb-20 md:pt-0 md:pb-0 px-4 md:px-8',
       )}
     >
       {/* Background Gradient Blob (decorativo) */}
@@ -45,11 +46,11 @@ export const Hero = () => {
         className={clsx(
           'absolute inset-0 -z-10 overflow-hidden',
           'before:absolute before:top-0 before:left-1/4 before:w-96 before:h-96',
-          "before:bg-gradient-to-r before:from-[#2563eb]/18 before:to-[#14b8a6]/18 before:rounded-full before:blur-3xl",
+          'before:bg-gradient-to-r before:from-[#2563eb]/18 before:to-[#14b8a6]/18 before:rounded-full before:blur-3xl',
           'after:absolute after:bottom-0 after:right-1/4 after:w-96 after:h-96',
-          "after:bg-gradient-to-r after:from-[#14b8a6]/18 after:to-[#2563eb]/18 after:rounded-full after:blur-3xl",
+          'after:bg-gradient-to-r after:from-[#14b8a6]/18 after:to-[#2563eb]/18 after:rounded-full after:blur-3xl',
           'dark:before:from-[#2563eb]/12 dark:before:to-[#14b8a6]/12',
-          'dark:after:from-[#14b8a6]/12 dark:after:to-[#2563eb]/12'
+          'dark:after:from-[#14b8a6]/12 dark:after:to-[#A855F7]/12',
         )}
       />
 
@@ -70,30 +71,32 @@ export const Hero = () => {
               </p>
             </motion.div>
 
-           {/* Main Heading */}
+            {/* Main Heading */}
             <motion.div variants={itemVariants}>
               <h1
                 className={clsx(
                   'text-5xl md:text-7xl font-bold leading-tight',
-                  'text-slate-950 dark:text-slate-100'
+                  'text-slate-950 dark:text-slate-100',
                 )}
               >
-                <span className="bg-gradient-to-r from-[#2563eb] to-[#14b8a6] bg-clip-text text-transparent">
+                <span className="bg-linear-to-r from-[#2563eb] to-[#A855F7] bg-clip-text text-transparent">
                   Nataniel Uqueio
                 </span>
               </h1>
             </motion.div>
 
             {/* Subtitle */}
+
             <motion.div variants={itemVariants}>
-              <h2
-                className={clsx(
-                  'text-2xl md:text-4xl font-bold',
-                  'text-slate-700 dark:text-slate-300'
-                )}
-              >
-                Full-Stack Developer
-              </h2>
+              <AnimatedRoles
+                roles={[
+                  'Full-Stack Developer',
+                  'React & Next.js Dev',
+                  'PHP Developer',
+                  'UI/UX Enthusiast',
+                ]}
+                className="text-2xl md:text-4xl font-medium text-slate-800 dark:text-slate-100"
+              />
             </motion.div>
 
             {/* Description */}
@@ -101,7 +104,7 @@ export const Hero = () => {
               <p
                 className={clsx(
                   'text-lg leading-relaxed max-w-xl',
-                  'text-slate-600 dark:text-slate-400'
+                  'text-slate-600 dark:text-slate-400',
                 )}
               >
                 Construo experiências web modernas e acessíveis com{' '}
@@ -127,8 +130,8 @@ export const Hero = () => {
             >
               <a href="#projects">
                 <Button className="w-full sm:w-auto flex items-center justify-center gap-2 group">
-                  Ver Projetos
-                  <HiArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                  Baixar CV
+                  <BiDownload className="w-5 h-5 group-hover:translate-y-1 transition-transform" />
                 </Button>
               </a>
               <a href="#contact">
@@ -148,58 +151,162 @@ export const Hero = () => {
 
           {/* Right - Image */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.8, rotate: -5 }}
-            animate={{ opacity: 1, scale: 1, rotate: 0 }}
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
             transition={{
               type: 'spring',
               stiffness: 100,
               damping: 20,
               delay: 0.4,
             }}
-            className="hidden md:flex justify-center"
+            className="hidden md:flex justify-center relative"
           >
+            {/* Background Glow */}
             <div
-              className={clsx(
-                'relative w-80 h-96 rounded-[1.75rem] overflow-hidden border border-white/50',
-                'shadow-[0_24px_70px_rgba(37,99,235,0.16)] dark:border-white/10 dark:shadow-[0_24px_70px_rgba(2,8,23,0.35)]'
-              )}
+              className="
+                absolute
+                w-125
+                h-125
+                rounded-full
+                bg-[#7C82FF]/15
+                blur-[120px]
+                -z-10
+
+              "
+            />
+
+            {/* Main Card */}
+            <div
+              className="
+                relative
+                w-100
+                h-125
+                rounded-4xl
+                overflow-hidden
+                bg-[#12121A]/70
+                backdrop-blur-xl
+            
+                shadow-[0_0_80px_rgba(124,130,255,0.9)]
+                dark:shadow-[0_0_80px_rgba(124,130,255,0.6)] 
+
+              "
             >
-              {/* Gradient Border */}
+              {/* Neon Border */}
               <div
-                className={clsx(
-                  'absolute inset-0 rounded-2xl',
-                  'bg-gradient-to-br from-[#2563eb] to-[#14b8a6]',
-                  'p-1 -z-10'
-                )}
+                className="
+                  absolute inset-0
+                  rounded-4xl
+                  pointer-events-none
+
+                  bg-linear-to-br
+                  from-[#7C82FF]
+                  via-transparent
+                  to-[#A855F7]
+
+                  opacity-40
+                "
               />
 
-              {/* Image Container */}
-              <div
-                className={clsx(
-                  'relative w-full h-full rounded-2xl overflow-hidden',
-                  'bg-slate-200 dark:bg-slate-800'
-                )}
-              >
-                {/* Placeholder Avatar - Grayscale to Color on Hover */}
-                <motion.img
-                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop"
-                  alt="Profile"
-                  initial={{ filter: 'grayscale(100%)' }}
-                  whileHover={{ scale: 1.1, rotate: 2 }}
-                  transition={{ duration: 0.5 }}
-                  className={clsx(
-                    'w-full h-full object-cover  transition-all duration-500',
-                  )}
-                />
+              {/* Photo */}
+              <motion.img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop"
+                alt="Profile"
+                whileHover={{
+                  scale: 1.04,
+                }}
+                transition={{
+                  duration: 0.5,
+                }}
+                className="
+                  w-full
+                  h-full
+                  object-cover
+                "
+              />
 
-                {/* Overlay Gradient */}
-                <div
-                  className={clsx(
-                    'absolute inset-0',
-                    'bg-gradient-to-t from-[#07111f]/45 via-transparent to-transparent',
-                    'dark:from-[#07111f]/65'
-                  )}
-                />
+              {/* Overlay */}
+              <div
+                className="
+                  absolute inset-0
+                  bg-linear-to-t
+                  from-[#0A0A0F]
+                  via-transparent
+                  to-transparent
+                "
+              />
+
+              {/* Floating Info Card */}
+              <div
+                className="
+                  absolute
+                  bottom-8
+                  left-6
+                  right-6
+
+                  rounded-3xl
+
+                  bg-black/50
+                  backdrop-blur-md
+
+                  border border-white/10
+
+                  p-4
+                "
+              >
+                <div className="flex items-center gap-2 mb-2">
+                  <div className="relative flex items-center justify-center">
+                    <span
+                      className="
+                        absolute
+                        w-2 h-2
+                        rounded-full
+                        bg-[#7C82FF]
+                        animate-ping
+                        opacity-75
+                      "
+                    />
+
+                    <span
+                      className="
+                        relative
+                        w-2 h-2
+                        rounded-full
+                        bg-[#7C82FF]
+                        shadow-[0_0_12px_rgba(124,130,255,0.8)]
+                      "
+                    />
+                  </div>
+                  <span className="text-sm text-[#A3A3B2] font-light">
+                    Available for work
+                  </span>
+                </div>
+
+                <h3
+                  className="
+                    text-xl
+                    font-medium
+                    leading-snug
+                    text-white
+                  "
+                >
+                  Full-Stack{' '}
+                  <span
+                    className="
+                      bg-linear-to-r
+                      from-[#7C82FF]
+                      to-[#A855F7]
+                      bg-clip-text
+                      text-transparent
+                      pl-1
+                    "
+                  >
+                    Developer
+                  </span>
+                </h3>
+
+                <p className="mt-2 text-[#A3A3B2] text-sm font-light flex items-center gap-1">
+                  <BiLocationPlus /> Mozambique • GMT+2
+                </p>
               </div>
             </div>
           </motion.div>
@@ -245,7 +352,7 @@ const SocialLink = ({ href, icon }: SocialLinkProps) => {
         'text-slate-600 dark:text-slate-400',
         'hover:text-[#2563eb] dark:hover:text-[#5b8cff]',
         'transition-colors duration-200',
-        'font-medium text-sm'
+        'font-medium text-sm',
       )}
     >
       {icon}
