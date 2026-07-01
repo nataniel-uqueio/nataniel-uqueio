@@ -65,6 +65,9 @@
 
   * {
     border-color: var(--color-border-light);
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
   }
 
   html.dark * {

@@ -1,5 +1,5 @@
 import { Header } from '../components/layout';
-import { Hero, TrustedBy } from '../components/sections';
+import { About, Hero, TrustedBy } from '../components/sections';
 import { Toaster } from 'sonner';
 
 export default function Home() {
@@ -9,6 +9,7 @@ export default function Home() {
       <main>
         <Hero />
         <TrustedBy />
+        <About />
         {/* Próximas seções */}
       </main>
       <Toaster position="bottom-right" theme="system" />
