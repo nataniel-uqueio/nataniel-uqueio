@@ -6,7 +6,7 @@ import type { ExperienceItem } from '../../../data/experience';
 import { ExperienceDot } from './ExperienceDot';
 import { ExperienceAchievements } from './ExperienceAchievements';
 import { ExperienceTechStack } from './ExperienceTechStack';
-import { getDuration, formatPeriod } from '../../../utils/formatDate';
+import { getDuration, formatPeriod } from '../../../utils/formatData';
 
 interface ExperienceCardProps {
   exp: ExperienceItem;

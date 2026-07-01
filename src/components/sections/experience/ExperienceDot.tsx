@@ -34,7 +34,7 @@ export const ExperienceDot = ({
       initial="hidden"
       animate={inView ? 'visible' : 'hidden'}
       className={clsx(
-        'relative z-10 flex-shrink-0',
+        'relative z-10 shrink-0',
         'flex items-center justify-center',
         'w-12 h-12 rounded-full',
         'md:absolute md:left-1/2 md:-translate-x-1/2 md:top-6',

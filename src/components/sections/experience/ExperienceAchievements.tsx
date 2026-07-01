@@ -22,7 +22,7 @@ export const ExperienceAchievements = ({
           transition={{ delay: index * 0.15 + i * 0.05 + 0.3 }}
           className="flex items-start gap-2"
         >
-          <HiOutlineCheckCircle className="w-4 h-4 text-blue-500 dark:text-blue-400 flex-shrink-0 mt-0.5" />
+          <HiOutlineCheckCircle className="w-4 h-4 text-blue-500 dark:text-blue-400 shrink-0 mt-0.5" />
           <span className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
             {achievement}
           </span>
