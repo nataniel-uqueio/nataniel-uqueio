@@ -1,5 +1,13 @@
 import { Header } from '../components/layout';
-import { About, Experience, Formation, Hero, Projects, Skills, TrustedBy } from '../components/sections';
+import {
+  Hero,
+  TrustedBy,
+  About,
+  Skills,
+  Experience,
+  Formation,
+  Projects
+} from '../components/sections';
 import { Toaster } from 'sonner';
 
 export default function Home() {
