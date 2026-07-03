@@ -66,57 +66,87 @@ export const Projects = () => {
               <motion.article
                 key={project.id}
                 variants={itemVariants}
-                whileHover={{ y: -6, scale: 1.01 }}
-                className="group relative overflow-hidden rounded-[28px] border border-slate-200/80 bg-white/80 shadow-[0_20px_70px_rgba(15,23,42,0.06)] backdrop-blur-xl transition-all duration-300 dark:border-slate-800/70 dark:bg-slate-900/70"
+                className="
+                  group relative overflow-hidden
+                  rounded-[28px]
+                  border border-slate-200/70
+                  bg-white/80 backdrop-blur-xl
+                  shadow-[0_20px_70px_rgba(15,23,42,0.08)]
+                  transition-all duration-300
+                  dark:border-slate-800/70 dark:bg-slate-900/70
+                "
               >
-                <div className="absolute inset-x-0 bottom-0 h-1 bg-linear-to-r from-blue-500 to-teal-400" />
-
+                {/* IMAGE SECTION */}
                 {thumbnail && (
-                  <div className="h-44 w-full overflow-hidden">
+                  <div className="relative h-52 w-full overflow-hidden">
                     <img
                       src={thumbnail}
                       alt={data.title}
-                      className="w-full h-full object-cover"
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />
-                  </div>
-                )}
 
-                <div className="p-7">
-                  <div className="flex items-start justify-between gap-4">
-                    <div>
-                      <p className="text-sm font-semibold uppercase tracking-[0.24em] text-slate-500 dark:text-slate-400">
-                        {language === 'pt' ? 'Case Study' : 'Case Study'}
+                    {/* gradient overlay */}
+                    <div className="absolute inset-0 bg-linear-to-t from-black/70 via-black/30 to-transparent" />
+
+                    {/* TITLE OVER IMAGE */}
+                    <div className="absolute bottom-4 left-5 right-5">
+                      <p className="text-xs font-medium uppercase tracking-[0.25em] text-white/70">
+                        Case Study
                       </p>
-                      <h3 className="mt-2 text-2xl font-semibold text-slate-900 dark:text-slate-50">
+
+                      <h3 className="mt-1 text-2xl font-semibold text-white leading-tight">
                         {data.title}
                       </h3>
                     </div>
-                    <div className="rounded-2xl border border-slate-200 bg-slate-50 p-2 text-slate-600 transition-colors duration-200 group-hover:border-blue-400 group-hover:text-blue-600 dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-300">
+
+                    {/* arrow badge */}
+                    <div className="absolute right-4 top-4 rounded-2xl bg-black/30 p-2 text-white backdrop-blur-md opacity-80 group-hover:opacity-100 transition">
                       <FiArrowUpRight className="h-5 w-5" />
                     </div>
                   </div>
+                )}
 
-                  <p className="mt-5 text-base leading-7 text-slate-600 dark:text-slate-400">
+                {/* CONTENT */}
+                <div className="p-6">
+                  <p className="text-sm leading-7 text-slate-600 dark:text-slate-400">
                     {data.description}
                   </p>
 
-                  <div className="mt-6 flex flex-wrap gap-2">
-                    {project.tech.map((tech) => (
+                  {/* TECH */}
+                  <div className="mt-5 flex flex-wrap gap-2">
+                    {project.tech.slice(0, 4).map((tech) => (
                       <span
                         key={tech}
-                        className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-700 dark:border-slate-700 dark:bg-slate-800/70 dark:text-slate-300"
+                        className="
+                          rounded-full
+                          border border-slate-200/70
+                          bg-slate-50/70
+                          px-3 py-1.5
+                          text-xs font-medium
+                          text-slate-700
+                          dark:border-slate-700
+                          dark:bg-slate-800/60
+                          dark:text-slate-300
+                        "
                       >
                         {tech}
                       </span>
                     ))}
                   </div>
 
-                  <div className="mt-8 flex items-center gap-3">
+                  {/* ACTIONS */}
+                  <div className="mt-7 flex items-center justify-between">
                     <a
                       href={project.github}
                       target="_blank"
                       rel="noreferrer"
-                      className="inline-flex items-center gap-2 rounded-full border border-slate-200 px-3 py-2 text-sm font-medium text-slate-700 transition-all duration-200 hover:border-blue-400 hover:text-blue-600 dark:border-slate-700 dark:text-slate-300 dark:hover:border-teal-400 dark:hover:text-teal-300"
+                      className="
+                        inline-flex items-center gap-2
+                        text-sm font-medium
+                        text-slate-700 dark:text-slate-300
+                        hover:text-blue-600 dark:hover:text-teal-300
+                        transition
+                      "
                     >
                       <FiGithub className="h-4 w-4" />
                       {t('projects.github')}
@@ -129,14 +159,22 @@ export const Projects = () => {
                         e.stopPropagation();
                         setOpenProject(project);
                       }}
-                      className="inline-flex items-center gap-2 rounded-full border border-slate-200 px-3 py-2 text-sm font-medium text-slate-700 transition-all duration-200 hover:border-blue-400 hover:text-blue-600 dark:border-slate-700 dark:text-slate-300 dark:hover:border-teal-400 dark:hover:text-teal-300"
+                      className="
+                        rounded-full
+                        bg-slate-900
+                        px-4 py-2
+                        text-sm font-medium text-white
+                        hover:bg-blue-600
+                        transition
+                      "
                     >
                       {t('projects.cta')}
                     </button>
                   </div>
                 </div>
 
-                <div className="absolute inset-0 rounded-[28px] border border-transparent transition-all duration-300 group-hover:border-blue-400/30 pointer-events-none" />
+                {/* hover border glow */}
+                <div className="absolute inset-0 rounded-[28px] border border-transparent group-hover:border-blue-500/20 pointer-events-none transition" />
               </motion.article>
             );
           })}
@@ -148,7 +186,7 @@ export const Projects = () => {
           onClose={() => setOpenProject(null)}
           title={openProject ? openProject[language].title : ''}
           images={openProject ? openProject.images : []}
-          tools={openProject ? openProject.tools : []}
+          tools={openProject ? openProject[language].tools : []}
           description={openProject ? openProject[language].description : ''}
         />
       </div>
