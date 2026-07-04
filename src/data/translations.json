@@ -3,54 +3,284 @@
     "nav": {
       "home": "Início",
       "about": "Sobre",
-      "projects": "Projetos",
       "skills": "Habilidades",
+      "projects": "Projectos",
       "experience": "Experiência",
-      "contact": "Contato"
+      "Formation": "Formação",
+      "contact": "Contacto",
+      "closeMenu": "Fechar menu"
+    },
+    "header": {
+      "name": "Nataniel UQ",
+      "role": "Full-Stack Developer",
+      "toggleMenu": "Abrir menu"
+    },
+    "theme": {
+      "toggle": "Alternar tema"
+    },
+    "language": {
+      "toggle": "Alternar idioma"
     },
     "hero": {
-      "greeting": "Olá, eu sou",
-      "title": "Desenvolvedor Full-Stack",
-      "subtitle": "Construo experiências web modernas com React, Next.js e PHP",
-      "cta": "Ver meus projetos"
+      "greeting": "Olá, sou",
+      "name": "Nataniel Uqueio",
+      "description": {
+        "lineBef": "Construo experiências web modernas com",
+        "lineAfter": ". Foco em design pixel-perfect e código limpo."
+      },
+      "roles": [
+        "Desenvolvedor Full-Stack",
+        "Dev React & Next.js",
+        "Desenvolvedor Web",
+        "Entusiasta de UI/UX"
+      ],
+      "cta": {
+        "cvDownload": "Baixar CV",
+        "mailTo": "Entrar em contacto"
+      },
+      "available": "Disponível para novos projectos",
+      "mainRole": {
+        "first": "Desenvolvedor",
+        "end": "Web"
+      },
+      "country": "Moçambique",
+      "province": "Maputo",
+      "more": "Explorar"
+    },
+    "trustedBy": {
+      "title": "Confiado por",
+      "subtitle": "Empresas e organizações que confiaram no meu trabalho"
     },
     "about": {
       "title": "Sobre mim",
-      "description": "Desenvolvedor baseado em Moçambique..."
+      "subtitle": "Produtos digitais construídos com foco em clareza, performance e impacto",
+      "badge": "Perfil estratégico",
+      "intro": "Desenvolvedor full-stack que transforma ideias em experiências web claras, rápidas e funcionais. Trabalho na intersecção entre design, código e estratégia.",
+      "body": "As melhores soluções surgem quando a técnica serve a intenção. Combino arquitectura sólida, interfaces cuidadas e atenção ao detalhe para entregar produtos que fazem diferença.",
+      "drivesMe": "O que me move",
+      "highlights": {
+        "first": "Interfaces limpas, acessíveis e com identidade visual forte.",
+        "second": "Soluções simples, escaláveis e bem arquitectadas.",
+        "third": "Mentalidade prática, colaborativa e orientada a resultados."
+      },
+      "stackTitle": "Stack que mais uso",
+      "cta": "Ver projectos"
+    },
+    "skills": {
+      "intro": "O que sei fazer",
+      "title": "Habilidades",
+      "subtitle": "Tecnologias e ferramentas com que construo produtos eficazes"
+    },
+    "experience": {
+      "intro": "Onde Estive",
+      "title": "Experiência",
+      "subtitle": "Projectos e contextos onde apliquei e desenvolvi as minhas competências",
+      "cardCount": "experiências",
+      "current": "Actual"
+    },
+    "formation": {
+      "header": "Como me formei",
+      "title": "Formação",
+      "subtitle": "Percurso académico e aprendizagem contínua ao longo da carreira",
+      "tabs": {
+        "academic": "Formação Académica",
+        "courses": "Cursos & Certificados"
+      },
+      "filters": {
+        "all": "Todos",
+        "completed": "Concluídos",
+        "inProgress": "Em Progresso",
+        "finalist": "Finalista"
+      },
+      "status": {
+        "completed": "Concluído",
+        "inProgress": "Em Progresso",
+        "finalist": "Finalista"
+      }
     },
     "projects": {
-      "title": "Projetos em Destaque"
+      "title": "Projectos",
+      "subtitle": "Trabalhos onde estratégia, produto e código se alinham",
+      "github": "Repositório",
+      "cta": "Ver descrição completa",
+      "caseStudy": "Case Study",
+      "modal": {
+        "cta": {
+          "previous": "Anterior",
+          "next": "Próximo"
+        },
+        "tools": "Ferramentas",
+        "close": "Fechar"
+      }
     },
     "contact": {
       "title": "Vamos conversar",
-      "email": "Enviar email"
+      "subtitle": "Experiências digitais que unem estratégia, design e código.",
+      "introTitle": "O seu próximo projecto merece uma presença sólida",
+      "introBody": "De uma landing page a uma plataforma completa, transformo ideias em experiências digitais claras, rápidas e memoráveis.",
+      "introLabel": "Disponível para novos projectos",
+      "formTitle": "Fale comigo",
+      "name": "Nome",
+      "email": "Email",
+      "message": "Mensagem",
+      "submit": "Enviar mensagem",
+      "contactLabel": "Ou contacte-me por",
+      "emailLabel": "Email",
+      "phoneLabel": "Telefone",
+      "linkedinLabel": "LinkedIn",
+      "namePlaceholder": "O seu nome",
+      "emailPlaceholder": "seu@exemplo.com",
+      "messagePlaceholder": "Fale-me sobre o projecto...",
+      "sending": "A enviar...",
+      "sent": "Mensagem enviada!",
+      "sendError": "Erro ao enviar",
+      "footer": {
+        "item1": "Aberto a oportunidades em engenharia de software, consultoria técnica e projectos digitais.",
+        "item2": "Qualidade de código, boas práticas de engenharia e entrega no prazo.",
+        "item3": "Respondo a todas as mensagens em até 24 horas úteis."
+      }
     }
   },
   "en": {
     "nav": {
       "home": "Home",
       "about": "About",
-      "projects": "Projects",
       "skills": "Skills",
+      "projects": "Projects",
       "experience": "Experience",
-      "contact": "Contact"
+      "Formation": "Education",
+      "contact": "Contact",
+      "closeMenu": "Close menu"
+    },
+    "header": {
+      "name": "Nataniel UQ",
+      "role": "Full-Stack Developer",
+      "toggleMenu": "Open menu"
+    },
+    "theme": {
+      "toggle": "Toggle theme"
+    },
+    "language": {
+      "toggle": "Toggle language"
     },
     "hero": {
-      "greeting": "Hey, I'm",
-      "title": "Full-Stack Developer",
-      "subtitle": "I build modern web experiences with React, Next.js and PHP",
-      "cta": "View my projects"
+      "greeting": "Hi, I'm",
+      "name": "Nataniel Uqueio",
+      "description": {
+        "lineBef": "I build modern, accessible web experiences with",
+        "lineAfter": ". Focused on pixel-perfect design and clean code."
+      },
+      "roles": [
+        "Full-Stack Developer",
+        "React & Next.js Dev",
+        "Web Developer",
+        "UI/UX Enthusiast"
+      ],
+      "cta": {
+        "cvDownload": "Download CV",
+        "mailTo": "Get in touch"
+      },
+      "available": "Available for new projects",
+      "mainRole": {
+        "first": "Software",
+        "end": "Engineer"
+      },
+      "country": "Mozambique",
+      "province": "Maputo",
+      "more": "Explore"
+    },
+    "trustedBy": {
+      "title": "Trusted by",
+      "subtitle": "Companies and organisations that have trusted my work"
     },
     "about": {
       "title": "About me",
-      "description": "Developer based in Mozambique..."
+      "subtitle": "Digital products built with clarity, performance and purpose",
+      "badge": "Strategic profile",
+      "intro": "Full-stack developer turning ideas into fast, clear and purposeful web experiences. I work at the intersection of design, code and strategy.",
+      "body": "The best solutions emerge when technique serves intention. I combine solid architecture, thoughtful interfaces and attention to detail to deliver products that truly matter.",
+      "drivesMe": "What drives me",
+      "highlights": {
+        "first": "Clean, accessible interfaces with a strong visual identity.",
+        "second": "Simple, scalable and well-structured solutions.",
+        "third": "Practical, collaborative and results-driven mindset."
+      },
+      "stackTitle": "Stack I use most",
+      "cta": "See projects"
+    },
+    "skills": {
+      "intro": "What I do",
+      "title": "Skills",
+      "subtitle": "Technologies and tools I use to build effective products"
+    },
+    "experience": {
+      "intro": "Where I've Been",
+      "title": "Experience",
+      "subtitle": "Projects and contexts where I applied and developed my skills",
+      "cardCount": "experiences",
+      "current": "Current"
+    },
+    "formation": {
+      "header": "How I was trained",
+      "title": "Education",
+      "subtitle": "Academic background and continuous learning throughout my career",
+      "tabs": {
+        "academic": "Academic Education",
+        "courses": "Courses & Certificates"
+      },
+      "filters": {
+        "all": "All",
+        "completed": "Completed",
+        "inProgress": "In Progress",
+        "finalist": "Finalist"
+      },
+      "status": {
+        "completed": "Completed",
+        "inProgress": "In Progress",
+        "finalist": "Finalist"
+      }
     },
     "projects": {
-      "title": "Featured Projects"
+      "title": "Projects",
+      "subtitle": "Work where strategy, product thinking and code come together",
+      "github": "Repository",
+      "cta": "See full description",
+      "caseStudy": "Case Study",
+      "modal": {
+        "cta": {
+          "previous": "Previous",
+          "next": "Next"
+        },
+        "tools": "Tools",
+        "close": "Close"
+      }
     },
     "contact": {
       "title": "Let's talk",
-      "email": "Send email"
+      "subtitle": "Digital experiences that blend strategy, design and code.",
+      "introTitle": "Your next project deserves a solid presence",
+      "introBody": "From a landing page to a full platform, I turn ideas into clear, fast and memorable digital experiences.",
+      "introLabel": "Available for new projects",
+      "formTitle": "Get in touch",
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Send message",
+      "contactLabel": "Or reach me at",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "linkedinLabel": "LinkedIn",
+      "namePlaceholder": "Your name",
+      "emailPlaceholder": "your@example.com",
+      "messagePlaceholder": "Tell me about your project...",
+      "sending": "Sending...",
+      "sent": "Message sent!",
+      "sendError": "Error sending message",
+      "footer": {
+        "item1": "Open to software engineering roles, technical consulting and digital projects.",
+        "item2": "Code quality, engineering best practices and on-time delivery.",
+        "item3": "All enquiries answered within 24 business hours."
+      }
     }
   }
 }
