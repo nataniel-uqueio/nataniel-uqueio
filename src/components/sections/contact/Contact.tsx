@@ -5,7 +5,7 @@ import { ContactForm } from './ContactForm';
 import { ContactFooter } from './ContactFooter';
 
 export const Contact = () => {
-  const { t, language } = useLanguage();
+  const { t } = useLanguage();
 
   return (
     <section
@@ -22,7 +22,7 @@ export const Contact = () => {
 
         <div className="grid gap-3 lg:gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <ContactInfo t={t} />
-          <ContactForm t={t} language={language} />
+          <ContactForm t={t} />
         </div>
 
         <div className="mt-10 lg:mt-5 flex justify-center">

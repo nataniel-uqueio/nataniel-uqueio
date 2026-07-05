@@ -7,10 +7,8 @@ import { ButtonSpinner } from '../../common/ButtonSpinner';
 
 interface ContactFormProps {
   t: (key: string) => string;
-  language: 'pt' | 'en';
 }
-export const ContactForm = ({ t, language }: ContactFormProps) => {
-
+export const ContactForm = ({ t }: ContactFormProps) => {
   const [loading, setLoading] = useState(false);
   const [form, setForm] = useState({
     name: '',
@@ -19,7 +17,7 @@ export const ContactForm = ({ t, language }: ContactFormProps) => {
   });
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     setForm({
       ...form,
@@ -40,10 +38,10 @@ export const ContactForm = ({ t, language }: ContactFormProps) => {
 
       setForm({ name: '', email: '', message: '' });
 
-      alert(language === 'pt' ? 'Mensagem enviada!' : 'Message sent!');
+      alert(t('contact.sent'));
     } catch (err) {
-        console.error(err);
-      alert(language === 'pt' ? 'Erro ao enviar' : 'Error sending message');
+      console.error(err);
+      alert(t('contact.sendError'));
     } finally {
       setLoading(false);
     }
@@ -68,58 +66,50 @@ export const ContactForm = ({ t, language }: ContactFormProps) => {
       <form onSubmit={handleSubmit} className="space-y-5">
         {/* Name */}
         <div>
-          
-
           <input
             name="name"
             value={form.name}
             onChange={handleChange}
-            placeholder={language === 'pt' ? 'Seu nome' : 'Your name'}
+            placeholder={t('contact.namePlaceholder')}
             className={clsx(
               'w-full rounded-2xl border px-4 py-3 text-[15px]',
               'bg-white/3 text-slate-100 placeholder:text-slate-500',
               'border-white/10 outline-none transition-all',
-              'focus:border-blue-500/60 focus:ring-4 focus:ring-blue-500/10'
+              'focus:border-blue-500/60 focus:ring-4 focus:ring-blue-500/10',
             )}
           />
         </div>
 
         {/* Email */}
         <div>
-
           <input
             name="email"
             type="email"
             value={form.email}
             onChange={handleChange}
-            placeholder="you@example.com"
+            placeholder={t('contact.emailPlaceholder')}
             className={clsx(
               'w-full rounded-2xl border px-4 py-3 text-[15px]',
               'bg-white/3 text-slate-100 placeholder:text-slate-500',
               'border-white/10 outline-none transition-all',
-              'focus:border-blue-500/60 focus:ring-4 focus:ring-blue-500/10'
+              'focus:border-blue-500/60 focus:ring-4 focus:ring-blue-500/10',
             )}
           />
         </div>
 
         {/* Message */}
         <div>
-          
           <textarea
             name="message"
             rows={5}
             value={form.message}
             onChange={handleChange}
-            placeholder={
-              language === 'pt'
-                ? 'Conte-me sobre o projecto...'
-                : 'Tell me about your project...'
-            }
+            placeholder={t('contact.messagePlaceholder')}
             className={clsx(
               'w-full rounded-2xl border px-4 py-3 text-[15px]',
               'bg-white/3 text-slate-100 placeholder:text-slate-500',
               'border-white/10 outline-none transition-all',
-              'focus:border-blue-500/60 focus:ring-4 focus:ring-blue-500/10'
+              'focus:border-blue-500/60 focus:ring-4 focus:ring-blue-500/10',
             )}
           />
         </div>
@@ -130,16 +120,12 @@ export const ContactForm = ({ t, language }: ContactFormProps) => {
           disabled={loading}
           className={clsx(
             'w-full gap-2 justify-center',
-            loading && 'opacity-70 cursor-not-allowed'
+            loading && 'opacity-70 cursor-not-allowed',
           )}
         >
-          {loading
-            ? language === 'pt'
-            ? 'Enviando...'
-            : 'Sending...'
-            : t('contact.submit')}
+          {loading ? t('contact.sending') : t('contact.submit')}
 
-        {loading ? <ButtonSpinner /> : <FiArrowRight className="h-4 w-4" />}
+          {loading ? <ButtonSpinner /> : <FiArrowRight className="h-4 w-4" />}
         </Button>
       </form>
     </motion.div>
