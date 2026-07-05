@@ -6,7 +6,8 @@ import {
   Skills,
   Experience,
   Formation,
-  Projects
+  Projects,
+  Contact,
 } from '../components/sections';
 import { Toaster } from 'sonner';
 
@@ -22,7 +23,7 @@ export default function Home() {
         <Experience />
         <Formation />
         <Projects />
-        {/* Próximas seções */}
+        <Contact />
       </main>
       <Toaster position="bottom-right" theme="system" />
     </>
