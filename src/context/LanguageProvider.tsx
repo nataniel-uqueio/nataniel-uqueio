@@ -1,7 +1,11 @@
 import { useState, type ReactNode } from 'react';
 import translations from '../data/translations.json';
 import type { Translations, TranslationValue } from '../types/translations';
-import { LanguageContext, type Language, type LanguageContextType } from './LanguageContext';
+import {
+  LanguageContext,
+  type Language,
+  type LanguageContextType,
+} from './LanguageContext';
 
 interface LanguageProviderProps {
   children: ReactNode;
@@ -21,11 +25,19 @@ export const LanguageProvider = ({ children }: LanguageProviderProps) => {
 
   const t = (key: string): string => {
     const keys = key.split('.');
-    let value: TranslationValue | string = (translations as Translations)[language];
+    let value: TranslationValue | string = (translations as Translations)[
+      language
+    ];
 
     for (const k of keys) {
-      if (typeof value === 'object' && value !== null && k in value) {
-        value = value[k as keyof typeof value];
+      if (
+        typeof value === 'object' &&
+        value !== null &&
+        !Array.isArray(value) &&
+        k in value
+      ) {
+        const obj = value as { [key: string]: TranslationValue };
+        value = obj[k];
       } else {
         return key;
       }
