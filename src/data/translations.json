@@ -6,13 +6,13 @@
       "skills": "Habilidades",
       "projects": "Projectos",
       "experience": "Experiência",
-      "Formation": "Formação",
+      "formation": "Formação",
       "contact": "Contacto",
       "closeMenu": "Fechar menu"
     },
     "header": {
       "name": "Nataniel UQ",
-      "role": "Full-Stack Developer",
+      "role": "Desenvolvedor Full-Stack",
       "toggleMenu": "Abrir menu"
     },
     "theme": {
@@ -48,7 +48,7 @@
       "more": "Explorar"
     },
     "trustedBy": {
-      "title": "Confiado por",
+      "title": "Trabalhei com",
       "subtitle": "Empresas e organizações que confiaram no meu trabalho"
     },
     "about": {
@@ -64,7 +64,10 @@
         "third": "Mentalidade prática, colaborativa e orientada a resultados."
       },
       "stackTitle": "Stack que mais uso",
-      "cta": "Ver projectos"
+      "cta": {
+        "projects": "Ver projectos",
+        "skills": "Ver todas habilidades"
+      }
     },
     "skills": {
       "intro": "O que sei fazer",
@@ -148,7 +151,7 @@
       "skills": "Skills",
       "projects": "Projects",
       "experience": "Experience",
-      "Formation": "Education",
+      "formation": "Education",
       "contact": "Contact",
       "closeMenu": "Close menu"
     },
@@ -190,7 +193,7 @@
       "more": "Explore"
     },
     "trustedBy": {
-      "title": "Trusted by",
+      "title": "Worked with",
       "subtitle": "Companies and organisations that have trusted my work"
     },
     "about": {
@@ -205,8 +208,11 @@
         "second": "Simple, scalable and well-structured solutions.",
         "third": "Practical, collaborative and results-driven mindset."
       },
-      "stackTitle": "Stack I use most",
-      "cta": "See projects"
+      "stackTitle": "Stack most used",
+      "cta": {
+        "projects": "See projects",
+        "skills": "See full skills"
+      }
     },
     "skills": {
       "intro": "What I do",

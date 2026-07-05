@@ -2,19 +2,20 @@ import { motion } from 'framer-motion';
 import type { Variants } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import clsx from 'clsx';
-import { FiArrowRight, FiCode, FiLayers, FiStar, FiZap } from 'react-icons/fi';
+import { FiArrowRight, FiCode, FiLayers, FiZap } from 'react-icons/fi';
 import { useLanguage } from '../../hooks/useLanguage';
 import { SectionTitle } from '../common';
+import { FaReact } from 'react-icons/fa';
 
 const stack = [
-  { name: 'React', icon: FiCode },
+  { name: 'React', icon: FaReact },
   { name: 'Next.js', icon: FiLayers },
   { name: 'TypeScript', icon: FiZap },
-  { name: 'PHP', icon: FiCode },
+  { name: 'NodeJS', icon: FiCode },
 ];
 
 export const About = () => {
-  const { language } = useLanguage();
+  const { t } = useLanguage();
   const { ref, inView } = useInView({ threshold: 0.2, triggerOnce: true });
 
   const containerVariants: Variants = {
@@ -41,38 +42,11 @@ export const About = () => {
     },
   };
 
-  const content =
-    language === 'pt'
-      ? {
-          title: 'About',
-          subtitle:
-            'Construo produtos digitais com foco em clareza, performance e presença.',
-          intro:
-            'Sou um desenvolvedor full-stack que transforma ideias em experiências web claras, rápidas e memoráveis. Gosto de trabalhar na interseção entre design, código e estratégia, para que cada projeto não seja apenas bonito, mas também útil e fácil de manter.',
-          body: 'Acredito que as melhores soluções surgem quando a técnica serve a intenção. Por isso, costumo unir boa arquitetura, interface cuidada e atenção aos detalhes para entregar produtos que realmente fazem diferença.',
-          highlights: [
-            'Foco em interfaces limpas, acessíveis e com identidade forte.',
-            'Prefiro soluções simples, escaláveis e bem pensadas.',
-            'Trabalho com uma mentalidade prática, colaborativa e orientada a resultados.',
-          ],
-          stackTitle: 'Stack que mais uso',
-          cta: 'Ver projetos',
-        }
-      : {
-          title: 'About',
-          subtitle:
-            'I build digital products with a sharp focus on clarity, performance and presence.',
-          intro:
-            'I am a full-stack developer who turns ideas into web experiences that are clear, fast and memorable. I enjoy working at the intersection of design, code and strategy so each project is not only attractive, but also useful and easy to maintain.',
-          body: 'I believe the best solutions come when technique serves intention. That is why I combine solid architecture, thoughtful interfaces and attention to detail to deliver products that truly make a difference.',
-          highlights: [
-            'Focused on clean, accessible interfaces with a strong identity.',
-            'I prefer simple, scalable and well-structured solutions.',
-            'I work with a practical, collaborative and results-driven mindset.',
-          ],
-          stackTitle: 'Stack I use most',
-          cta: 'See projects',
-        };
+  const highlights = [
+    t('about.highlights.first'),
+    t('about.highlights.second'),
+    t('about.highlights.third'),
+  ];
 
   return (
     <section
@@ -85,51 +59,39 @@ export const About = () => {
       <div className="absolute right-0 bottom-10 h-80 w-80 rounded-full bg-teal-500/10 blur-3xl dark:bg-teal-500/5" />
 
       <div className="relative mx-auto max-w-7xl">
-        <SectionTitle title={content.title} subtitle={content.subtitle} />
+        <SectionTitle title={t('about.title')} subtitle={t('about.subtitle')} />
 
         <motion.div
           variants={containerVariants}
           initial="hidden"
           animate={inView ? 'visible' : 'hidden'}
-          className="grid items-start gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12"
+          className="grid items-start max-w-xl mx-auto lg:max-w-7xl  gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12"
         >
           <motion.div variants={itemVariants} className="space-y-6">
             <div className="relative overflow-hidden rounded-4xl border border-slate-200/80 bg-white/80 p-8 shadow-[0_24px_90px_rgba(15,23,42,0.08)] backdrop-blur-xl dark:border-slate-800/70 dark:bg-slate-900/75">
-              <div className="absolute right-6 top-6 rounded-full border border-blue-400/20 bg-blue-500/10 p-2 text-blue-600 dark:text-blue-300">
-                <FiStar className="h-4 w-4" />
-              </div>
-
               <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.25em] text-slate-500 dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-400">
                 <span className="h-2 w-2 rounded-full bg-linear-to-r from-blue-500 to-teal-400" />
-                {language === 'pt' ? 'Perfil estratégico' : 'Strategic profile'}
+                {t('about.badge')}
               </div>
 
               <p className="mt-6 text-lg leading-8 text-slate-700 dark:text-slate-300">
-                {content.intro}
+                {t('about.intro')}
               </p>
               <p className="mt-4 text-lg leading-8 text-slate-600 dark:text-slate-400">
-                {content.body}
+                {t('about.body')}
               </p>
+              <a
+                href="#projects"
+                className={clsx(
+                  'mt-8 inline-flex items-center gap-2 text-sm font-semibold',
+                  'text-accent dark:text-teal-500 transition-all duration-200 hover:text-white',
+                  'group',
+                )}
+              >
+                {t('about.cta.projects')}
+                <FiArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
+              </a>
             </div>
-
-            <motion.div
-              variants={itemVariants}
-              className="flex flex-wrap gap-3"
-            >
-              {stack.map((item) => {
-                const Icon = item.icon;
-                return (
-                  <motion.div
-                    key={item.name}
-                    whileHover={{ y: -3, scale: 1.02 }}
-                    className="flex items-center gap-2 rounded-full border border-slate-200/80 bg-slate-50/80 px-4 py-2 text-sm font-medium text-slate-700 shadow-sm transition-colors duration-200 dark:border-slate-800 dark:bg-slate-900/70 dark:text-slate-300"
-                  >
-                    <Icon className="h-4 w-4 text-blue-600 dark:text-teal-400" />
-                    {item.name}
-                  </motion.div>
-                );
-              })}
-            </motion.div>
           </motion.div>
 
           <motion.div variants={itemVariants}>
@@ -142,16 +104,32 @@ export const About = () => {
                   </div>
                   <div>
                     <p className="text-sm font-semibold uppercase tracking-[0.24em] text-slate-300">
-                      {content.stackTitle}
+                      {t('about.stackTitle')}
                     </p>
-                    <h3 className="text-xl font-semibold text-white">
-                      {language === 'pt' ? 'O que me move' : 'What drives me'}
-                    </h3>
+                    <motion.div
+                      variants={itemVariants}
+                      className="flex flex-wrap pt-1 gap-3"
+                    >
+                      {stack.map((item) => {
+                        const Icon = item.icon;
+                        return (
+                          <motion.div
+                            key={item.name}
+                            whileHover={{ y: -3, scale: 1.02 }}
+                            className="flex items-center  gap-1 text-xs font-medium text-slate-400  transition-colors duration-200  dark:text-slate-300"
+                          >
+                            <Icon className="h-4 w-4 text-blue-600 dark:text-teal-400" />
+                            {item.name}{' '}
+                            <span className="pl-1 text-slate-500">|</span>
+                          </motion.div>
+                        );
+                      })}
+                    </motion.div>
                   </div>
                 </div>
 
                 <ul className="mt-8 space-y-4">
-                  {content.highlights.map((item) => (
+                  {highlights.map((item) => (
                     <li
                       key={item}
                       className="flex items-start gap-3 text-sm leading-7 text-slate-300"
@@ -161,16 +139,15 @@ export const About = () => {
                     </li>
                   ))}
                 </ul>
-
                 <a
-                  href="#projects"
+                  href="#skills"
                   className={clsx(
                     'mt-8 inline-flex items-center gap-2 text-sm font-semibold',
                     'text-teal-300 transition-all duration-200 hover:text-white',
                     'group',
                   )}
                 >
-                  {content.cta}
+                  {t('about.cta.skills')}
                   <FiArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
                 </a>
               </div>
