@@ -1,8 +1,7 @@
 export type TranslationKey = string;
 
-export interface TranslationValue {
-  [key: string]: string | TranslationValue;
-}
+export type TranslationValue =
+  string | string[] | { [key: string]: TranslationValue };
 
 export interface Translations {
   pt: TranslationValue;
