@@ -4,17 +4,19 @@ import clsx from 'clsx';
 import { BiDownload } from 'react-icons/bi';
 import { AnimatedRoles } from '../../common';
 import { SocialLink } from './SocialLink';
-import { FaGithub, FaLinkedin,  FaWhatsapp } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaWhatsapp } from 'react-icons/fa';
 
 interface HeroTextProps {
   containerVariants: Variants;
   itemVariants: Variants;
   t: (key: string) => string;
+  language: 'pt' | 'en';
 }
 export const HeroText = ({
   containerVariants,
   itemVariants,
   t,
+  language,
 }: HeroTextProps) => {
   return (
     <motion.div
@@ -27,7 +29,6 @@ export const HeroText = ({
       <motion.div variants={itemVariants}>
         <p className="text-md  font-medium italic text-slate-600 dark:text-slate-400">
           👋 {t('hero.greeting')}
-          
         </p>
       </motion.div>
 
@@ -83,7 +84,14 @@ export const HeroText = ({
         variants={itemVariants}
         className="flex flex-col min-[450px]:flex-row  lg:flex-row gap-4 pt-2"
       >
-        <a href="#projects">
+        <a
+          href={
+            language === 'pt'
+              ? './cv/pt/Nataniel-Uqueio_CV.pdf'
+              : './cv/en/Nataniel-Uqueio_CV.pdf'
+          }
+          target="_blank"
+        >
           <Button
             size="lg"
             className="w-70 min-[450px]:w-auto sm:w-auto  flex items-center justify-center gap-2 group"
@@ -105,9 +113,18 @@ export const HeroText = ({
 
       {/* Social Links */}
       <motion.div variants={itemVariants} className="flex gap-3 pt-1 pl-3">
-        <SocialLink href="https://github.com/nataniel-uqueio" icon={<FaGithub size={20} />} />
-        <SocialLink href="https://linkedin.com/in/nataniel-uqueio" icon={<FaLinkedin size={20} />} />
-        <SocialLink href="mailto:hello@example.com" icon={<FaWhatsapp size={20} />} />
+        <SocialLink
+          href="https://github.com/nataniel-uqueio"
+          icon={<FaGithub size={20} />}
+        />
+        <SocialLink
+          href="https://linkedin.com/in/nataniel-uqueio"
+          icon={<FaLinkedin size={20} />}
+        />
+        <SocialLink
+          href="mailto:hello@example.com"
+          icon={<FaWhatsapp size={20} />}
+        />
       </motion.div>
     </motion.div>
   );

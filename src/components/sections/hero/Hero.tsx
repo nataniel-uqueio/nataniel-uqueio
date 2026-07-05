@@ -5,7 +5,7 @@ import { HeroText } from './HeroText';
 import { HeroImage } from './HeroImage';
 
 export const Hero = () => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
 
   const containerVariants: Variants = {
     hidden: { opacity: 0 },
@@ -57,7 +57,7 @@ export const Hero = () => {
         <div className=" grid place-items-center gap-12  lg:grid-cols-2 md:grid-cols-[2fr_1fr] lg:gap-20">
           {/* Left - Text Content */}
        
-          <HeroText containerVariants={containerVariants} itemVariants={itemVariants} t={t} />
+          <HeroText containerVariants={containerVariants} itemVariants={itemVariants} t={t} language={language}/>
           {/* Right - Image */}
           <HeroImage t={t} />
         </div>
