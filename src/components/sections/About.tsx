@@ -65,15 +65,10 @@ export const About = () => {
           variants={containerVariants}
           initial="hidden"
           animate={inView ? 'visible' : 'hidden'}
-          className="grid items-start max-w-xl mx-auto lg:max-w-7xl  gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12"
+          className="grid items-center max-w-xl mx-auto lg:max-w-7xl  gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12"
         >
           <motion.div variants={itemVariants} className="space-y-6">
-            <div className="relative overflow-hidden rounded-4xl border border-slate-200/80 bg-white/80 p-8 shadow-[0_24px_90px_rgba(15,23,42,0.08)] backdrop-blur-xl dark:border-slate-800/70 dark:bg-slate-900/75">
-              <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.25em] text-slate-500 dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-400">
-                <span className="h-2 w-2 rounded-full bg-linear-to-r from-blue-500 to-teal-400" />
-                {t('about.badge')}
-              </div>
-
+            <div className="relative overflow-hidden rounded-4xl   bg-white/80 p-8 shadow-[0_24px_90px_rgba(15,23,42,0.08)] backdrop-blur-xl   dark:bg-slate-900/75">
               <p className="mt-6 text-lg leading-8 text-slate-700 dark:text-slate-300">
                 {t('about.intro')}
               </p>
