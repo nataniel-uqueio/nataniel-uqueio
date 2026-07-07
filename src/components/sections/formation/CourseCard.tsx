@@ -6,7 +6,7 @@ import { StatusBadge } from './StatusBadge';
 import { Badge } from '../../common/Badge';
 import {
   HiOutlineArrowTopRightOnSquare,
-  HiOutlineBookOpen,
+  // HiOutlineBookOpen,
 } from 'react-icons/hi2';
 
 interface CourseCardProps {
@@ -16,12 +16,7 @@ interface CourseCardProps {
   index: number;
 }
 
-const providerColors: Record<string, string> = {
-  Udemy:
-    'bg-orange-100 dark:bg-orange-500/10 text-orange-700 dark:text-orange-400',
-  UniAthena:
-    'bg-teal-100 dark:bg-teal-500/10 text-teal-700 dark:text-teal-400',
-};
+
 
 const cardVariants: Variants = {
   hidden: { opacity: 0, y: 30 },
@@ -45,7 +40,6 @@ export const CourseCard = ({
 }: CourseCardProps) => {
   const data = item[language as 'pt' | 'en'];
   const providerColor =
-    providerColors[data.provider] ??
     'bg-slate-100 dark:bg-white/10 text-slate-700 dark:text-slate-300';
 
   return (
@@ -75,12 +69,12 @@ export const CourseCard = ({
             providerColor
           )}
         >
-          <HiOutlineBookOpen className="w-3.5 h-3.5" />
+          <img src={item.icon} className="w-3.5 h-3.5 " />
           {data.provider}
         </span>
 
         <div className="flex items-center gap-2 shrink-0">
-          <StatusBadge status={item.status} language={language} />
+          <StatusBadge status={item.status}  language={language} />
 
           {item.url && (
             <a

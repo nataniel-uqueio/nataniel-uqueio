@@ -44,7 +44,7 @@ export const AcademicCard = ({
       whileHover={{ y: -4 }}
       transition={{ type: 'spring', stiffness: 200, damping: 20 }}
       className={clsx(
-        'group relative p-8 rounded-2xl',
+        'group relative p-8 rounded-2xl max-w-xl mx-auto',
         'bg-white dark:bg-white/5',
         'border border-slate-200 dark:border-white/10',
         'shadow-sm hover:shadow-xl dark:hover:shadow-purple-500/5',
@@ -61,7 +61,7 @@ export const AcademicCard = ({
         {/* Icon */}
         <div
           className={clsx(
-            'shrink-0 w-14 h-14 rounded-2xl',
+            'shrink-0 w-14 h-14 rounded-2xl ',
             'bg-purple-100 dark:bg-purple-500/10',
             'flex items-center justify-center',
             'border border-purple-200 dark:border-purple-500/20'

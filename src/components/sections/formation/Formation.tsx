@@ -9,17 +9,14 @@ import { CourseCard } from './CourseCard';
 import { academics, courses } from '../../../data/formations';
 import type { FormationStatus } from '../../../data/formations';
 import clsx from 'clsx';
-import {
-  HiOutlineAcademicCap,
-  HiOutlineBookOpen,
-} from 'react-icons/hi2';
+import { HiOutlineAcademicCap, HiOutlineBookOpen } from 'react-icons/hi2';
 
 type Tab = 'academic' | 'courses';
 
 type FilterStatus = 'all' | FormationStatus;
 
 export const Formation = () => {
-  const { language } = useLanguage();
+  const { language, t } = useLanguage();
   const [activeTab, setActiveTab] = useState<Tab>('academic');
   const [activeFilter, setActiveFilter] = useState<FilterStatus>('all');
   const { ref, inView } = useInView({ threshold: 0.1, triggerOnce: true });
@@ -37,22 +34,18 @@ export const Formation = () => {
     {
       key: 'academic' as Tab,
       icon: HiOutlineAcademicCap,
-      pt: 'Formação Académica',
-      en: 'Academic Education',
     },
     {
       key: 'courses' as Tab,
       icon: HiOutlineBookOpen,
-      pt: 'Cursos & Certificados',
-      en: 'Courses & Certificates',
     },
   ];
 
-  const filters: { key: FilterStatus; pt: string; en: string }[] = [
-    { key: 'all', pt: 'Todos', en: 'All' },
-    { key: 'completed', pt: 'Concluídos', en: 'Completed' },
-    { key: 'in-progress', pt: 'Em Progresso', en: 'In Progress' },
-    { key: 'finalist', pt: 'Finalista', en: 'Finalist' },
+  const filters: { key: FilterStatus }[] = [
+    { key: 'all' },
+    { key: 'completed' },
+    { key: 'in-progress' },
+    { key: 'finalist' },
   ];
 
   const filteredCourses =
@@ -68,8 +61,7 @@ export const Formation = () => {
     >
       {/* Background */}
       <div className="absolute inset-0 bg-slate-50/60 dark:bg-white/1.5" />
-      <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-slate-300 dark:via-slate-700 to-transparent" />
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-slate-300 dark:via-slate-700 to-transparent" />
+      {/* <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-slate-300 dark:via-slate-700 to-transparent" /> */}
 
       {/* Glows */}
       <div className="absolute top-1/4 -left-48 w-96 h-96 bg-purple-500/5 rounded-full blur-3xl pointer-events-none" />
@@ -84,16 +76,13 @@ export const Formation = () => {
           className="mb-14"
         >
           <p className="text-center text-sm font-semibold tracking-widest uppercase text-purple-600 dark:text-purple-400 mb-4">
-            {language === 'pt' ? 'Como me formei' : 'How I was trained'}
+            {t('formation.header')}
           </p>
           <SectionTitle
-            title={language === 'pt' ? 'Formação' : 'Education'}
-            subtitle={
-              language === 'pt'
-                ? 'Percurso académico e aprendizagem contínua ao longo da carreira'
-                : 'Academic background and continuous learning throughout my career'
-            }
+            title={t('formation.title')}
+            subtitle={t('formation.subtitle')}
             centered
+            divider={false}
           />
         </motion.div>
 
@@ -104,7 +93,7 @@ export const Formation = () => {
           animate={inView ? 'visible' : 'hidden'}
           className="flex justify-center gap-2 mb-8"
         >
-          {tabs.map(({ key, icon: Icon, pt, en }) => (
+          {tabs.map(({ key, icon: Icon }) => (
             <button
               key={key}
               onClick={() => {
@@ -120,12 +109,12 @@ export const Formation = () => {
                       'bg-slate-100 dark:bg-white/5',
                       'text-slate-700 dark:text-slate-400',
                       'hover:bg-slate-200 dark:hover:bg-white/10',
-                      'border border-slate-200 dark:border-white/10'
-                    )
+                      'border border-slate-200 dark:border-white/10',
+                    ),
               )}
             >
               <Icon className="w-4 h-4" />
-              {language === 'pt' ? pt : en}
+              {t(`formation.tabs.${key}`)}
             </button>
           ))}
         </motion.div>
@@ -141,7 +130,7 @@ export const Formation = () => {
             >
               {filters
                 .filter((f) => f.key !== 'finalist')
-                .map(({ key, pt, en }) => (
+                .map(({ key }) => (
                   <button
                     key={key}
                     onClick={() => setActiveFilter(key)}
@@ -149,23 +138,23 @@ export const Formation = () => {
                       'px-3 py-1.5 rounded-lg text-xs font-semibold',
                       'transition-all duration-200',
                       activeFilter === key
-                        ? 'bg-blue-600 text-white'
+                        ? 'bg-slate-300 text-slate-700'
                         : clsx(
                             'bg-slate-100 dark:bg-white/5',
-                            'text-slate-600 dark:text-slate-400',
+                            'text-slate-500 dark:text-slate-400',
                             'hover:bg-slate-200 dark:hover:bg-white/10',
-                            'border border-slate-200 dark:border-white/10'
-                          )
+                            'border border-slate-200 dark:border-white/10',
+                          ),
                     )}
                   >
-                    {language === 'pt' ? pt : en}
+                    {t(`formation.filters.${key}`)}
                     {/* Counter */}
                     <span
                       className={clsx(
                         'ml-1.5 px-1.5 py-0.5 rounded-md text-xs',
                         activeFilter === key
-                          ? 'bg-white/20'
-                          : 'bg-slate-200 dark:bg-white/10'
+                          ? 'bg-white/50'
+                          : 'bg-slate-200 dark:bg-white/10',
                       )}
                     >
                       {key === 'all'
