@@ -57,7 +57,7 @@ export const Projects = () => {
           variants={containerVariants}
           initial="hidden"
           animate={inView ? 'visible' : 'hidden'}
-          className="grid gap-8 lg:grid-cols-3"
+          className="grid gap-8 mx-auto max-w-lg md:max-w-3xl lg:grid-cols-2 lg:max-w-4xl xl:grid-cols-3 xl:max-w-full "
         >
           {projects.map((project) => {
             const data = project[language];
@@ -67,6 +67,7 @@ export const Projects = () => {
                 key={project.id}
                 variants={itemVariants}
                 className="
+                  flex items-center flex-col md:flex-row lg:flex-col
                   group relative overflow-hidden
                   rounded-[28px]
                   border border-slate-200/70
@@ -78,7 +79,7 @@ export const Projects = () => {
               >
                 {/* IMAGE SECTION */}
                 {thumbnail && (
-                  <div className="relative h-52 w-full overflow-hidden">
+                  <div className="relative  h-55 md:h-75 lg:h-55  w-full overflow-hidden">
                     <img
                       src={thumbnail}
                       alt={data.title}

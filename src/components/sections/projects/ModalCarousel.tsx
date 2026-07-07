@@ -110,7 +110,7 @@ export const ModalCarousel = ({
                   dark:text-slate-300 dark:hover:bg-slate-800
                   transition
                 "
-                aria-label="Close modal"
+                aria-label={t('projects.modal.close')}
               >
                 <FiX className="h-5 w-5" />
               </button>
@@ -139,8 +139,8 @@ export const ModalCarousel = ({
                   }
                   className="
                     absolute left-3 top-1/2 -translate-y-1/2
-                    rounded-full bg-white/90 p-2
-                    shadow-lg hover:bg-white
+                    rounded-full backdrop-blur-3xl p-2
+                    shadow-lg hover:cursor-pointer
                     transition
                   "
                 >
@@ -149,10 +149,11 @@ export const ModalCarousel = ({
 
                 <button
                   onClick={() => setIndex((i) => (i + 1) % images.length)}
+                  aria-label={t('projects.modal.cta.next')}
                   className="
                     absolute right-3 top-1/2 -translate-y-1/2
-                    rounded-full bg-white/90 p-2
-                    shadow-lg hover:bg-white
+                    rounded-full backdrop-blur-3xl p-2
+                    shadow-lg hover:cursor-pointer
                     transition
                   "
                 >
@@ -169,7 +170,7 @@ export const ModalCarousel = ({
                         'h-2 rounded-full transition-all',
                         i === index
                           ? 'w-8 bg-blue-500'
-                          : 'w-2 bg-white/60 dark:bg-slate-600'
+                          : 'w-2 bg-white/60 dark:bg-slate-600',
                       )}
                     />
                   ))}
@@ -215,8 +216,6 @@ export const ModalCarousel = ({
 };
 
 export default ModalCarousel;
-
-
 
 // import { useEffect, useState } from 'react';
 // import { motion, AnimatePresence } from 'framer-motion';
