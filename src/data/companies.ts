@@ -23,7 +23,7 @@ export const companies: Company[] = [
   },
   {
     name: 'Tsibila',
-    logo: '/logos/2.png',
+    logo: '/logos/3.png',
     url: 'https://example.com',
     pt: { label: 'Tsibila Consultoria & Serviços' },
     en: { label: 'Tsibila Consultory & Services' },

@@ -92,11 +92,10 @@
       "filters": {
         "all": "Todos",
         "completed": "Concluídos",
-        "inProgress": "Em Progresso",
+        "in-progress": "Em Progresso",
         "finalist": "Finalista"
       },
       "status": {
-        "completed": "Concluído",
         "inProgress": "Em Progresso",
         "finalist": "Finalista"
       }
@@ -237,11 +236,10 @@
       "filters": {
         "all": "All",
         "completed": "Completed",
-        "inProgress": "In Progress",
+        "in-progress": "In Progress",
         "finalist": "Finalist"
       },
       "status": {
-        "completed": "Completed",
         "inProgress": "In Progress",
         "finalist": "Finalist"
       }

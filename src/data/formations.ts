@@ -21,10 +21,10 @@ export interface AcademicItem {
 
 export interface CourseItem {
   id: number;
+  icon: string;
   pt: { title: string; provider: string; description: string };
   en: { title: string; provider: string; description: string };
   status: FormationStatus;
-  completedAt?: string;
   url?: string;
   tech: string[];
 }
@@ -55,6 +55,7 @@ export const academics: AcademicItem[] = [
 export const courses: CourseItem[] = [
   {
     id: 1,
+    icon:'./logos/1.png',
     pt: {
       title: 'React & Next.js — Completo',
       provider: 'Udemy',
@@ -66,12 +67,12 @@ export const courses: CourseItem[] = [
       description: 'Modern development with React 18, Next.js 14, TypeScript and Tailwind CSS.',
     },
     status: 'completed',
-    completedAt: '2024-06',
     tech: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS'],
     url: 'https://udemy.com',
   },
   {
     id: 2,
+    icon:'./logos/2.png',
     pt: {
       title: 'Node.js — Do Zero ao Avançado',
       provider: 'Udemy',
@@ -83,12 +84,12 @@ export const courses: CourseItem[] = [
       description: 'RESTful APIs with Node.js, Express, JWT authentication and database integration.',
     },
     status: 'completed',
-    completedAt: '2024-01',
     tech: ['Node.js', 'Express', 'JWT', 'MySQL'],
     url: 'https://udemy.com',
   },
   {
     id: 3,
+    icon:'./logos/1.png',
     pt: {
       title: 'Docker & Kubernetes',
       provider: 'Udemy',
@@ -105,6 +106,7 @@ export const courses: CourseItem[] = [
   },
   {
     id: 4,
+    icon:'./logos/1.png',
     pt: {
       title: 'Diploma em Gestão de Projectos',
       provider: 'UniAthena',
@@ -116,12 +118,12 @@ export const courses: CourseItem[] = [
       description: 'Project management methodologies, planning, control and team leadership.',
     },
     status: 'completed',
-    completedAt: '2023-08',
     tech: ['PMBOK', 'Agile', 'Scrum'],
     url: 'https://uniathena.com',
   },
   {
     id: 5,
+    icon:'./logos/ujc.png',
     pt: {
       title: 'Diploma em Business Analytics',
       provider: 'UniAthena',
