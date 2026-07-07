@@ -8,7 +8,7 @@ import clsx from 'clsx';
 import { SectionTitle } from '../common/SectionTitle';
 
 export const Skills = () => {
-  const { language } = useLanguage();
+  const { t, language } = useLanguage();
   const [activeCategory, setActiveCategory] = useState('languages');
   const { ref, inView } = useInView({ threshold: 0.1, triggerOnce: true });
 
@@ -67,15 +67,11 @@ export const Skills = () => {
           className="mb-16"
         >
           <p className="text-center text-sm font-semibold tracking-widest uppercase text-blue-600 dark:text-blue-400 mb-4">
-            {language === 'pt' ? 'O que sei fazer' : 'What I know'}
+            {t('skills.intro')}
           </p>
           <SectionTitle
-            title={language === 'pt' ? 'Habilidades' : 'Skills'}
-            subtitle={
-              language === 'pt'
-                ? 'Tecnologias e ferramentas que uso para construir produtos modernos'
-                : 'Technologies and tools I use to build modern products'
-            }
+            title={t('skills.title')}
+            subtitle={t('skills.subtitle')}
             centered
           />
         </motion.div>
