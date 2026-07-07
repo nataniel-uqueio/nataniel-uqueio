@@ -9,8 +9,8 @@ export const ContactInfo = ({ t }: ContactInfo) => {
   const contactItems = [
     {
       label: t('contact.emailLabel'),
-      value: 'natanieluqueio@gmail.com',
-      href: 'mailto:natanieluqueio@gmail.com',
+      value: 'natanielau@gmail.com',
+      href: 'mailto:natanielau@gmail.com',
       icon: FiMail,
     },
     {
@@ -34,14 +34,12 @@ export const ContactInfo = ({ t }: ContactInfo) => {
       transition={{ duration: 0.45, ease: 'easeOut' }}
       className="relative z-10 isolate pointer-events-auto rounded-4xl p-8"
     >
-      {/* Badge */}
-      {/* <div className="mb-6">
+      <div className="mb-6">
         <span className="inline-flex items-center rounded-full border border-blue-500/15 bg-blue-500/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.22em] text-blue-600 dark:border-teal-500/20 dark:bg-teal-500/10 dark:text-teal-300">
           {t('contact.introLabel')}
         </span>
-      </div> */}
+      </div>
 
-      {/* Heading */}
       <h3 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
         {t('contact.introTitle')}
       </h3>
@@ -50,7 +48,6 @@ export const ContactInfo = ({ t }: ContactInfo) => {
         {t('contact.introBody')}
       </p>
 
-      {/* Contact List */}
       <div className="mt-10 space-y-4">
         {contactItems.map((item) => (
           <ContactItem
@@ -63,7 +60,6 @@ export const ContactInfo = ({ t }: ContactInfo) => {
         ))}
       </div>
 
-      {/* Footer */}
     </motion.aside>
   );
 };
