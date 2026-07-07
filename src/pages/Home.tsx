@@ -1,4 +1,4 @@
-import { Header } from '../components/layout';
+import { Footer, Header } from '../components/layout';
 import {
   Hero,
   TrustedBy,
@@ -25,6 +25,7 @@ export default function Home() {
         <Projects />
         <Contact />
       </main>
+      <Footer />
       <Toaster position="bottom-right" theme="system" />
     </>
   );
