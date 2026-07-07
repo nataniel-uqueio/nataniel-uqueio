@@ -41,14 +41,14 @@ export const Experience = () => {
     <section
       id="experience"
       ref={sectionRef}
-      style={{ minHeight: `${(cardCount + 1) * 100}vh` }}
+      style={{ minHeight: `${(cardCount + 1) * 50}vh` }}
       className="relative px-4 md:px-8"
     >
       {/* Sticky wrapper */}
       <div className="sticky top-0 h-screen overflow-hidden flex flex-col">
 
         {/* Background */}
-        <div className="absolute inset-0 bg-slate-50/60 dark:bg-white/[0.015] pointer-events-none" />
+        <div className="absolute inset-0 bg-slate-50/60 dark:bg-white/1.5 pointer-events-none" />
         <div className="absolute top-1/3 -right-48 w-96 h-96 bg-blue-500/5 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-1/3 -left-48 w-96 h-96 bg-teal-500/5 rounded-full blur-3xl pointer-events-none" />
 

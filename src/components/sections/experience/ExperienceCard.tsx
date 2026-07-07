@@ -6,7 +6,8 @@ import type { ExperienceItem } from '../../../data/experience';
 import { ExperienceDot } from './ExperienceDot';
 import { ExperienceAchievements } from './ExperienceAchievements';
 import { ExperienceTechStack } from './ExperienceTechStack';
-import { getDuration, formatPeriod } from '../../../utils/formatData';
+import { getDuration, formatPeriod } from '../../../utils/formatDate';
+import { useLanguage } from '../../../hooks/useLanguage';
 
 interface ExperienceCardProps {
   exp: ExperienceItem;
@@ -21,6 +22,7 @@ export const ExperienceCard = ({
   language,
   inView,
 }: ExperienceCardProps) => {
+  const { t } = useLanguage();
   const isEven = index % 2 === 0;
   const data = exp[language as 'pt' | 'en'];
   const isPresent = exp.period.end === null;
@@ -57,7 +59,6 @@ export const ExperienceCard = ({
         )}
       >
         <motion.div
-          whileHover={{ y: -4 }}
           transition={{ type: 'spring', stiffness: 200, damping: 20 }}
           className={clsx(
             'group relative p-6 rounded-2xl',
@@ -65,7 +66,7 @@ export const ExperienceCard = ({
             'border border-slate-200 dark:border-white/10',
             'shadow-sm hover:shadow-lg dark:hover:shadow-blue-500/5',
             'hover:border-blue-300 dark:hover:border-blue-500/30',
-            'transition-all duration-300'
+            'transition-all duration-300',
           )}
         >
           {/* Top Row */}
@@ -77,7 +78,7 @@ export const ExperienceCard = ({
                 </span>
                 {isPresent && (
                   <span className="text-xs font-semibold px-2 py-0.5 rounded-md bg-green-100 dark:bg-green-500/10 text-green-700 dark:text-green-400">
-                    {language === 'pt' ? 'Atual' : 'Current'}
+                    {t('experience.current')}
                   </span>
                 )}
               </div>
@@ -96,7 +97,7 @@ export const ExperienceCard = ({
                   'text-slate-400 hover:text-blue-600 dark:hover:text-blue-400',
                   'hover:bg-blue-50 dark:hover:bg-blue-500/10',
                   'transition-all duration-200',
-                  'opacity-0 group-hover:opacity-100'
+                  'opacity-0 group-hover:opacity-100',
                 )}
               >
                 <HiOutlineArrowTopRightOnSquare className="w-4 h-4" />
