@@ -16,7 +16,7 @@ export interface ExperienceItem {
   };
   period: {
     start: string;
-    end: string | null; // null = presente
+    end: string | null;
   };
   tech: string[];
   url?: string;
@@ -27,51 +27,75 @@ export const experiences: ExperienceItem[] = [
     id: 1,
     pt: {
       role: 'Desenvolvedor Full-Stack',
-      company: 'ACQS',
+      company: 'Freelancer',
       type: 'Freelance',
-      description: 'Desenvolvimento completo de plataforma devocional com autenticação, painel administrativo e gestão de assinantes.',
+      description:
+        'Desenvolvimento independente de sistemas web completos ao longo de 2 anos, cobrindo frontend, backend, APIs e integrações — com entregas reais para clientes e projectos próprios.',
       achievements: [
-        'App de leitura devocional com autenticação OTP via email',
-        'Painel admin protegido com gestão de conteúdo via Tiptap',
-        'Sistema de assinantes com HMAC unsubscribe tokens',
-        'Envio de emails transacionais com Resend',
+        'APIs RESTful com Node.js, Express, Nodemailer e MongoDB para autenticação e notificações',
+        'Plataforma devocional full-stack com OTP, painel admin e gestão de assinantes (Next.js + Supabase)',
+        'Sistema de gestão de permissões e roles com PHP, MySQL e arquitectura MVC',
+        'Blog universitário colectivo em PHP puro com CRUD, categorias e gestão de utilizadores',
+        'Loja digital com Magento CMS configurada para o mercado moçambicano (MZN, produtos digitais)',
+        'Sistema de gestão de eventos com Spring Boot (backend) e React (frontend)',
       ],
     },
     en: {
       role: 'Full-Stack Developer',
-      company: 'ACQS',
+      company: 'Freelancer',
       type: 'Freelance',
-      description: 'Full development of a devotional platform with authentication, admin panel and subscriber management.',
+      description:
+        'Independent development of complete web systems over 2 years, covering frontend, backend, APIs and integrations — with real deliveries for clients and personal projects.',
       achievements: [
-        'Devotional reading app with OTP email authentication',
-        'Protected admin panel with content management via Tiptap',
-        'Subscriber system with HMAC unsubscribe tokens',
-        'Transactional email sending with Resend',
+        'RESTful APIs with Node.js, Express, Nodemailer and MongoDB for authentication and notifications',
+        'Full-stack devotional platform with OTP, admin panel and subscriber management (Next.js + Supabase)',
+        'Permissions and roles management system with PHP, MySQL and MVC architecture',
+        'Collective university blog in pure PHP with CRUD, categories and user management',
+        'Digital storefront with Magento CMS configured for the Mozambican market (MZN, digital products)',
+        'Event management system with Spring Boot (backend) and React (frontend)',
       ],
     },
-    period: { start: '2024-08', end: null },
-    tech: ['Next.js 15', 'Supabase', 'Tailwind v4', 'Tiptap', 'Resend'],
-    url: 'https://acqs.org',
+    period: { start: '2024-01', end: null },
+    tech: [
+      'React',
+      'Next.js',
+      'Node.js',
+      'Express',
+      'Spring Boot',
+      'PHP',
+      'MongoDB',
+      'PostgreSQL',
+      'MySQL',
+      'Supabase',
+      'Tailwind CSS',
+      'Magento',
+    ],
+    url: 'https://nataniel-uqueio.github.io',
   },
   {
     id: 2,
     pt: {
-      role: 'Desenvolvedor Backend',
-      company: 'UniBlog Moçambique',
-      type: 'Projecto Académico',
-      description: 'Blog coletivo para universidades moçambicanas com arquitectura MVC em PHP puro sem framework.',
+      role: 'Analista & Desenvolvedor de Sistemas',
+      company: 'A Cruz Que Salva',
+      type: 'Voluntário',
+      description:
+        'Responsável principal pela identificação de problemas, apresentação de soluções digitais, e todo ciclo de desenvolvimento de produtos digitais, desde aplicações web à mobiles, e internas',
       achievements: [
-        'Arquitectura MVC procedural sem dependências externas',
-        'Sistema de autenticação e gestão de utilizadores',
-        'CRUD completo de artigos com categorias e tags',
-        'Integração com MySQL via PDO com prepared statements',
+        'Devocional ACQS',
+        'Optimização do blog introdutório da ACQS, desde a Interface do usuário, perfomance, e adição de funcionalidades',
+        'Projecto de inclusão juvenil ao empreendedorismo, com foco em expansão da visibilidade dos negócios dos membros da comunidade ACQS',
+        'Líder de uma equipe interna de desenvolvimento',
+        'Analise e levantamento de requisitos',
+        'Documentação de sistema e apresentação de protótipos',
+        'Responsavel principal por analisar dados a partir de feedbacks continuos, e propor alterações e melhorias conforme as etapas do desenvolvimento, e regras de negócio de cada aplicação',
       ],
     },
     en: {
-      role: 'Backend Developer',
-      company: 'UniBlog Mozambique',
-      type: 'Academic Project',
-      description: 'Collective blog for Mozambican universities with MVC architecture in pure PHP without framework.',
+      role: 'Systems Developer & Analyst',
+      company: 'A Cruz Que Salva',
+      type: 'Volunteer',
+      description:
+        'Collective blog for Mozambican universities with MVC architecture in pure PHP without framework.',
       achievements: [
         'Procedural MVC architecture without external dependencies',
         'Authentication system and user management',
@@ -79,17 +103,27 @@ export const experiences: ExperienceItem[] = [
         'MySQL integration via PDO with prepared statements',
       ],
     },
-    period: { start: '2023-09', end: '2024-06' },
-    tech: ['PHP', 'MySQL', 'Bootstrap 5', 'PDO', 'MVC'],
-    url: 'https://github.com',
+    period: { start: '2026-05', end: null },
+    tech: [
+      'NextJs',
+      'Supabase',
+      'ExpressJs',
+      'MongoDB',
+      'Resend',
+      'Scrum',
+      'Docker',
+      'Github',
+    ],
+    url: 'https://acruzquesalva.org',
   },
   {
     id: 3,
     pt: {
-      role: 'Desenvolvedor Full-Stack',
-      company: 'Projecto Magento',
-      type: 'Projecto Académico',
-      description: 'Loja de ebooks digitais com Magento, configurada para o mercado moçambicano.',
+      role: 'Tecnico de TI & Operações',
+      company: 'PROSOL Microcrédito',
+      type: 'Contracto temporário',
+      description:
+        'Loja de ebooks digitais com Magento, configurada para o mercado moçambicano.',
       achievements: [
         'Configuração de produtos digitais descarregáveis',
         'Moeda MZN e fuso horário Africa/Maputo',
@@ -98,10 +132,11 @@ export const experiences: ExperienceItem[] = [
       ],
     },
     en: {
-      role: 'Full-Stack Developer',
-      company: 'Magento Project',
-      type: 'Academic Project',
-      description: 'Digital ebook store with Magento, configured for the Mozambican market.',
+      role: 'IT Technician & Operations',
+      company: 'PROSOL Microcrédito',
+      type: 'Fixed-terms contract',
+      description:
+        'Digital ebook store with Magento, configured for the Mozambican market.',
       achievements: [
         'Downloadable digital product configuration',
         'MZN currency and Africa/Maputo timezone',
@@ -109,7 +144,7 @@ export const experiences: ExperienceItem[] = [
         'Full checkout flow for digital goods',
       ],
     },
-    period: { start: '2023-03', end: '2023-08' },
-    tech: ['Magento', 'PHP', 'MySQL', 'DDEV', 'Docker'],
+    period: { start: '2026-03', end: '2026-07' },
+    tech: ['Excel', 'VBA Macro', 'First-Line Support'],
   },
 ];
