@@ -16,8 +16,6 @@ interface CourseCardProps {
   index: number;
 }
 
-
-
 const cardVariants: Variants = {
   hidden: { opacity: 0, y: 30 },
   visible: (index: number) => ({
@@ -57,7 +55,7 @@ export const CourseCard = ({
         'shadow-sm hover:shadow-lg dark:hover:shadow-blue-500/5',
         'hover:border-blue-300 dark:hover:border-blue-500/30',
         'transition-all duration-300',
-        'flex flex-col gap-4'
+        'flex flex-col gap-4',
       )}
     >
       {/* Top Row */}
@@ -66,15 +64,20 @@ export const CourseCard = ({
         <span
           className={clsx(
             'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold',
-            providerColor
+            providerColor,
           )}
         >
-          <img src={item.icon} className="w-3.5 h-3.5 " />
-          {data.provider}
+          {item.icon && (
+            <img
+              src={item.icon}
+              alt={data.provider}
+              className="h-5 w-auto object-contain grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300"
+            />
+          )}
         </span>
 
         <div className="flex items-center gap-2 shrink-0">
-          <StatusBadge status={item.status}  language={language} />
+          <StatusBadge status={item.status} language={language} />
 
           {item.url && (
             <a
@@ -86,7 +89,7 @@ export const CourseCard = ({
                 'text-slate-400 hover:text-blue-600 dark:hover:text-blue-400',
                 'hover:bg-blue-50 dark:hover:bg-blue-500/10',
                 'transition-all duration-200',
-                'opacity-0 group-hover:opacity-100'
+                'opacity-0 group-hover:opacity-100',
               )}
             >
               <HiOutlineArrowTopRightOnSquare className="w-3.5 h-3.5" />

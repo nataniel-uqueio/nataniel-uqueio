@@ -55,42 +55,40 @@ export const academics: AcademicItem[] = [
 export const courses: CourseItem[] = [
   {
     id: 1,
-    icon: './logos/1.png',
+    icon: 'https://cdn.simpleicons.org/udemy/A435F0',
     pt: {
-      title:
-        'Javascript & TypeScript - Front-end e back-end (Full Stack) - Node, Express, noSQL, React, hooks, Redux, Design Patterns',
+      title: 'JavaScript & TypeScript Full Stack',
       provider: 'Udemy',
       description:
-        'Desenvolvimento moderno com React 18, Next.js 14, TypeScript e Tailwind CSS.',
+        'Desenvolvimento full-stack com JS/TS moderno, React, Node.js, Express, Redux e padrões de projecto.',
     },
     en: {
-      title:
-        'Javascript & TypeScript - Front-end and back-end (Full Stack) - Node, Express, noSQL, React, hooks, Redux, Design Patterns',
+      title: 'JavaScript & TypeScript Full Stack',
       provider: 'Udemy',
       description:
-        'Modern development with React 18, Next.js 14, TypeScript and Tailwind CSS.',
+        'Full-stack development with modern JS/TS, React, Node.js, Express, Redux and design patterns.',
     },
     status: 'completed',
-    tech: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS'],
+    tech: ['JavaScript', 'TypeScript', 'React', 'Node.js', 'Express', 'Redux', 'noSQL'],
     url: 'https://udemy.com',
   },
   {
     id: 2,
-    icon: './logos/2.png',
+    icon: 'https://cdn.simpleicons.org/udemy/A435F0',
     pt: {
-      title: 'Planeamento & Gestao de Projectos',
+      title: 'Planeamento & Gestão de Projectos',
       provider: 'Udemy',
       description:
-        'APIs RESTful com Node.js, Express, autenticação JWT e integração com bases de dados.',
+        'Metodologias de gestão de projectos, planeamento estratégico, controlo de riscos e liderança de equipas.',
     },
     en: {
-      title: 'Projects Management & Planning',
+      title: 'Project Management & Planning',
       provider: 'Udemy',
       description:
-        'RESTful APIs with Node.js, Express, JWT authentication and database integration.',
+        'Project management methodologies, strategic planning, risk control and team leadership.',
     },
     status: 'in-progress',
-    tech: ['Node.js', 'Express', 'JWT', 'MySQL'],
+    tech: ['PMBOK', 'Agile', 'Scrum', 'Risk Management',  'MS Project'],
     url: 'https://udemy.com',
   },
   {
