@@ -33,7 +33,6 @@ export const experiences: ExperienceItem[] = [
         'Desenvolvimento independente de sistemas web completos ao longo de 2 anos, cobrindo frontend, backend, APIs e integrações — com entregas reais para clientes e projectos próprios.',
       achievements: [
         'APIs RESTful com Node.js, Express, Nodemailer e MongoDB para autenticação e notificações',
-        'Plataforma devocional full-stack com OTP, painel admin e gestão de assinantes (Next.js + Supabase)',
         'Sistema de gestão de permissões e roles com PHP, MySQL e arquitectura MVC',
         'Blog universitário colectivo em PHP puro com CRUD, categorias e gestão de utilizadores',
         'Loja digital com Magento CMS configurada para o mercado moçambicano (MZN, produtos digitais)',
@@ -48,7 +47,6 @@ export const experiences: ExperienceItem[] = [
         'Independent development of complete web systems over 2 years, covering frontend, backend, APIs and integrations — with real deliveries for clients and personal projects.',
       achievements: [
         'RESTful APIs with Node.js, Express, Nodemailer and MongoDB for authentication and notifications',
-        'Full-stack devotional platform with OTP, admin panel and subscriber management (Next.js + Supabase)',
         'Permissions and roles management system with PHP, MySQL and MVC architecture',
         'Collective university blog in pure PHP with CRUD, categories and user management',
         'Digital storefront with Magento CMS configured for the Mozambican market (MZN, digital products)',
@@ -73,49 +71,43 @@ export const experiences: ExperienceItem[] = [
     url: 'https://nataniel-uqueio.github.io',
   },
   {
-    id: 2,
-    pt: {
-      role: 'Analista & Desenvolvedor de Sistemas',
-      company: 'A Cruz Que Salva',
-      type: 'Voluntário',
-      description:
-        'Responsável principal pela identificação de problemas, apresentação de soluções digitais, e todo ciclo de desenvolvimento de produtos digitais, desde aplicações web à mobiles, e internas',
-      achievements: [
-        'Devocional ACQS',
-        'Optimização do blog introdutório da ACQS, desde a Interface do usuário, perfomance, e adição de funcionalidades',
-        'Projecto de inclusão juvenil ao empreendedorismo, com foco em expansão da visibilidade dos negócios dos membros da comunidade ACQS',
-        'Líder de uma equipe interna de desenvolvimento',
-        'Analise e levantamento de requisitos',
-        'Documentação de sistema e apresentação de protótipos',
-        'Responsavel principal por analisar dados a partir de feedbacks continuos, e propor alterações e melhorias conforme as etapas do desenvolvimento, e regras de negócio de cada aplicação',
-      ],
-    },
-    en: {
-      role: 'Systems Developer & Analyst',
-      company: 'A Cruz Que Salva',
-      type: 'Volunteer',
-      description:
-        'Collective blog for Mozambican universities with MVC architecture in pure PHP without framework.',
-      achievements: [
-        'Procedural MVC architecture without external dependencies',
-        'Authentication system and user management',
-        'Full CRUD for articles with categories and tags',
-        'MySQL integration via PDO with prepared statements',
-      ],
-    },
-    period: { start: '2026-05', end: null },
-    tech: [
-      'NextJs',
-      'Supabase',
-      'ExpressJs',
-      'MongoDB',
-      'Resend',
-      'Scrum',
-      'Docker',
-      'Github',
+  id: 2,
+  pt: {
+    role: 'Analista & Desenvolvedor de Sistemas',
+    company: 'A Cruz Que Salva',
+    type: 'Voluntário',
+    description:
+      'Responsável pelo ciclo completo de desenvolvimento de produtos digitais da organização — desde o levantamento de requisitos à entrega — com o objectivo de digitalizar processos e substituir canais informais como grupos de WhatsApp.',
+    achievements: [
+      'Levantamento de requisitos, documentação técnica e apresentação de protótipos',
+      'Liderança de equipa interna de desenvolvimento com metodologia Scrum',
+      'Desenvolvimento do Devocional ACQS — plataforma full-stack com OTP, painel admin e gestão de assinantes, substituindo a distribuição manual via WhatsApp',
+      'Optimização do blog institucional da ACQS em UI, performance e funcionalidades',
+      'Análise contínua de feedback para propor melhorias alinhadas às regras de negócio',
     ],
-    url: 'https://acruzquesalva.org',
   },
+  en: {
+    role: 'Systems Developer & Analyst',
+    company: 'A Cruz Que Salva',
+    type: 'Volunteer',
+    description:
+      'Responsible for the full development lifecycle of the organisation\'s digital products — from requirements gathering to delivery — with the goal of digitalising processes and replacing informal channels such as WhatsApp groups.',
+    achievements: [
+      'Requirements gathering, technical documentation and prototype presentations',
+      'Led an internal development team using Scrum methodology',
+      'Built the ACQS Devotional — a full-stack platform with OTP auth, admin panel and subscriber management, replacing manual WhatsApp distribution',
+      'Optimised the ACQS institutional blog in UI, performance and features',
+      'Continuous feedback analysis to propose improvements aligned with business rules',
+    ],
+  },
+  period: { start: '2026-05', end: null },
+  tech: [
+    'Next.js', 'Supabase', 'Tiptap',
+    'Resend', 'Express', 'MongoDB',
+    'Docker', 'GitHub', 'Scrum',
+  ],
+  url: 'https://acruzquesalva.org',
+},
   {
     id: 3,
     pt: {
