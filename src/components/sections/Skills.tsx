@@ -56,10 +56,9 @@ export const Skills = () => {
       className="relative py-24 md:py-32 px-4 md:px-8 overflow-hidden"
     >
       {/* Background glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-blue-500/5 dark:bg-blue-500/5 blur-3xl pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-150 h-150 rounded-full bg-blue-500/5 dark:bg-blue-500/5 blur-3xl pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto">
-        {/* Header */}
         <motion.div
           variants={titleVariants}
           initial="hidden"
@@ -76,7 +75,6 @@ export const Skills = () => {
           />
         </motion.div>
 
-        {/* Category Tabs */}
         <motion.div
           variants={titleVariants}
           initial="hidden"
@@ -106,7 +104,6 @@ export const Skills = () => {
           ))}
         </motion.div>
 
-        {/* Active Category Card */}
         <AnimatePresence mode="wait">
           <motion.div
             key={activeCategory}
@@ -115,14 +112,12 @@ export const Skills = () => {
             exit={{ opacity: 0, y: -16 }}
             transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
           >
-            {/* Category Header */}
             <div className="text-center mb-8">
               <p className="text-slate-500 dark:text-slate-500 text-sm">
                 {activeData[language].description}
               </p>
             </div>
 
-            {/* Skills Grid */}
             <motion.div
               variants={containerVariants}
               initial="hidden"
@@ -146,12 +141,10 @@ export const Skills = () => {
                     'transition-all duration-200 cursor-default',
                   )}
                 >
-                  {/* Skill Name */}
                   <span className="text-sm font-semibold text-slate-800 dark:text-slate-200">
                     {skill.name}
                   </span>
 
-                  {/* Level Dots */}
                   {skill.level && (
                     <div className="flex gap-1">
                       {Array.from({ length: 5 }).map((_, i) => (
