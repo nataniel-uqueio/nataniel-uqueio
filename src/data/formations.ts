@@ -91,42 +91,42 @@ export const courses: CourseItem[] = [
     tech: ['PMBOK', 'Agile', 'Scrum', 'Risk Management',  'MS Project'],
     url: 'https://udemy.com',
   },
-  {
-    id: 3,
-    icon: './logos/1.png',
-    pt: {
-      title: 'Diploma Executivo em UI/UX Design',
-      provider: 'UniAthena',
-      description:
-        'Containerização de aplicações, orquestração com Kubernetes e deploy em cloud.',
-    },
-    en: {
-      title: 'Executive Diploma in UI/UX Design',
-      provider: 'UniAthena',
-      description:
-        'Application containerization, Kubernetes orchestration and cloud deployment.',
-    },
-    status: 'in-progress',
-    tech: ['Docker', 'Kubernetes', 'GCP'],
-    url: 'https://uniathena.com',
+ {
+  id: 3,
+  icon: 'https://uniathena.com/lms/favicon.ico',
+  pt: {
+    title: 'Diploma Executivo em UI/UX Design',
+    provider: 'UniAthena',
+    description:
+      'Princípios de design centrado no utilizador, wireframing, prototipagem, sistemas de design e usabilidade.',
   },
-  {
-    id: 4,
-    icon: './logos/1.png',
-    pt: {
-      title: 'CCNA: Introdução à Redes',
-      provider: 'Cisco Networking Academy',
-      description:
-        'Containerização de aplicações, orquestração com Kubernetes e deploy em cloud.',
-    },
-    en: {
-      title: 'CCNA: Introduction to Networks',
-      provider: 'Cisco Networking Academy',
-      description:
-        'Application containerization, Kubernetes orchestration and cloud deployment.',
-    },
-    status: 'in-progress',
-    tech: ['Docker', 'Kubernetes', 'GCP'],
-    url: 'https://www.netacad.com/courses/networking/ccna-introduction-networks',
+  en: {
+    title: 'Executive Diploma in UI/UX Design',
+    provider: 'UniAthena',
+    description:
+      'User-centred design principles, wireframing, prototyping, design systems and usability.',
   },
+  status: 'in-progress',
+  tech: ['Figma', 'Wireframing', 'Prototyping', 'UX Research', 'Design Systems'],
+  url: 'https://uniathena.com',
+},
+{
+  id: 4,
+  icon: 'https://www.netacad.com/favicon.ico',
+  pt: {
+    title: 'CCNA: Introdução às Redes',
+    provider: 'Cisco Networking Academy',
+    description:
+      'Fundamentos de redes, modelo OSI, protocolos TCP/IP, endereçamento IPv4/IPv6, switching e routing básico.',
+  },
+  en: {
+    title: 'CCNA: Introduction to Networks',
+    provider: 'Cisco Networking Academy',
+    description:
+      'Networking fundamentals, OSI model, TCP/IP protocols, IPv4/IPv6 addressing, basic switching and routing.',
+  },
+  status: 'in-progress',
+  tech: ['TCP/IP', 'IPv4', 'IPv6', 'OSI Model', 'Switching', 'Routing'],
+  url: 'https://www.netacad.com/courses/networking/ccna-introduction-networks',
+},
 ];
