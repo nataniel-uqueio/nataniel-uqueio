@@ -109,34 +109,40 @@ export const experiences: ExperienceItem[] = [
   url: 'https://acruzquesalva.org',
 },
   {
-    id: 3,
-    pt: {
-      role: 'Tecnico de TI & Operações',
-      company: 'PROSOL Microcrédito',
-      type: 'Contracto temporário',
-      description:
-        'Loja de ebooks digitais com Magento, configurada para o mercado moçambicano.',
-      achievements: [
-        'Configuração de produtos digitais descarregáveis',
-        'Moeda MZN e fuso horário Africa/Maputo',
-        'Atributos personalizados de produtos',
-        'Fluxo completo de checkout para bens digitais',
-      ],
-    },
-    en: {
-      role: 'IT Technician & Operations',
-      company: 'PROSOL Microcrédito',
-      type: 'Fixed-terms contract',
-      description:
-        'Digital ebook store with Magento, configured for the Mozambican market.',
-      achievements: [
-        'Downloadable digital product configuration',
-        'MZN currency and Africa/Maputo timezone',
-        'Custom product attributes',
-        'Full checkout flow for digital goods',
-      ],
-    },
-    period: { start: '2026-03', end: '2026-07' },
-    tech: ['Excel', 'VBA Macro', 'First-Line Support'],
+  id: 3,
+  pt: {
+    role: 'Técnico de TI & Operações',
+    company: 'PROSOL Microcrédito',
+    type: 'Contrato Temporário',
+    description:
+      'Responsável pelo suporte técnico e pela digitalização de processos operacionais da instituição, com desenvolvimento de ferramentas internas em Excel/VBA e suporte tecnico de primeira linha.',
+    achievements: [
+      'Ferramenta Excel/VBA para gestão de crédito — redução de 90% no tempo de cálculo de taxas e simulações (de 10 para 1 minuto por operação)',
+      'Automatização do registo de clientes e processamento de empréstimos — redução de ~83% por caso (de 30 para 5 minutos)',
+      'Substituição de relatórios manuais por sistema automático em tempo real com gráficos e backups no Google Drive',
+      'Geração automática de extractos de empréstimo em PDF para entrega física e digital aos clientes',
+      'Formação de 4 colaboradores da área de contabilidade na utilização das novas ferramentas',
+      'Manutenção periódica de sistemas e equipamentos de TI garantindo continuidade operacional',
+    ],
   },
-];
+  en: {
+    role: 'IT Technician & Operations',
+    company: 'PROSOL Microcrédito',
+    type: 'Fixed-Term Contract',
+    description:
+      'Responsible for technical support and the digitalisation of operational processes, developing internal Excel/VBA tools that significantly reduced team workload and processing times.',
+    achievements: [
+      'Excel/VBA credit management tool — 90% reduction in rate calculation and simulation time (from 10 to 1 minute per operation)',
+      'Automated client registration and loan processing — ~83% reduction per case (from 30 to 5 minutes)',
+      'Replaced manual reports with a real-time automated system with charts and Google Drive backups',
+      'Automatic PDF loan statement generation for physical and digital client delivery',
+      'Trained 4 accounting staff on the new internal tools',
+      'Periodic maintenance of IT systems and equipment ensuring operational continuity',
+    ],
+  },
+  period: { start: '2026-03', end: '2026-07' },
+  tech: [
+    'Excel', 'VBA', 
+    'Google Drive', 'First-Line Support',
+  ],
+},];
