@@ -20,7 +20,7 @@ const createIcon = (Icon: React.ElementType) =>
 export interface Skill {
   name: string;
   icon?: ReactElement | string;
-  level?: number; // 1-5
+  level?: number; 
 }
 
 export interface SkillCategory {
@@ -39,6 +39,7 @@ export const skillCategories: Record<string, SkillCategory> = {
       { name: 'TypeScript', level: 4 },
       { name: 'JavaScript', level: 5 },
       { name: 'PHP', level: 4 },
+      { name: 'Java SE', level: 3},
       { name: 'HTML5', level: 5 },
       { name: 'CSS3', level: 5 },
       { name: 'SQL', level: 4 },
@@ -52,10 +53,10 @@ export const skillCategories: Record<string, SkillCategory> = {
     en: { label: 'Databases', description: 'Data storage and management' },
     icon: createIcon(FiDatabase) as ReactElement,
     skills: [
-      { name: 'MySQL', level: 5 },
+      { name: 'MySQL', level: 4 },
       { name: 'PostgreSQL', level: 4 },
       { name: 'MongoDB', level: 3 },
-      { name: 'Supabase DB', level: 4 },
+      { name: 'Supabase DB', level: 3 },
     ],
   },
   frameworks: {
@@ -65,7 +66,9 @@ export const skillCategories: Record<string, SkillCategory> = {
     skills: [
       { name: 'React', level: 5 },
       { name: 'Next.js', level: 4 },
-      { name: 'Tailwind CSS', level: 5 },
+      { name: 'Express', level: 4},
+      { name: 'Springboot', level: 3},
+      { name: 'Tailwind CSS', level: 4 },
       { name: 'Bootstrap', level: 4 },
     ],
   },
@@ -99,10 +102,10 @@ export const skillCategories: Record<string, SkillCategory> = {
     },
     icon: createIcon(FiSettings) as ReactElement,
     skills: [
-      { name: 'Vite', level: 5 },
-      { name: 'Webpack', level: 3 },
-      { name: 'Babel', level: 3 },
-      { name: 'npm', level: 5 },
+      { name: 'Vite', level: 3 },
+      { name: 'Webpack', level: 2 },
+      { name: 'Babel', level: 2 },
+      { name: 'npm', level: 4 },
     ],
   },
   devops: {
@@ -113,36 +116,33 @@ export const skillCategories: Record<string, SkillCategory> = {
     },
     icon: createIcon(FiCloud) as ReactElement,
     skills: [
-      { name: 'Git', level: 5 },
-      { name: 'GitHub', level: 5 },
+      { name: 'Git', level: 4 },
+      { name: 'GitHub', level: 4 },
+      { name: 'GitActions', level: 3},
       { name: 'Docker', level: 3 },
-      { name: 'Railway', level: 3 },
-      { name: 'Vercel', level: 4 },
+      { name: 'Google Cloud Plataform', level: 2 },
       { name: 'Supabase', level: 4 },
     ],
   },
   infra: {
     pt: {
       label: 'Infra & Sistemas',
-      description: 'Servidores, sistemas operativos e cloud',
+      description: 'Servidores e sistemas operativos',
     },
     en: {
       label: 'Infra & Systems',
-      description: 'Servers, operating systems and cloud',
+      description: 'Servers and operating systems',
     },
     icon: createIcon(BiDesktop) as ReactElement,
     skills: [
       { name: 'Linux', level: 4 },
-      { name: 'MacOS', level: 4 },
+      { name: 'MacOS', level: 3 },
       { name: 'WSL', level: 3 },
       { name: 'Nginx', level: 3 },
-      { name: 'GCP', level: 2 },
-      { name: 'Google Analytics', level: 3 },
-      { name: 'Loki', level: 2 },
+     
     ],
   },
 
-  // Nova categoria
   practices: {
     pt: {
       label: 'Arquitetura & Práticas',
@@ -157,7 +157,7 @@ export const skillCategories: Record<string, SkillCategory> = {
       { name: 'Clean Code', level: 4 },
       { name: 'Design Patterns', level: 3 },
       { name: 'TDD', level: 3 },
-      { name: 'API RESTful', level: 5 },
+      { name: 'REST & APIs RESTful', level: 5 },
       { name: 'BPMN', level: 3 },
     ],
   },
@@ -178,16 +178,17 @@ export const skillCategories: Record<string, SkillCategory> = {
     ],
   },
   tools: {
-    pt: { label: 'Ferramentas', description: 'Ambiente e produtividade' },
-    en: { label: 'Tools', description: 'Environment and productivity' },
+    pt: { label: 'Ferramentas', description: 'Ambiente, produtividade e observabilidade' },
+    en: { label: 'Tools', description: 'Environment, productivity and observability' },
     icon: createIcon(FiTool) as ReactElement,
     skills: [
       { name: 'VS Code', level: 5 },
       { name: 'Figma', level: 3 },
       { name: 'Postman', level: 4 },
-      { name: 'DDEV', level: 3 },
       { name: 'MySQL Workbench', level: 4 },
       { name: 'phpMyAdmin', level: 4 },
+      { name: 'Google Analytics', level: 3 },
+      { name: 'Loki', level: 2 },
     ],
   },
   office: {
@@ -197,7 +198,6 @@ export const skillCategories: Record<string, SkillCategory> = {
     skills: [
       { name: 'Excel Avançado', level: 5 },
       { name: 'VBA Macros', level: 4 },
-      { name: 'Power Query', level: 3 },
       { name: 'Tabelas Dinâmicas', level: 5 },
       { name: 'Fórmulas Complexas', level: 5 },
     ],

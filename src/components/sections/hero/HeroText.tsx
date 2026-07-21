@@ -45,12 +45,17 @@ export const HeroText = ({
 
       <motion.div variants={itemVariants}>
         <AnimatedRoles
-          roles={[
-            'Full-Stack Developer',
-            'React & Next.js Dev',
-            'Web Developer',
-            'UI/UX Enthusiast',
-          ]}
+          roles={language==='en' ? [
+            'Backend Developer',
+            'Frontend Developer',
+            'Software Enginner',
+            'Web Programming Coach',
+          ] :  [
+            'Desenvolvedor Backend',
+            'Desenvolvedor Frontend',
+            'Engenheiro de Software',
+            'Instrutor de Programação Web',
+          ] }
           className="text-2xl xl:text-3xl font-medium text-slate-800 dark:text-slate-100"
         />
       </motion.div>
@@ -69,11 +74,11 @@ export const HeroText = ({
           </span>
           ,{' '}
           <span className="font-semibold text-slate-900 dark:text-[#64ffda]">
-            NextJS
+            Node
           </span>{' '}
           &{' '}
           <span className="font-semibold text-slate-900 dark:text-[#64ffda]">
-            PHP
+            ExpressJS
           </span>
           {t('hero.description.lineAfter')}
         </p>
@@ -87,7 +92,7 @@ export const HeroText = ({
         <a
           href={
             language === 'pt'
-              ? './cv/pt/Nataniel-Uqueio_CV.pdf'
+              ? './cv/pt/Nataniel_Uqueio-CV.pdf'
               : './cv/en/Nataniel-Uqueio_CV.pdf'
           }
           target="_blank"
@@ -112,7 +117,7 @@ export const HeroText = ({
       </motion.div>
 
       {/* Social Links */}
-      <motion.div variants={itemVariants} className="flex gap-3 pt-1 pl-3">
+      <motion.div variants={itemVariants} className="flex gap-4 pt-1 pl-3">
         <SocialLink
           href="https://github.com/nataniel-uqueio"
           icon={<FaGithub size={20} />}

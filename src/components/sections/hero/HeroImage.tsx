@@ -137,7 +137,7 @@ export const HeroImage = ({t}:HeroImageProps) =>{
 
                 <h3
                   className="
-                    text-lg lg:text-xl
+                    text-md lg:text-xl
                     font-medium
                     leading-snug
                     text-white

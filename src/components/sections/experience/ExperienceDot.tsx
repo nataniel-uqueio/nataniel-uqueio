@@ -34,23 +34,23 @@ export const ExperienceDot = ({
       initial="hidden"
       animate={inView ? 'visible' : 'hidden'}
       className={clsx(
-        'relative z-10 shrink-0',
-        'flex items-center justify-center',
+        'hidden xl:flex relative z-10 shrink-0',
+        'items-center justify-center',
         'w-12 h-12 rounded-full',
-        'md:absolute md:left-1/2 md:-translate-x-1/2 md:top-6',
+        'absolute left-1/2 -translate-x-1/2 top-6',
         isPresent
           ? 'bg-blue-600 dark:bg-blue-500 shadow-lg shadow-blue-500/40'
-          : 'bg-white dark:bg-slate-900 border-2 border-blue-500 dark:border-blue-500'
+          : 'bg-white dark:bg-slate-900 border-2 border-blue-500 dark:border-blue-500',
       )}
     >
       {isPresent ? (
         <motion.div
           animate={{ scale: [1, 1.3, 1] }}
           transition={{ duration: 2, repeat: Infinity }}
-          className="w-3 h-3 rounded-full bg-white"
+          className="w-3 h-3  rounded-full bg-white"
         />
       ) : (
-        <div className="w-3 h-3 rounded-full bg-blue-500 dark:bg-blue-400" />
+        <div className="w-3 h-3  rounded-full bg-blue-500 dark:bg-blue-400" />
       )}
     </motion.div>
   );

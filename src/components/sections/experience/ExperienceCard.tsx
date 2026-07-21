@@ -42,7 +42,7 @@ export const ExperienceCard = ({
   };
 
   return (
-    <div className="relative flex items-start gap-6 md:gap-0">
+    <div className="relative flex w-full items-start justify-center xl:justify-start">
       {/* Dot */}
       <ExperienceDot isPresent={isPresent} index={index} inView={inView} />
 
@@ -52,10 +52,10 @@ export const ExperienceCard = ({
         initial="hidden"
         animate={inView ? 'visible' : 'hidden'}
         className={clsx(
-          'flex-1 md:w-5/12',
-          'md:absolute',
-          isEven ? 'md:left-0 md:pr-16' : 'md:right-0 md:left-auto md:pl-16',
-          'md:top-0'
+          'relative z-10 w-full max-w-xl mx-auto',
+          'xl:absolute xl:w-xl',
+          isEven ? 'xl:left-0 xl:pr-16' : 'xl:right-0 xl:left-auto xl:pl-16',
+          'xl:top-0',
         )}
       >
         <motion.div
@@ -121,7 +121,7 @@ export const ExperienceCard = ({
           </div>
 
           {/* Description */}
-          <p className="text-sm text-slate-600 dark:text-slate-400 mb-5 leading-relaxed">
+          <p className="text-sm text-slate-600 dark:text-slate-400 mb-2 leading-relaxed">
             {data.description}
           </p>
 
@@ -138,7 +138,7 @@ export const ExperienceCard = ({
       </motion.div>
 
       {/* Desktop spacer */}
-      <div className="hidden md:block md:w-full" style={{ minHeight: '1px' }} />
+      <div className="hidden xl:block xl:w-full" style={{ minHeight: '1px' }} />
     </div>
   );
 };

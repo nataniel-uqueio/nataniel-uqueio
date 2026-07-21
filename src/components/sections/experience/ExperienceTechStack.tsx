@@ -6,7 +6,7 @@ interface ExperienceTechStackProps {
 
 export const ExperienceTechStack = ({ tech }: ExperienceTechStackProps) => {
   return (
-    <div className="flex flex-wrap gap-5">
+    <div className="hidden xl:flex flex-wrap gap-5">
       {tech.map((item) => (
         <Badge key={item} variant="secondary" className="text-xs">
           {item}

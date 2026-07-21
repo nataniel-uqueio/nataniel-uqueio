@@ -79,7 +79,7 @@ export const About = () => {
                 href="#projects"
                 className={clsx(
                   'mt-8 inline-flex items-center gap-2 text-sm font-semibold',
-                  'text-accent dark:text-teal-500 transition-all duration-200 hover:text-white',
+                  'text-accent dark:text-teal-500 transition-all duration-200',
                   'group',
                 )}
               >

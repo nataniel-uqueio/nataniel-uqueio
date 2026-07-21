@@ -80,15 +80,14 @@
   h5,
   h6 {
     font-family: var(--font-heading);
-
     letter-spacing: -0.02em;
-
     line-height: 1.05;
   }
 
   a {
     transition: color 0.25s ease;
   }
+  
 }
 
 @layer components {

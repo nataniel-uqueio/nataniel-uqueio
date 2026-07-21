@@ -30,41 +30,45 @@ export interface CourseItem {
 }
 
 export const academics: AcademicItem[] = [
-  {
-    id: 1,
-    pt: {
-      degree: 'Licenciatura',
-      institution: 'Universidade Mussa Bin Bique',
-      field: 'Informática e Gestão',
-      description:
-        'Formação em sistemas de informação, desenvolvimento de software, bases de dados e gestão de projetos tecnológicos, com foco no mercado moçambicano.',
-    },
-    en: {
-      degree: "Bachelor's Degree",
-      institution: 'Mussa Bin Bique University',
-      field: 'Computer Science & Management',
-      description:
-        'Training in information systems, software development, databases and technology project management, focused on the Mozambican market.',
-    },
-    period: { start: '2021-03', end: '2025-12' },
-    status: 'finalist',
-    url: 'https://umbb.ac.mz',
+ {
+  id: 1,
+  pt: {
+    degree: 'Licenciatura',
+    institution: 'Universidade Joaquim Chissano',
+    field: 'Engenharia em Tecnologias & Sistemas de Informação',
+    description:
+      'Curso de quatro anos, especializado em Engenharia de Software. Currículo centrado em algoritmos e estruturas de dados, engenharia de requisitos, arquitectura de software, bases de dados relacionais e não-relacionais, redes de computadores, qualidade e testes de software, e gestão de projectos. Trabalho de conclusão de curso com foco em desenvolvimento web.',
   },
+  en: {
+    degree: "Bachelor's Degree",
+    institution: 'Joaquim Chissano University',
+    field: 'Engineering in Information Technologies & Systems',
+    description:
+      'Four-year degree, specialised in Software Engineering. Curriculum centred on algorithms and data structures, requirements engineering, software architecture, relational and non-relational databases, computer networks, software quality and testing, and project management. Final dissertation focused on web development.',
+  },
+  period: { start: '2022-02', end: null },
+  status: 'finalist',
+  url: 'https://ujc.ac.mz',
+},
 ];
 
 export const courses: CourseItem[] = [
   {
     id: 1,
-    icon:'./logos/1.png',
+    icon: './logos/1.png',
     pt: {
-      title: 'React & Next.js — Completo',
+      title:
+        'Javascript & TypeScript - Front-end e back-end (Full Stack) - Node, Express, noSQL, React, hooks, Redux, Design Patterns',
       provider: 'Udemy',
-      description: 'Desenvolvimento moderno com React 18, Next.js 14, TypeScript e Tailwind CSS.',
+      description:
+        'Desenvolvimento moderno com React 18, Next.js 14, TypeScript e Tailwind CSS.',
     },
     en: {
-      title: 'React & Next.js — Complete',
+      title:
+        'Javascript & TypeScript - Front-end and back-end (Full Stack) - Node, Express, noSQL, React, hooks, Redux, Design Patterns',
       provider: 'Udemy',
-      description: 'Modern development with React 18, Next.js 14, TypeScript and Tailwind CSS.',
+      description:
+        'Modern development with React 18, Next.js 14, TypeScript and Tailwind CSS.',
     },
     status: 'completed',
     tech: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS'],
@@ -72,70 +76,59 @@ export const courses: CourseItem[] = [
   },
   {
     id: 2,
-    icon:'./logos/2.png',
+    icon: './logos/2.png',
     pt: {
-      title: 'Node.js — Do Zero ao Avançado',
+      title: 'Planeamento & Gestao de Projectos',
       provider: 'Udemy',
-      description: 'APIs RESTful com Node.js, Express, autenticação JWT e integração com bases de dados.',
+      description:
+        'APIs RESTful com Node.js, Express, autenticação JWT e integração com bases de dados.',
     },
     en: {
-      title: 'Node.js — Zero to Advanced',
+      title: 'Projects Management & Planning',
       provider: 'Udemy',
-      description: 'RESTful APIs with Node.js, Express, JWT authentication and database integration.',
+      description:
+        'RESTful APIs with Node.js, Express, JWT authentication and database integration.',
     },
-    status: 'completed',
+    status: 'in-progress',
     tech: ['Node.js', 'Express', 'JWT', 'MySQL'],
     url: 'https://udemy.com',
   },
   {
     id: 3,
-    icon:'./logos/1.png',
+    icon: './logos/1.png',
     pt: {
-      title: 'Docker & Kubernetes',
-      provider: 'Udemy',
-      description: 'Containerização de aplicações, orquestração com Kubernetes e deploy em cloud.',
+      title: 'Diploma Executivo em UI/UX Design',
+      provider: 'UniAthena',
+      description:
+        'Containerização de aplicações, orquestração com Kubernetes e deploy em cloud.',
     },
     en: {
-      title: 'Docker & Kubernetes',
-      provider: 'Udemy',
-      description: 'Application containerization, Kubernetes orchestration and cloud deployment.',
+      title: 'Executive Diploma in UI/UX Design',
+      provider: 'UniAthena',
+      description:
+        'Application containerization, Kubernetes orchestration and cloud deployment.',
     },
     status: 'in-progress',
     tech: ['Docker', 'Kubernetes', 'GCP'],
-    url: 'https://udemy.com',
+    url: 'https://uniathena.com',
   },
   {
     id: 4,
-    icon:'./logos/1.png',
+    icon: './logos/1.png',
     pt: {
-      title: 'Diploma em Gestão de Projectos',
-      provider: 'UniAthena',
-      description: 'Metodologias de gestão de projectos, planeamento, controlo e liderança de equipas.',
+      title: 'CCNA: Introdução à Redes',
+      provider: 'Cisco Networking Academy',
+      description:
+        'Containerização de aplicações, orquestração com Kubernetes e deploy em cloud.',
     },
     en: {
-      title: 'Diploma in Project Management',
-      provider: 'UniAthena',
-      description: 'Project management methodologies, planning, control and team leadership.',
-    },
-    status: 'completed',
-    tech: ['PMBOK', 'Agile', 'Scrum'],
-    url: 'https://uniathena.com',
-  },
-  {
-    id: 5,
-    icon:'./logos/ujc.png',
-    pt: {
-      title: 'Diploma em Business Analytics',
-      provider: 'UniAthena',
-      description: 'Análise de dados empresariais, visualização e tomada de decisão baseada em dados.',
-    },
-    en: {
-      title: 'Diploma in Business Analytics',
-      provider: 'UniAthena',
-      description: 'Business data analysis, visualization and data-driven decision making.',
+      title: 'CCNA: Introduction to Networks',
+      provider: 'Cisco Networking Academy',
+      description:
+        'Application containerization, Kubernetes orchestration and cloud deployment.',
     },
     status: 'in-progress',
-    tech: ['Excel', 'Power Query', 'Analytics'],
-    url: 'https://uniathena.com',
+    tech: ['Docker', 'Kubernetes', 'GCP'],
+    url: 'https://www.netacad.com/courses/networking/ccna-introduction-networks',
   },
 ];

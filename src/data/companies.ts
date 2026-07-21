@@ -22,24 +22,24 @@ export const companies: Company[] = [
     en: { label: 'Joaquim Chissano University' },
   },
   {
+    name: 'CEDV',
+    logo: '/logos/cedv.jpeg',
+    url: 'https://example.com',
+    pt: { label: 'Central dos Visionários' },
+    en: { label: 'Visionaires Central' },
+  },
+  {
     name: 'Tsibila',
-    logo: '/logos/3.png',
+    logo: '/logos/tsibila.jpg',
     url: 'https://example.com',
     pt: { label: 'Tsibila Consultoria & Serviços' },
     en: { label: 'Tsibila Consultory & Services' },
   },
   {
     name: 'PROSOL',
-    logo: '/logos/1.png',
+    logo: '/logos/prosol.jpeg',
     url: 'https://example.com',
     pt: { label: 'Prosol Microcrédito' },
     en: { label: 'Prosol Microcredit' },
-  },
-  {
-    name: 'CEDV',
-    logo: '/logos/1.png',
-    url: 'https://example.com',
-    pt: { label: 'Central dos Visionários' },
-    en: { label: 'Visionaires Central' },
   },
 ];

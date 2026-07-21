@@ -29,19 +29,19 @@
         "lineAfter": ". Foco em design pixel-perfect e código limpo."
       },
       "roles": [
-        "Desenvolvedor Full-Stack",
-        "Dev React & Next.js",
-        "Desenvolvedor Web",
-        "Entusiasta de UI/UX"
+        "Desenvolvedor Back-End",
+        "Desenvolvedor Fron-End",
+        "Técnico de TI",
+        "Instrutor de TICs"
       ],
       "cta": {
         "cvDownload": "Baixar CV",
         "mailTo": "Entrar em contacto"
       },
-      "available": "Disponível para novos projectos",
+      "available": "Disponível para trabalhar",
       "mainRole": {
         "first": "Desenvolvedor",
-        "end": "Web"
+        "end": "Full-Stack"
       },
       "country": "Moçambique",
       "province": "Maputo",
@@ -55,13 +55,12 @@
       "title": "Sobre mim",
       "subtitle": "Produtos digitais construídos com foco em clareza, performance e impacto",
       "badge": "Perfil estratégico",
-      "intro": "Desenvolvedor full-stack que transforma ideias em experiências web claras, rápidas e funcionais. Trabalho na intersecção entre design, código e estratégia.",
-      "body": "As melhores soluções surgem quando a técnica serve a intenção. Combino arquitectura sólida, interfaces cuidadas e atenção ao detalhe para entregar produtos que fazem diferença.",
-      "drivesMe": "O que me move",
+      "intro": "Profissional com 2+ anos de experiência, licenciado em Engenharia em Tecnologias e Sistemas de Informação, especializado em Engenharia de Software, com foco em Desenvolvimento de Sistemas Web.",
+      "body": "Trabalhei com ONGs em desenvolvimento full-stack de sistemas  em produção, instituições educacionais e startups na construção de plataformas digitais e dashboards, para além dos projectos pessoais. Complemento a engenharia com competências em automação Excel/VBA, competências em administração, gestão de projectos de TI, e análise de dados — o que me permite comunicar e entregar valor em contextos técnicos e de negócio.",
       "highlights": {
-        "first": "Interfaces limpas, acessíveis e com identidade visual forte.",
-        "second": "Soluções simples, escaláveis e bem arquitectadas.",
-        "third": "Mentalidade prática, colaborativa e orientada a resultados."
+        "first": "Produtos digitais completos — da lógica do negócio à interface/experiência do usuário, com entregas comprovadas para organizações reais.",
+        "second": "Entrega de productos reais — plataformas digitais, painéis administrativos, APIs RESTful e sistemas de gestão.",
+        "third": "Mentalidade prática e orientada a resultados, com foco em código limpo e boas práticas de engenharia."
       },
       "stackTitle": "Stack que mais uso",
       "cta": {
@@ -182,10 +181,10 @@
         "cvDownload": "Download CV",
         "mailTo": "Get in touch"
       },
-      "available": "Available for new projects",
+      "available": "Open to work",
       "mainRole": {
-        "first": "Software",
-        "end": "Engineer"
+        "first": "Full-Stack",
+        "end": "Developer"
       },
       "country": "Mozambique",
       "province": "Maputo",
