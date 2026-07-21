@@ -26,7 +26,6 @@ export const CompanyLogo = ({ company, label }: CompanyLogoProps) => {
         'transition-all duration-300',
       )}
     >
-      {/* Tooltip */}
       <span
         className={clsx(
           'absolute -top-10 left-1/2 -translate-x-1/2',
@@ -41,11 +40,9 @@ export const CompanyLogo = ({ company, label }: CompanyLogoProps) => {
         )}
       >
         {label}
-        {/* Tooltip Arrow */}
         <span className="absolute top-full left-1/2 -translate-x-1/2 border-4 border-transparent border-t-slate-900 dark:border-t-slate-100" />
       </span>
 
-      {/* Logo Image */}
       <img
         src={company.logo}
         alt={company.name}
