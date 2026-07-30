@@ -1,77 +1,36 @@
-# React + TypeScript + Vite
+# Nataniel Uqueio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Full Stack Developer** · Maputo, Mozambique
 
-Currently, two official plugins are available:
+2+ years building complete web systems — from backend architecture to polished interfaces.
+Degree in Information Systems Engineering, specialised in Software Engineering.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+### Stack
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+**Frontend** · React · Next.js · TypeScript · Tailwind CSS  
+**Backend** · Node.js · Express · PHP · Spring Boot · API RESTful  
+**Databases** · MySQL · PostgreSQL · MongoDB · Supabase  
+**DevOps** · Git · GitHub · Docker · GCP · Vercel · Railway  
+**Practices** · JWT/OTP Auth · Clean Code · Scrum · Design Patterns
 
-Note: This will impact Vite dev & build performances.
+---
 
-## Expanding the ESLint configuration
+### Featured Work
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+**[ACQS Devotional](https://acruzquesalva.org)** — Full-stack devotional platform with OTP auth, admin panel and subscriber management · `Next.js · Supabase · Resend`
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+**[Event Management System](https://event-hub-frontend-khaki.vercel.app/)** — Event publication and ticketing platform · `Spring Boot · React · TypeScript`
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+**[Encrypted Chat System](https://github.com/Nataniel-Andrade/Chat_com_criptografia-Frontend)** — End-to-end encrypted communication using RSA, SHA-256 and Diffie–Hellman · `Spring · PostgreSQL`
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+**[NewsManager API](https://github.com/Didyon-Mondlhane/news-api)** — REST API with JWT auth and role-based access control · `Spring Boot · JWT`
 
-```
+**[UniBlog Mozambique](#)** — Collective academic blog with MVC architecture in pure PHP · `PHP · MySQL`
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Contact
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+[natanielau@gmail.com](mailto:natanielau@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nataniel-uqueio) · [Portfolio](https://nataniel-uqueio.github.io) · +258 84 236 21 80 / 86 154 70 71

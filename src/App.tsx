@@ -1,11 +1,15 @@
-
+import { ThemeProvider } from './context/ThemeProvider';
+import { LanguageProvider } from './context/LanguageProvider';
 import Home from './pages/Home';
-import './styles/globals.css';
 
 function App() {
   return (
-      <Home />       
-  )
+    <ThemeProvider>
+      <LanguageProvider>
+        <Home />
+      </LanguageProvider>
+    </ThemeProvider>
+  );
 }
 
 export default App;

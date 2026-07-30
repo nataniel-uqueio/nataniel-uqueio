@@ -1,9 +1,32 @@
+import { Footer, Header } from '../components/layout';
+import {
+  Hero,
+  TrustedBy,
+  About,
+  Skills,
+  Experience,
+  Formation,
+  Projects,
+  Contact,
+} from '../components/sections';
+import { Toaster } from 'sonner';
+
 export default function Home() {
   return (
-    <div className="Home">
-      <h1 className="text-3xl font-bold underline">
-        Welcome to the Home Page!
-      </h1>
-    </div>
-  )
+    <>
+      <Header />
+      <main>
+        <Hero />
+        <TrustedBy />
+        <About />
+        <Skills />
+        <Experience />
+        <Formation />
+        <Projects />
+        <Contact />
+      </main>
+      <Footer />
+      <Toaster position="bottom-right" theme="system" />
+    </>
+  );
 }
