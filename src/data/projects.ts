@@ -108,9 +108,9 @@ export const projects = [
     link: '#',
     github: 'https://github.com',
     images: [
-      'https://loremflickr.com/800/600/blog,university',
-      'https://loremflickr.com/800/600/blog,editor',
-      'https://loremflickr.com/800/600/blog,admin',
+      'projects/uniblog/1.png',
+      'projects/uniblog/2.png',
+      'projects/uniblog/3.png',
     ],
   },
   {
@@ -157,9 +157,9 @@ export const projects = [
     link: '#',
     github: 'https://github.com',
     images: [
-      'https://loremflickr.com/800/600/permissions,roles',
-      'https://loremflickr.com/800/600/permissions,ui',
-      'https://loremflickr.com/800/600/permissions,admin',
+      'projects/rbac/1.png',
+      'projects/rbac/2.png',
+      'projects/rbac/3.png',
     ],
   },
   {
@@ -206,9 +206,9 @@ export const projects = [
     link: '#',
     github: '#',
     images: [
-      'https://loremflickr.com/800/600/excel,dashboard',
-      'https://loremflickr.com/800/600/excel,finance',
-      'https://loremflickr.com/800/600/excel,charts',
+      'projects/excel/1.png',
+      'projects/excel/2.png',
+      'projects/excel/3.png',
     ],
   },
   {
@@ -262,10 +262,6 @@ export const projects = [
     tech: ['React', 'Vite', 'TypeScript', 'Tailwind CSS v4', 'Framer Motion'],
     link: '#',
     github: 'https://github.com',
-    images: [
-      'https://loremflickr.com/800/600/portfolio,design',
-      'https://loremflickr.com/800/600/portfolio,dark',
-      'https://loremflickr.com/800/600/portfolio,mobile',
-    ],
+    images: ['projects/portfolio/1.png'],
   },
 ];
