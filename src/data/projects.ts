@@ -59,9 +59,9 @@ export const projects = [
     link: '#',
     github: 'https://github.com',
     images: [
-      '/me/pff.jpg',
-      'https://loremflickr.com/800/600/devotional,ui',
-      'https://loremflickr.com/800/600/devotional,admin',
+      '/projects/devotional/main.png',
+      '/projects/devotional/modal.png',
+      '/projects/devotional/dashboard.png',
     ],
   },
   {
