@@ -10,7 +10,7 @@ export const ContactInfo = ({ t }: ContactInfo) => {
     {
       label: t('contact.emailLabel'),
       value: 'natanielau@gmail.com',
-      href: 'mailto:natanielau@gmail.com',
+      href: 'https://mail.google.com/mail/?view=cm&to=natanielau@gmail.com&su=Contact%20via%20Portfolio&body=Hi%20Nataniel%2C%20I%20came%20across%20your%20portfolio%20and%20would%20love%20to%20connect.',
       icon: FiMail,
     },
     {
