@@ -77,19 +77,21 @@ export const Projects = () => {
                   dark:border-slate-800/70 dark:bg-slate-900/70
                 "
               >
-                {/* IMAGE SECTION */}
                 {thumbnail && (
                   <div className="relative  h-55 md:h-75 lg:h-55  w-full overflow-hidden">
                     <img
                       src={thumbnail}
                       alt={data.title}
+                      loading="lazy"
+                      decoding="async"
+                      width={400}
+                      height={300}
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />
 
                     {/* gradient overlay */}
                     <div className="absolute inset-0 bg-linear-to-t from-black/70 via-black/30 to-transparent" />
 
-                    {/* TITLE OVER IMAGE */}
                     <div className="absolute bottom-4 left-5 right-5">
                       <p className="text-xs font-medium uppercase tracking-[0.25em] text-white/70">
                         Case Study
@@ -100,20 +102,17 @@ export const Projects = () => {
                       </h3>
                     </div>
 
-                    {/* arrow badge */}
                     <div className="absolute right-4 top-4 rounded-2xl bg-black/30 p-2 text-white backdrop-blur-md opacity-80 group-hover:opacity-100 transition">
                       <FiArrowUpRight className="h-5 w-5" />
                     </div>
                   </div>
                 )}
 
-                {/* CONTENT */}
                 <div className="p-6">
                   <p className="text-sm leading-7 text-slate-600 dark:text-slate-400">
                     {data.description}
                   </p>
 
-                  {/* TECH */}
                   <div className="mt-5 flex flex-wrap gap-2">
                     {project.tech.slice(0, 4).map((tech) => (
                       <span
@@ -135,7 +134,6 @@ export const Projects = () => {
                     ))}
                   </div>
 
-                  {/* ACTIONS */}
                   <div className="mt-7 flex items-center justify-between">
                     <a
                       href={project.github}
@@ -174,14 +172,12 @@ export const Projects = () => {
                   </div>
                 </div>
 
-                {/* hover border glow */}
                 <div className="absolute inset-0 rounded-[28px] border border-transparent group-hover:border-blue-500/20 pointer-events-none transition" />
               </motion.article>
             );
           })}
         </motion.div>
 
-        {/* Modal */}
         <ModalCarousel
           open={Boolean(openProject)}
           onClose={() => setOpenProject(null)}
