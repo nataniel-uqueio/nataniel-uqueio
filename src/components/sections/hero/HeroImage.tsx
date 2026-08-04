@@ -65,14 +65,15 @@ export const HeroImage = ({t}:HeroImageProps) =>{
 
               {/* Photo */}
               <motion.img
-                src="/me/pff.jpg"
-                alt="Profile"
-                whileHover={{
-                  scale: 1.04,
-                }}
-                transition={{
-                  duration: 0.5,
-                }}
+                src="/me/pff.webp"
+                alt="Nataniel Uqueio"
+                width={320}
+                height={400}
+                loading="lazy"
+                decoding="async"
+                initial={{ scale: 1 }}
+                whileInView={{ scale: 1.02 }}
+                transition={{ duration: 0.5, ease: 'easeInOut' }}
                 className="
                   w-full
                   h-full
