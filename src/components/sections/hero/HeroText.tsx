@@ -45,17 +45,21 @@ export const HeroText = ({
 
       <motion.div variants={itemVariants}>
         <AnimatedRoles
-          roles={language==='en' ? [
-            'Backend Developer',
-            'Frontend Developer',
-            'Software Enginner',
-            'Web Programming Coach',
-          ] :  [
-            'Desenvolvedor Backend',
-            'Desenvolvedor Frontend',
-            'Engenheiro de Software',
-            'Instrutor de Programação Web',
-          ] }
+          roles={
+            language === 'en'
+              ? [
+                  'Backend Developer',
+                  'Frontend Developer',
+                  'Software Enginner',
+                  'Web Programming Coach',
+                ]
+              : [
+                  'Desenvolvedor Backend',
+                  'Desenvolvedor Frontend',
+                  'Engenheiro de Software',
+                  'Instrutor de Programação Web',
+                ]
+          }
           className="text-2xl xl:text-3xl font-medium text-slate-800 dark:text-slate-100"
         />
       </motion.div>
@@ -127,7 +131,7 @@ export const HeroText = ({
           icon={<FaLinkedin size={20} />}
         />
         <SocialLink
-          href="mailto:hello@example.com"
+          href="https://wa.me/258861547071?text=Olá%20Nataniel%2C%20vim%20através%20do%20seu%20portfólio%20e%20gostaria%20de%20conversar%20consigo."
           icon={<FaWhatsapp size={20} />}
         />
       </motion.div>
