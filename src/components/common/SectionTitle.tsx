@@ -21,15 +21,11 @@ export function SectionTitle({
 }: SectionTitleProps) {
   return (
     <motion.header
-      initial={{ opacity: 0, y: 24 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={{ opacity: 0, translateY: 24 }}
+      whileInView={{ opacity: 1, translateY: 0 }}
       viewport={{ once: true, amount: 0.25 }}
       transition={{ duration: 0.5, ease: 'easeOut' }}
-      className={clsx(
-        'mb-14 md:mb-16',
-        centered && 'text-center',
-        className
-      )}
+      className={clsx('mb-14 md:mb-16', centered && 'text-center', className)}
     >
       <Heading
         className={clsx(
@@ -37,7 +33,7 @@ export function SectionTitle({
           'font-semibold',
           'tracking-tight',
           'leading-tight',
-          'text-slate-800 dark:text-slate-100'
+          'text-slate-800 dark:text-slate-100',
         )}
       >
         {title}
@@ -55,7 +51,7 @@ export function SectionTitle({
             'text-base md:text-lg',
             'leading-8',
             'text-slate-600 dark:text-slate-400',
-            centered && 'mx-auto'
+            centered && 'mx-auto',
           )}
         >
           {subtitle}
@@ -73,7 +69,7 @@ export function SectionTitle({
             'h-1',
             'rounded-full',
             'bg-blue-500 dark:bg-blue-400',
-            centered && 'mx-auto'
+            centered && 'mx-auto',
           )}
         />
       )}

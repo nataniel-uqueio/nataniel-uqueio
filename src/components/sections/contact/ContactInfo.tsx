@@ -28,8 +28,8 @@ export const ContactInfo = ({ t }: ContactInfo) => {
   ];
   return (
     <motion.aside
-      initial={{ opacity: 0, x: -24 }}
-      whileInView={{ opacity: 1, x: 0 }}
+      initial={{ opacity: 0, translateX: -24 }}
+      whileInView={{ opacity: 1, translateX: 0 }}
       viewport={{ once: true, amount: 0.25 }}
       transition={{ duration: 0.45, ease: 'easeOut' }}
       className="relative z-10 isolate pointer-events-auto rounded-4xl p-8"
@@ -59,7 +59,6 @@ export const ContactInfo = ({ t }: ContactInfo) => {
           />
         ))}
       </div>
-
     </motion.aside>
   );
 };

@@ -28,10 +28,10 @@ export const ExperienceCard = ({
   const isPresent = exp.period.end === null;
 
   const cardVariants: Variants = {
-    hidden: { opacity: 0, x: isEven ? -40 : 40 },
+    hidden: { opacity: 0, translateX: isEven ? -40 : 40 },
     visible: {
       opacity: 1,
-      x: 0,
+      translateX: 0,
       transition: {
         type: 'spring' as const,
         stiffness: 80,

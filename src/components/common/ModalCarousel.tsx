@@ -27,8 +27,6 @@ export const ModalCarousel = ({
 }: ProjectModalProps) => {
   const [index, setIndex] = useState<number>(0);
 
- 
-
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
@@ -54,9 +52,9 @@ export const ModalCarousel = ({
           <div className="absolute inset-0 bg-black/60" onClick={onClose} />
 
           <motion.div
-            initial={{ y: 24, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            exit={{ y: 24, opacity: 0 }}
+            initial={{ translateY: 24, opacity: 0 }}
+            animate={{ translateY: 0, opacity: 1 }}
+            exit={{ translateY: 24, opacity: 0 }}
             transition={{ type: 'spring', stiffness: 300, damping: 24 }}
             role="dialog"
             aria-modal="true"

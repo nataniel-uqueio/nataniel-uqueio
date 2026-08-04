@@ -48,7 +48,7 @@ export const Navigation = ({ isOpen = false, onClose }: NavigationProps) => {
       <motion.nav
         initial={false}
         animate={{
-          x: isOpen ? 0 : '-100%',
+          translateX: isOpen ? 0 : '-100%',
         }}
         transition={{ type: 'spring', stiffness: 300, damping: 30 }}
         className={clsx(
@@ -98,5 +98,3 @@ export const Navigation = ({ isOpen = false, onClose }: NavigationProps) => {
     </>
   );
 };
-
-

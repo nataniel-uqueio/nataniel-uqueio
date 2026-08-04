@@ -22,10 +22,10 @@ export const Formation = () => {
   const { ref, inView } = useInView({ threshold: 0.1, triggerOnce: true });
 
   const titleVariants: Variants = {
-    hidden: { opacity: 0, y: 30 },
+    hidden: { opacity: 0, translateY: 30 },
     visible: {
       opacity: 1,
-      y: 0,
+      translateY: 0,
       transition: { type: 'spring' as const, stiffness: 100, damping: 15 },
     },
   };
@@ -172,9 +172,9 @@ export const Formation = () => {
           {activeTab === 'academic' ? (
             <motion.div
               key="academic"
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -16 }}
+              initial={{ opacity: 0, translateY: 16 }}
+              animate={{ opacity: 1, translateY: 0 }}
+              exit={{ opacity: 0, translateY: -16 }}
               transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
               className="max-w-2xl mx-auto"
             >
@@ -190,9 +190,9 @@ export const Formation = () => {
           ) : (
             <motion.div
               key="courses"
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -16 }}
+              initial={{ opacity: 0, translateY: 16 }}
+              animate={{ opacity: 1, translateY: 0 }}
+              exit={{ opacity: 0, translateY: -16 }}
               transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
               className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
             >

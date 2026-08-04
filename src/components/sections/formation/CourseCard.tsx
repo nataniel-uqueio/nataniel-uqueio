@@ -17,10 +17,10 @@ interface CourseCardProps {
 }
 
 const cardVariants: Variants = {
-  hidden: { opacity: 0, y: 30 },
+  hidden: { opacity: 0, translateY: 30 },
   visible: (index: number) => ({
     opacity: 1,
-    y: 0,
+    translateY: 0,
     transition: {
       type: 'spring' as const,
       stiffness: 80,
@@ -46,7 +46,7 @@ export const CourseCard = ({
       variants={cardVariants}
       initial="hidden"
       animate={inView ? 'visible' : 'hidden'}
-      whileHover={{ y: -3 }}
+      whileHover={{ translateY: -3 }}
       transition={{ type: 'spring', stiffness: 200, damping: 20 }}
       className={clsx(
         'group relative p-5 rounded-2xl h-full',

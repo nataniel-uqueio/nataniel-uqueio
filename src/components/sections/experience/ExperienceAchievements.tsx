@@ -17,8 +17,12 @@ export const ExperienceAchievements = ({
       {achievements.map((achievement, i) => (
         <motion.li
           key={i}
-          initial={{ opacity: 0, x: -10 }}
-          animate={inView ? { opacity: 1, x: 0 } : { opacity: 0, x: -10 }}
+          initial={{ opacity: 0, translateX: -10 }}
+          animate={
+            inView
+              ? { opacity: 1, translateX: 0 }
+              : { opacity: 0, translateX: -10 }
+          }
           transition={{ delay: index * 0.15 + i * 0.05 + 0.3 }}
           className="flex items-start gap-2"
         >

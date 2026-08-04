@@ -22,7 +22,7 @@ export const ContactItem = ({
       href={href}
       target={isExternal ? '_blank' : undefined}
       rel={isExternal ? 'noopener noreferrer' : undefined}
-      whileHover={{ y: -3 }}
+      whileHover={{ translateY: -3 }}
       transition={{ duration: 0.2 }}
       className={clsx(
         'group relative z-10 pointer-events-auto flex items-center gap-4',

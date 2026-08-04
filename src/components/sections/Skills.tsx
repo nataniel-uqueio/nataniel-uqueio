@@ -21,11 +21,11 @@ export const Skills = () => {
   };
 
   const itemVariants: Variants = {
-    hidden: { opacity: 0, scale: 0.8, y: 10 },
+    hidden: { opacity: 0, scale: 0.8, translateY: 10 },
     visible: {
       opacity: 1,
       scale: 1,
-      y: 0,
+      translateY: 0,
       transition: {
         type: 'spring' as const,
         stiffness: 200,
@@ -35,10 +35,10 @@ export const Skills = () => {
   };
 
   const titleVariants: Variants = {
-    hidden: { opacity: 0, y: 30 },
+    hidden: { opacity: 0, translateY: 30 },
     visible: {
       opacity: 1,
-      y: 0,
+      translateY: 0,
       transition: {
         type: 'spring' as const,
         stiffness: 100,
@@ -107,9 +107,9 @@ export const Skills = () => {
         <AnimatePresence mode="wait">
           <motion.div
             key={activeCategory}
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -16 }}
+            initial={{ opacity: 0, translateY: 16 }}
+            animate={{ opacity: 1, translateY: 0 }}
+            exit={{ opacity: 0, translateY: -16 }}
             transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
           >
             <div className="text-center mb-8">
@@ -128,7 +128,7 @@ export const Skills = () => {
                 <motion.div
                   key={skill.name}
                   variants={itemVariants}
-                  whileHover={{ scale: 1.06, y: -3 }}
+                  whileHover={{ scale: 1.06, translateY: -3 }}
                   className={clsx(
                     'group relative',
                     'flex items-center gap-3',

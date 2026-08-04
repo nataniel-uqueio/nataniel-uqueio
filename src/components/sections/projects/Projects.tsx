@@ -26,10 +26,10 @@ export const Projects = () => {
   };
 
   const itemVariants: Variants = {
-    hidden: { opacity: 0, y: 24 },
+    hidden: { opacity: 0, translateY: 24 },
     visible: {
       opacity: 1,
-      y: 0,
+      translateY: 0,
       transition: {
         type: 'spring' as const,
         stiffness: 100,

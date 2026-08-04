@@ -76,9 +76,9 @@ export const ModalCarousel = ({
           />
 
           <motion.div
-            initial={{ y: 20, scale: 0.98, opacity: 0 }}
-            animate={{ y: 0, scale: 1, opacity: 1 }}
-            exit={{ y: 20, scale: 0.98, opacity: 0 }}
+            initial={{ translateY: 20, scale: 0.98, opacity: 0 }}
+            animate={{ translateY: 0, scale: 1, opacity: 1 }}
+            exit={{ translateY: 20, scale: 0.98, opacity: 0 }}
             transition={{ type: 'spring', stiffness: 260, damping: 22 }}
             role="dialog"
             aria-modal="true"

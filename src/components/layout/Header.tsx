@@ -25,8 +25,8 @@ export const Header = () => {
           {/* Logo - Esquerda */}
           <motion.a
             href="#home"
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, translateX: -20 }}
+            animate={{ opacity: 1, translateX: 0 }}
             transition={{ delay: 0.1 }}
             className="flex items-center gap-3 group shrink-0"
             onClick={() => setIsMenuOpen(false)}
@@ -65,8 +65,8 @@ export const Header = () => {
 
           {/* Controls - Direita */}
           <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            animate={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, translateX: 20 }}
+            animate={{ opacity: 1, translateX: 0 }}
             transition={{ delay: 0.2 }}
             className="flex items-center gap-2 lg:gap-4 shrink-0"
           >
@@ -75,8 +75,8 @@ export const Header = () => {
 
             {/* Mobile Menu Toggle */}
             <motion.button
-              initial={{ opacity: 0, x: 20 }}
-              animate={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, translateX: 20 }}
+              animate={{ opacity: 1, translateX: 0 }}
               transition={{ delay: 0.15 }}
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               className={clsx(

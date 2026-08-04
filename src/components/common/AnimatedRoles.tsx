@@ -19,15 +19,13 @@ export const AnimatedRoles = ({ roles, className }: AnimatedRolesProps) => {
 
   return (
     <div className="flex items-center gap-1">
-      
-
       <div className="relative  flex items-center overflow-hidden">
         <AnimatePresence mode="wait">
           <motion.span
             key={currentIndex}
-            initial={{ y: 40, opacity: 0, filter: 'blur(8px)' }}
-            animate={{ y: 0, opacity: 1, filter: 'blur(0px)' }}
-            exit={{ y: -40, opacity: 0, filter: 'blur(8px)' }}
+            initial={{ translateY: 40, opacity: 0, filter: 'blur(8px)' }}
+            animate={{ translateY: 0, opacity: 1, filter: 'blur(0px)' }}
+            exit={{ translateY: -40, opacity: 0, filter: 'blur(8px)' }}
             transition={{
               duration: 0.4,
               ease: [0.22, 1, 0.36, 1],
