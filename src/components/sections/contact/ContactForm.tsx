@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
+import { useInView } from 'react-intersection-observer';
 import { FiArrowRight } from 'react-icons/fi';
 import clsx from 'clsx';
 import { Button } from '../../common/Button';
@@ -15,6 +16,7 @@ export const ContactForm = ({ t }: ContactFormProps) => {
     email: '',
     message: '',
   });
+  const { ref, inView } = useInView({ threshold: 0.2, triggerOnce: true });
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
@@ -49,9 +51,9 @@ export const ContactForm = ({ t }: ContactFormProps) => {
 
   return (
     <motion.div
+      ref={ref}
       initial={{ opacity: 0, translateX: 20 }}
-      whileInView={{ opacity: 1, translateX: 0 }}
-      viewport={{ once: true, amount: 0.2 }}
+      animate={inView ? { opacity: 1, translateX: 0 } : {}}
       transition={{ duration: 0.5, ease: 'easeOut' }}
       className="rounded-4xl border z-10 border-slate-200/80 bg-linear-to-br from-slate-950 via-slate-900 to-slate-950 p-8 shadow-[0_30px_90px_rgba(15,23,42,0.22)] dark:border-slate-800"
     >

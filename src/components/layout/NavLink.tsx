@@ -7,7 +7,12 @@ interface NavLinkProps {
   isMobile?: boolean;
 }
 
-export const NavLink = ({ href, label, onClick, isMobile = false }: NavLinkProps) => {
+export const NavLink = ({
+  href,
+  label,
+  onClick,
+  isMobile = false,
+}: NavLinkProps) => {
   return (
     <a
       href={href}
@@ -21,7 +26,6 @@ export const NavLink = ({ href, label, onClick, isMobile = false }: NavLinkProps
     >
       {label}
 
-      {/* Animated Underline - Desktop Only */}
       {!isMobile && (
         <motion.div
           className="absolute bottom-1 left-4 right-4 h-0.5 rounded-full bg-linear-to-r from-[#2563eb] via-[#5b8cff] to-[#14b8a6]"

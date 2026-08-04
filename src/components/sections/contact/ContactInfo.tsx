@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { useInView } from 'react-intersection-observer';
 import { FiMail, FiPhone, FiLinkedin } from 'react-icons/fi';
 import { ContactItem } from './ContactItem';
 
@@ -6,6 +7,7 @@ interface ContactInfo {
   t: (key: string) => string;
 }
 export const ContactInfo = ({ t }: ContactInfo) => {
+  const { ref, inView } = useInView({ threshold: 0.2, triggerOnce: true });
   const contactItems = [
     {
       label: t('contact.emailLabel'),
@@ -28,9 +30,9 @@ export const ContactInfo = ({ t }: ContactInfo) => {
   ];
   return (
     <motion.aside
+      ref={ref}
       initial={{ opacity: 0, translateX: -24 }}
-      whileInView={{ opacity: 1, translateX: 0 }}
-      viewport={{ once: true, amount: 0.25 }}
+      animate={inView ? { opacity: 1, translateX: 0 } : {}}
       transition={{ duration: 0.45, ease: 'easeOut' }}
       className="relative z-10 isolate pointer-events-auto rounded-4xl p-8"
     >

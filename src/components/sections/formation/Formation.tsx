@@ -173,7 +173,7 @@ export const Formation = () => {
             <motion.div
               key="academic"
               initial={{ opacity: 0, translateY: 16 }}
-              animate={{ opacity: 1, translateY: 0 }}
+              animate={inView ? { opacity: 1, translateY: 0 } : {}}
               exit={{ opacity: 0, translateY: -16 }}
               transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
               className="max-w-2xl mx-auto"
@@ -191,7 +191,7 @@ export const Formation = () => {
             <motion.div
               key="courses"
               initial={{ opacity: 0, translateY: 16 }}
-              animate={{ opacity: 1, translateY: 0 }}
+              animate={inView ? { opacity: 1, translateY: 0 } : {}}
               exit={{ opacity: 0, translateY: -16 }}
               transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
               className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"

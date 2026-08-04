@@ -108,7 +108,7 @@ export const Skills = () => {
           <motion.div
             key={activeCategory}
             initial={{ opacity: 0, translateY: 16 }}
-            animate={{ opacity: 1, translateY: 0 }}
+            animate={inView ? { opacity: 1, translateY: 0 } : {}}
             exit={{ opacity: 0, translateY: -16 }}
             transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
           >
