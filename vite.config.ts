@@ -15,7 +15,6 @@ export default defineConfig({
     target: 'es2022',
     sourcemap: false,
     cssCodeSplit: true,
-    minify: 'esbuild',
     chunkSizeWarningLimit: 500,
     rollupOptions: {
       output: {
