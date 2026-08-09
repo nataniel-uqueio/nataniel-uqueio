@@ -124,14 +124,17 @@ export const HeroText = ({
       <motion.div variants={itemVariants} className="flex gap-4 pt-1 pl-3">
         <SocialLink
           href="https://github.com/nataniel-uqueio"
+          arialLabel="Nataniel Uqueio on GitHub"
           icon={<FaGithub size={20} />}
         />
         <SocialLink
           href="https://linkedin.com/in/nataniel-uqueio"
+          arialLabel="Nataniel Uqueio on LinkedIn"
           icon={<FaLinkedin size={20} />}
         />
         <SocialLink
           href="https://wa.me/258861547071?text=Olá%20Nataniel%2C%20vim%20através%20do%20seu%20portfólio%20e%20gostaria%20de%20conversar%20consigo."
+          arialLabel="Nataniel Uqueio on WhatsApp"
           icon={<FaWhatsapp size={20} />}
         />
       </motion.div>

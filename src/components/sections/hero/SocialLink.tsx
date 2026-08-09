@@ -4,16 +4,18 @@ import { motion } from "framer-motion";
 
 interface SocialLinkProps {
   href: string;
+  arialLabel: string;
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   icon:any ;
 }
 
-export const SocialLink = ({ href, icon }: SocialLinkProps) => {
+export const SocialLink = ({ href, arialLabel, icon }: SocialLinkProps) => {
   return (
     <motion.a
       href={href}
       target="_blank"
       rel="noopener noreferrer"
+      aria-label={arialLabel}
       whileHover={{ scale: 1.1 }}
       whileTap={{ scale: 0.95 }}
       className={clsx(
