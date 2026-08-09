@@ -14,7 +14,7 @@ const stack = [
   { name: 'NodeJS', icon: FiCode },
 ];
 
-export const About = () => {
+export default function About(){
   const { t } = useLanguage();
   const { ref, inView } = useInView({ threshold: 0.2, triggerOnce: true });
 

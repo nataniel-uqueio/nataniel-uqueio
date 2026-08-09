@@ -7,7 +7,7 @@ import { skillCategories } from '../../data/skills';
 import clsx from 'clsx';
 import { SectionTitle } from '../common/SectionTitle';
 
-export const Skills = () => {
+const Skills = () => {
   const { t, language } = useLanguage();
   const [activeCategory, setActiveCategory] = useState('languages');
   const { ref, inView } = useInView({ threshold: 0.1, triggerOnce: true });
@@ -169,3 +169,5 @@ export const Skills = () => {
     </section>
   );
 };
+
+export default Skills;
