@@ -22,9 +22,9 @@ export const ThemeToggle = () => {
     >
       <motion.div
         key={theme}
-        initial={{ y: -20, opacity: 0, rotate: -20 }}
-        animate={{ y: 0, opacity: 1, rotate: 0 }}
-        exit={{ y: 20, opacity: 0, rotate: 20 }}
+        initial={{ translateY: -20, opacity: 0, rotate: -20 }}
+        animate={{ translateY: 0, opacity: 1, rotate: 0 }}
+        exit={{ translateY: 20, opacity: 0, rotate: 20 }}
         transition={{ duration: 0.2 }}
       >
         {theme === 'light' ? (

@@ -46,6 +46,10 @@ export const CompanyLogo = ({ company, label }: CompanyLogoProps) => {
       <img
         src={company.logo}
         alt={company.name}
+        width={120}
+        height={48}
+        loading="lazy"
+        decoding="async"
         className={clsx(
           'h-15 md:h-15 w-auto object-contain',
           'grayscale opacity-50',

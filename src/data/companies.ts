@@ -9,7 +9,7 @@ export interface Company {
 export const companies: Company[] = [
   {
     name: 'ACQS',
-    logo: '/logos/1.png',
+    logo: '/logos/1.webp',
     url: 'https://acruzquesalva.org',
     pt: { label: 'Associação ACQS' },
     en: { label: 'ACQS Association' },
@@ -23,14 +23,14 @@ export const companies: Company[] = [
   },
   {
     name: 'CEDV',
-    logo: '/logos/cedv.jpeg',
+    logo: '/logos/cedv.webp',
     url: 'https://example.com',
     pt: { label: 'Central dos Visionários' },
     en: { label: 'Visionaires Central' },
   },
   {
     name: 'Tsibila',
-    logo: '/logos/tsibila.jpg',
+    logo: '/logos/tsibila.webp',
     url: 'https://example.com',
     pt: { label: 'Tsibila Consultoria & Serviços' },
     en: { label: 'Tsibila Consultory & Services' },

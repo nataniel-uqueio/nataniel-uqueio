@@ -19,10 +19,10 @@ export const Hero = () => {
   };
 
   const itemVariants: Variants = {
-    hidden: { opacity: 0, y: 20 },
+    hidden: { opacity: 0, translateY: 20 },
     visible: {
       opacity: 1,
-      y: 0,
+      translateY: 0,
       transition: {
         type: 'spring' as const,
         stiffness: 100,
@@ -34,10 +34,7 @@ export const Hero = () => {
   return (
     <section
       id="home"
-      className={clsx(
-        'min-h-screen overflow-hidden relative',
-        ' px-5 md:px-8',
-      )}
+      className={clsx('min-h-screen overflow-hidden relative', ' px-5 md:px-8')}
     >
       {/* Background Gradient Blob (decorativo) */}
       <div
@@ -56,8 +53,13 @@ export const Hero = () => {
       <div className="mx-auto container grid min-h-screen max-w-7xl grid-rows-[1fr_auto]">
         <div className=" grid place-items-center gap-12  lg:grid-cols-2 md:grid-cols-[2fr_1fr] lg:gap-20">
           {/* Left - Text Content */}
-       
-          <HeroText containerVariants={containerVariants} itemVariants={itemVariants} t={t} language={language}/>
+
+          <HeroText
+            containerVariants={containerVariants}
+            itemVariants={itemVariants}
+            t={t}
+            language={language}
+          />
           {/* Right - Image */}
           <HeroImage t={t} />
         </div>
@@ -65,4 +67,3 @@ export const Hero = () => {
     </section>
   );
 };
-

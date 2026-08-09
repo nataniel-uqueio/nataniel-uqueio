@@ -59,9 +59,9 @@ export const projects = [
     link: '#',
     github: 'https://github.com',
     images: [
-      '/projects/devotional/main.png',
-      '/projects/devotional/modal.png',
-      '/projects/devotional/dashboard.png',
+      '/projects/devotional/main.webp',
+      '/projects/devotional/modal.webp',
+      '/projects/devotional/dashboard.webp',
     ],
   },
   {
@@ -108,9 +108,9 @@ export const projects = [
     link: '#',
     github: 'https://github.com',
     images: [
-      'projects/uniblog/1.png',
-      'projects/uniblog/2.png',
-      'projects/uniblog/3.png',
+      'projects/uniblog/1.webp',
+      'projects/uniblog/2.webp',
+      'projects/uniblog/3.webp',
     ],
   },
   {
@@ -157,9 +157,9 @@ export const projects = [
     link: '#',
     github: 'https://github.com',
     images: [
-      'projects/rbac/1.png',
-      'projects/rbac/2.png',
-      'projects/rbac/3.png',
+      'projects/rbac/1.webp',
+      'projects/rbac/2.webp',
+      'projects/rbac/3.webp',
     ],
   },
   {
@@ -206,9 +206,9 @@ export const projects = [
     link: '#',
     github: '#',
     images: [
-      'projects/excel/1.png',
-      'projects/excel/2.png',
-      'projects/excel/3.png',
+      'projects/excel/1.webp',
+      'projects/excel/2.webp',
+      'projects/excel/3.webp',
     ],
   },
   {
@@ -262,6 +262,6 @@ export const projects = [
     tech: ['React', 'Vite', 'TypeScript', 'Tailwind CSS v4', 'Framer Motion'],
     link: '#',
     github: 'https://github.com',
-    images: ['projects/portfolio/1.png'],
+    images: ['projects/portfolio/1.webp'],
   },
 ];

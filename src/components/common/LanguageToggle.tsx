@@ -19,9 +19,9 @@ export const LanguageToggle = () => {
     >
       <motion.span
         key={language}
-        initial={{ y: -20, opacity: 0 }}
-        animate={{ y: 0, opacity: 1 }}
-        exit={{ y: 20, opacity: 0 }}
+        initial={{ translateY: -20, opacity: 0 }}
+        animate={{ translateY: 0, opacity: 1 }}
+        exit={{ translateY: 20, opacity: 0 }}
         transition={{ duration: 0.2 }}
       >
         {language === 'pt' ? 'EN' : 'PT'}

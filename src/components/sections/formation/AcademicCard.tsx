@@ -17,10 +17,10 @@ interface AcademicCardProps {
 }
 
 const cardVariants: Variants = {
-  hidden: { opacity: 0, y: 40 },
+  hidden: { opacity: 0, translateY: 40 },
   visible: {
     opacity: 1,
-    y: 0,
+    translateY: 0,
     transition: {
       type: 'spring' as const,
       stiffness: 80,
@@ -29,11 +29,7 @@ const cardVariants: Variants = {
   },
 };
 
-export const AcademicCard = ({
-  item,
-  language,
-  inView,
-}: AcademicCardProps) => {
+export const AcademicCard = ({ item, language, inView }: AcademicCardProps) => {
   const data = item[language as 'pt' | 'en'];
 
   return (
@@ -41,7 +37,7 @@ export const AcademicCard = ({
       variants={cardVariants}
       initial="hidden"
       animate={inView ? 'visible' : 'hidden'}
-      whileHover={{ y: -4 }}
+      whileHover={{ translateY: -4 }}
       transition={{ type: 'spring', stiffness: 200, damping: 20 }}
       className={clsx(
         'group relative p-8 rounded-2xl max-w-xl mx-auto',
@@ -50,7 +46,7 @@ export const AcademicCard = ({
         'shadow-sm hover:shadow-xl dark:hover:shadow-purple-500/5',
         'hover:border-purple-300 dark:hover:border-purple-500/30',
         'transition-all duration-300',
-        'overflow-hidden'
+        'overflow-hidden',
       )}
     >
       {/* Background decoration */}
@@ -64,7 +60,7 @@ export const AcademicCard = ({
             'shrink-0 w-14 h-14 rounded-2xl ',
             'bg-purple-100 dark:bg-purple-500/10',
             'flex items-center justify-center',
-            'border border-purple-200 dark:border-purple-500/20'
+            'border border-purple-200 dark:border-purple-500/20',
           )}
         >
           <HiOutlineAcademicCap className="w-7 h-7 text-purple-600 dark:text-purple-400" />
@@ -83,7 +79,7 @@ export const AcademicCard = ({
                 'text-slate-400 hover:text-purple-600 dark:hover:text-purple-400',
                 'hover:bg-purple-50 dark:hover:bg-purple-500/10',
                 'transition-all duration-200',
-                'opacity-0 group-hover:opacity-100'
+                'opacity-0 group-hover:opacity-100',
               )}
             >
               <HiOutlineArrowTopRightOnSquare className="w-4 h-4" />

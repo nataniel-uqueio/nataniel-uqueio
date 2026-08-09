@@ -23,10 +23,10 @@ export const TrustedBy = () => {
   };
 
   const itemVariants: Variants = {
-    hidden: { opacity: 0, y: 16 },
+    hidden: { opacity: 0, translateY: 16 },
     visible: {
       opacity: 1,
-      y: 0,
+      translateY: 0,
       transition: {
         type: 'spring' as const,
         stiffness: 100,

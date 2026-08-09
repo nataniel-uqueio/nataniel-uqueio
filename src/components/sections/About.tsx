@@ -14,7 +14,7 @@ const stack = [
   { name: 'NodeJS', icon: FiCode },
 ];
 
-export const About = () => {
+export default function About(){
   const { t } = useLanguage();
   const { ref, inView } = useInView({ threshold: 0.2, triggerOnce: true });
 
@@ -30,10 +30,10 @@ export const About = () => {
   };
 
   const itemVariants: Variants = {
-    hidden: { opacity: 0, y: 20 },
+    hidden: { opacity: 0, translateY: 20 },
     visible: {
       opacity: 1,
-      y: 0,
+      translateY: 0,
       transition: {
         type: 'spring' as const,
         stiffness: 100,
@@ -110,7 +110,7 @@ export const About = () => {
                         return (
                           <motion.div
                             key={item.name}
-                            whileHover={{ y: -3, scale: 1.02 }}
+                            whileHover={{ translateY: -3, scale: 1.02 }}
                             className="flex items-center  gap-1 text-xs font-medium text-slate-400  transition-colors duration-200  dark:text-slate-300"
                           >
                             <Icon className="h-4 w-4 text-blue-600 dark:text-teal-400" />
