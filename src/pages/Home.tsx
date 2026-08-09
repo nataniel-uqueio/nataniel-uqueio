@@ -1,11 +1,12 @@
 import { lazy, Suspense } from 'react';
+import {Hero} from '../components/sections/hero';
 import { Header, Footer } from '../components/layout';
 import { Toaster } from 'sonner';
 
 
-const Hero = lazy(() =>
-  import('../components/sections/hero').then(m => ({ default: m.Hero }))
-);
+// const Hero = lazy(() =>
+//   import('../components/sections/hero').then(m => ({ default: m.Hero }))
+// );
 
 const TrustedBy = lazy(() =>
   import('../components/sections/trustedby').then(m => ({ default: m.TrustedBy }))
@@ -36,8 +37,8 @@ export default function Home() {
     <>
       <Header />
       <main>
+        <Hero />
         <Suspense fallback={null}>
-          <Hero />
           <TrustedBy />
           <About />
           <Skills />
